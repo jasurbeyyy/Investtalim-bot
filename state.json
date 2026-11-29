@@ -120,7 +120,8 @@
    "Fe'l gapda fe'l va jins moslashuvi",
    "Ko‘rsatish olmoshlari dialogda (Hādhā va Hādhihi)",
    "Sifat va Idofa: Al- takrorlanishi farqi",
-   "Hikmatli so‘zlar: Ilm va odob haqida maqollar"
+   "Hikmatli so‘zlar: Ilm va odob haqida maqollar",
+   "Idofada sifatning kelish qoidasi"
   ],
   "ru": [
    "Do‘konda: «Мне нужен» va «Мне нужна» iboralari",
@@ -197,7 +198,6 @@
    "fakt"
   ],
   "ar": [
-   "test",
    "kunning_sozi",
    "farq",
    "tarjima",
@@ -206,7 +206,8 @@
    "xatoni_top",
    "dialog",
    "farq",
-   "lugat"
+   "lugat",
+   "tarjima"
   ],
   "ru": [
    "grammatika",
@@ -222,7 +223,6 @@
   ]
  },
  "templates": [
-  "stripes",
   "classic",
   "bigletter",
   "glass",
@@ -233,7 +233,8 @@
   "glass",
   "classic",
   "notebook",
-  "neon"
+  "neon",
+  "photo"
  ],
  "paused": false,
  "done": {
