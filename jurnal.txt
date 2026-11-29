@@ -1,3 +1,3 @@
-2026-11-29 05:00:17,762 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-11-29 06:47:18,013 INFO Post ru/test urinish 1: baho 10, ['Matin matni standarti va harflar imlosi (o‘, g‘, ’) to‘g‘rilandi', 'Caption uzunligi talab qilingan 450-720 belgi oralig‘iga keltirildi', "SPOILER yordamida javob yashirildi va test savoli bir ma'noli to‘g‘ri javobga ega bo‘lishi uchun aniqlashtirildi"]
-2026-11-29 07:00:01,382 INFO Kanalga chiqdi: 2026-11-29_1200_ru
+2026-11-29 07:00:17,716 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-11-29 07:47:16,533 INFO Post ar/grammatika urinish 1: baho 10, ['«قَرََأْتُ» so‘zidagi takrorlangan fatha harakati olib tashlandi va arabcha misollarga to‘liq harakatlar qo‘yildi.', '«zamonaviy» (modern) noto‘g‘ri qo‘llangan so‘z «vaqt va makon» iborasiga almashtirildi.', 'O‘zbekcha matnda lotin alifbosi qoidalari (o‘, g‘, ’) va tinish belgilari to‘g‘rilandi.', 'Post uzunligi belgilangan 450-720 belgidan iborat me’yorga keltirildi.']
+2026-11-29 08:00:01,084 INFO Kanalga chiqdi: 2026-11-29_1300_ar
