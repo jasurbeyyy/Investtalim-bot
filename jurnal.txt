@@ -1,3 +1,3 @@
-2026-11-28 21:00:55,150 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-11-28 23:46:09,245 WARNING Buyruqlarni o'qib bo'lmadi: getUpdates: Bad Gateway
-2026-11-29 02:00:02,483 INFO Kanalga chiqdi: 2026-11-29_0700_tong
+2026-11-29 02:00:18,618 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-11-29 02:47:20,033 INFO Post en/fakt urinish 1: baho 10, ["O‘zbek tilidagi 'o‘' va 'g‘' harflari hamda tutuq belgisining imlosi to‘g‘rilandi (o'zgarishini -> o‘zgarishini, bo'ladi -> bo‘ladi).", "'Eng qiziqari' imlo xatosi 'Eng qiziqarlisi' deb tuzatildi.", 'Grammatik tushuntirish va fakt mazmuni aniqroq hamda ilmiy jihatdan to‘g‘ri shaklga keltirildi.', 'Matn simvollar soni talab qilingan 450–720 simvol oralig‘iga keltirildi.']
+2026-11-29 03:00:01,125 INFO Kanalga chiqdi: 2026-11-29_0800_en
