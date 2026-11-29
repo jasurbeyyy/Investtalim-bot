@@ -181,7 +181,8 @@
    "Roditelniy kelishigida «Ko‘p» (Много) so‘zidan keyin otlar",
    "Vinitelniy kelishigi (Kogo? Chto?) iborasi",
    "Часто путаемые слова: «Одеть» va «Надеть»",
-   "Fe’l ko‘rinishlari: «Готовить» va «Приготовить» farqi"
+   "Fe’l ko‘rinishlari: «Готовить» va «Приготовить» farqi",
+   "Do‘konda: «Набрать» va «Взять» fe’llari farqi"
   ]
  },
  "types": {
@@ -210,7 +211,6 @@
    "tarjima"
   ],
   "ru": [
-   "grammatika",
    "fakt",
    "lugat",
    "xatoni_top",
@@ -219,11 +219,11 @@
    "dialog",
    "ibora",
    "xatoni_top",
-   "lugat"
+   "lugat",
+   "test"
   ]
  },
  "templates": [
-  "classic",
   "bigletter",
   "glass",
   "neon",
@@ -234,6 +234,7 @@
   "classic",
   "notebook",
   "neon",
+  "photo",
   "photo"
  ],
  "paused": false,
