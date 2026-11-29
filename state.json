@@ -182,7 +182,8 @@
    "Vinitelniy kelishigi (Kogo? Chto?) iborasi",
    "Часто путаемые слова: «Одеть» va «Надеть»",
    "Fe’l ko‘rinishlari: «Готовить» va «Приготовить» farqi",
-   "Do‘konda: «Набрать» va «Взять» fe’llari farqi"
+   "Do‘konda: «Набрать» va «Взять» fe’llari farqi",
+   "Qiziqarli fakt: Rus tilida fe’lning o‘tgan zamoni kelib chiqishi"
   ]
  },
  "types": {
@@ -211,7 +212,6 @@
    "grammatika"
   ],
   "ru": [
-   "fakt",
    "lugat",
    "xatoni_top",
    "grammatika",
@@ -220,11 +220,11 @@
    "ibora",
    "xatoni_top",
    "lugat",
-   "test"
+   "test",
+   "fakt"
   ]
  },
  "templates": [
-  "glass",
   "neon",
   "notebook",
   "stripes",
@@ -235,7 +235,8 @@
   "neon",
   "photo",
   "photo",
-  "stripes"
+  "stripes",
+  "photo"
  ],
  "paused": false,
  "done": {
