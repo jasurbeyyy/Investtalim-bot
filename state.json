@@ -62,7 +62,6 @@
    "Eng uzun va eng qisqa qiyosiy sifatlar"
   ],
   "ar": [
-   "Yaqin va uzoq ko‘rsatish olmoshlari",
    "Hikmatli so‘zlar va maqollar haqida qiziqarli fakt",
    "Tanishuv iborasidagi xatolik",
    "Kishilik olmoshlari (Muzakkar va Muannas)",
@@ -121,7 +120,8 @@
    "Ko‘rsatish olmoshlari dialogda (Hādhā va Hādhihi)",
    "Sifat va Idofa: Al- takrorlanishi farqi",
    "Hikmatli so‘zlar: Ilm va odob haqida maqollar",
-   "Idofada sifatning kelish qoidasi"
+   "Idofada sifatning kelish qoidasi",
+   "Harfi jar: Hatta (حَتَّى) qo‘llanishi"
   ],
   "ru": [
    "Do‘konda: «Мне нужен» va «Мне нужна» iboralari",
@@ -199,7 +199,6 @@
    "fakt"
   ],
   "ar": [
-   "kunning_sozi",
    "farq",
    "tarjima",
    "grammatika",
@@ -208,7 +207,8 @@
    "dialog",
    "farq",
    "lugat",
-   "tarjima"
+   "tarjima",
+   "grammatika"
   ],
   "ru": [
    "fakt",
@@ -224,7 +224,6 @@
   ]
  },
  "templates": [
-  "bigletter",
   "glass",
   "neon",
   "notebook",
@@ -235,7 +234,8 @@
   "notebook",
   "neon",
   "photo",
-  "photo"
+  "photo",
+  "stripes"
  ],
  "paused": false,
  "done": {
