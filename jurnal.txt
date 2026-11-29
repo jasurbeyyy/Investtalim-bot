@@ -1,3 +1,3 @@
-2026-11-29 07:00:17,716 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-11-29 07:47:16,533 INFO Post ar/grammatika urinish 1: baho 10, ['«قَرََأْتُ» so‘zidagi takrorlangan fatha harakati olib tashlandi va arabcha misollarga to‘liq harakatlar qo‘yildi.', '«zamonaviy» (modern) noto‘g‘ri qo‘llangan so‘z «vaqt va makon» iborasiga almashtirildi.', 'O‘zbekcha matnda lotin alifbosi qoidalari (o‘, g‘, ’) va tinish belgilari to‘g‘rilandi.', 'Post uzunligi belgilangan 450-720 belgidan iborat me’yorga keltirildi.']
-2026-11-29 08:00:01,084 INFO Kanalga chiqdi: 2026-11-29_1300_ar
+2026-11-29 08:00:15,292 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-11-29 09:47:19,673 INFO Post ru/fakt urinish 1: baho 10, ['"Bilolasizmi?" imloviy xatosi "Bilasizmi?" deb tuzatildi.', 'Rasm matnidagi "ergak jins" imloviy xatosi "erkak jinsi"ga almashtirildi.', 'Grammatik tushuntirish aniqlashtirildi hamda lug‘at bo‘limiga mosroq sozlar kiritildi.', 'Post matni belgilar soni me’yoriga (450–720 belgi) moslab yetkazildi.']
+2026-11-29 10:00:01,366 INFO Kanalga chiqdi: 2026-11-29_1500_ru
