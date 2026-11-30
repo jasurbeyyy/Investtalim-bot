@@ -125,7 +125,6 @@
    "Birlik va ikkilik dialogda (Musanno)"
   ],
   "ru": [
-   "Fe’l ko‘rinishlari: Сделать va Делать",
    "Jins (Род): 'Кофе' so‘zining jinsi",
    "Shahar jamoat transporti lug‘ati",
    "Kelasi zamon: Будущее время (Быть + fe’l)",
@@ -184,7 +183,8 @@
    "Fe’l ko‘rinishlari: «Готовить» va «Приготовить» farqi",
    "Do‘konda: «Набрать» va «Взять» fe’llari farqi",
    "Qiziqarli fakt: Rus tilida fe’lning o‘tgan zamoni kelib chiqishi",
-   "Часто путаемые слова: «Повесить» va «Повешать»"
+   "Часто путаемые слова: «Повесить» va «Повешать»",
+   "Odob so‘zlari: «Прости» va «Извини» farqi"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "dialog"
   ],
   "ru": [
-   "xatoni_top",
    "grammatika",
    "test",
    "dialog",
@@ -222,11 +221,11 @@
    "lugat",
    "test",
    "fakt",
-   "ibora"
+   "ibora",
+   "farq"
   ]
  },
  "templates": [
-  "classic",
   "notebook",
   "neon",
   "photo",
@@ -237,7 +236,8 @@
   "quiz",
   "glass",
   "gradient",
-  "neon"
+  "neon",
+  "bigletter"
  ],
  "paused": false,
  "done": {
