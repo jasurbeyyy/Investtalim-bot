@@ -1,4 +1,8 @@
-2026-11-30 07:00:33,461 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-11-30 07:47:16,627 INFO Post ar/dialog urinish 1: baho 10, ["Arabcha matndagi to‘liq harakatlar (tashkeel) tiklandi va 'Omar' ismi o‘zbekcha imloga moslab 'Umar' deb to‘g‘rilandi.", 'Grammatik atamalar (mufrad, musanno) hamda musanno shaklini yasash qoidasi qo‘shildi.', 'Kaption uzunligi belgilangan me’yorga (450-720 belgi) keltirildi.']
-2026-11-30 07:52:19,791 WARNING Telegram tarmoq xatosi (getUpdates): Server disconnected without sending a response.
-2026-11-30 08:00:01,404 INFO Kanalga chiqdi: 2026-11-30_1300_ar
+2026-11-30 08:00:20,712 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-11-30 09:47:16,056 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-11-30 09:47:54,002 INFO Post ru/farq urinish 1: baho 9, ['Misollardagi aralashib ketgan rus va o‘zbek so‘zlari to‘liq ruscha gaplar hamda ularning aniq o‘zbekcha tarjimasiga almashtirildi.', 'Apostrof belgilari standart to‘g‘ri shaklga (’) o‘tkazildi.', 'Ruscha misollarga to‘g‘ri urg‘u alomatlari (́) qo‘yildi.']
+2026-11-30 10:00:01,411 INFO Kanalga chiqdi: 2026-11-30_1500_ru
