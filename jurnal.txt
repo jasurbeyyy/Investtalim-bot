@@ -1,8 +1,5 @@
-2026-11-30 08:00:20,712 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-11-30 09:47:16,056 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "st
-2026-11-30 09:47:54,002 INFO Post ru/farq urinish 1: baho 9, ['Misollardagi aralashib ketgan rus va o‘zbek so‘zlari to‘liq ruscha gaplar hamda ularning aniq o‘zbekcha tarjimasiga almashtirildi.', 'Apostrof belgilari standart to‘g‘ri shaklga (’) o‘tkazildi.', 'Ruscha misollarga to‘g‘ri urg‘u alomatlari (́) qo‘yildi.']
-2026-11-30 10:00:01,411 INFO Kanalga chiqdi: 2026-11-30_1500_ru
+2026-11-30 10:00:22,641 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-11-30 11:49:30,174 WARNING AI xato (gemini-3.5-flash): The read operation timed out
+2026-11-30 11:52:14,784 WARNING AI xato (gemini-3.5-flash): The read operation timed out
+2026-11-30 11:52:24,522 INFO Post en/tarjima urinish 1: baho 10, ['Rasm matnidagi 34 belgilik cheklovdan oshib ketgan qator qisqartirildi va tuzatildi', "Iboraning o‘zbekcha tarjima izohi aniqroq qilib '...dek / kabi' shakliga o‘zgartirildi"]
+2026-11-30 12:00:01,257 INFO Kanalga chiqdi: 2026-11-30_1700_en
