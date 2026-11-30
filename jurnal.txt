@@ -1,2 +1,3 @@
-2026-11-29 21:00:43,161 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-11-30 02:00:01,410 INFO Kanalga chiqdi: 2026-11-30_0700_tong
+2026-11-30 02:00:20,531 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-11-30 02:47:15,086 INFO Post en/test urinish 1: baho 10, ["Uzbek alifbosidagi tutuq belgisi va o‘/g‘ harflari imlosi standartlashtirildi (yo'ki -> yoki, to'satdan -> to‘satdan, qo'llanadi -> qo‘llanadi).", 'Kaption uzunligi belgilangan 450–720 belgi talabiga moslab kengaytirildi va namunalar qo‘shildi.', "Test savolidagi imlo xatosi ('to'g me'yoriy jumla') tuzatildi va ravonlashtirildi."]
+2026-11-30 03:00:01,863 INFO Kanalga chiqdi: 2026-11-30_0800_en
