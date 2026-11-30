@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "O‘qilmaydigan harflar va talaffuz",
    "Vaqt predlogi bilan bog‘liq ibora: Behind the times",
    "Ovqat bilan bog‘liq inglizcha iboralar",
    "Modal fe’llar: Majburiyat va maslahat (must, should, have to)",
@@ -60,7 +59,8 @@
    "Borrow va Lend fe’llari o‘rtasidagi farq",
    "Modal fe’l: Should (maslahat berish)",
    "Eng uzun va eng qisqa qiyosiy sifatlar",
-   "Imtihon iboralari: Fikrga qo‘shilish ('I completely agree')"
+   "Imtihon iboralari: Fikrga qo‘shilish ('I completely agree')",
+   "Kelasi zamon: 'Will' va 'Going to' farqi"
   ],
   "ar": [
    "Hikmatli so‘zlar va maqollar haqida qiziqarli fakt",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "grammatika",
    "xatoni_top",
    "lugat",
    "tarjima",
@@ -198,7 +197,8 @@
    "lugat",
    "kunning_sozi",
    "fakt",
-   "grammatika"
+   "grammatika",
+   "test"
   ],
   "ar": [
    "farq",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "notebook",
   "stripes",
   "waves",
   "glass",
@@ -237,7 +236,8 @@
   "photo",
   "stripes",
   "photo",
-  "notebook"
+  "notebook",
+  "quiz"
  ],
  "paused": false,
  "done": {
