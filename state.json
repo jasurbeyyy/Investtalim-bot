@@ -125,7 +125,6 @@
    "Aqlsiz narsalar ko‘pligining sifat bilan moslashuvi"
   ],
   "ru": [
-   "Do‘konda: «Мне нужен» va «Мне нужна» iboralari",
    "Fe’l ko‘rinishlari: Сделать va Делать",
    "Jins (Род): 'Кофе' so‘zining jinsi",
    "Shahar jamoat transporti lug‘ati",
@@ -184,7 +183,8 @@
    "Часто путаемые слова: «Одеть» va «Надеть»",
    "Fe’l ko‘rinishlari: «Готовить» va «Приготовить» farqi",
    "Do‘konda: «Набрать» va «Взять» fe’llari farqi",
-   "Qiziqarli fakt: Rus tilida fe’lning o‘tgan zamoni kelib chiqishi"
+   "Qiziqarli fakt: Rus tilida fe’lning o‘tgan zamoni kelib chiqishi",
+   "Часто путаемые слова: «Повесить» va «Повешать»"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "xatoni_top"
   ],
   "ru": [
-   "lugat",
    "xatoni_top",
    "grammatika",
    "test",
@@ -222,11 +221,11 @@
    "xatoni_top",
    "lugat",
    "test",
-   "fakt"
+   "fakt",
+   "ibora"
   ]
  },
  "templates": [
-  "waves",
   "glass",
   "classic",
   "notebook",
@@ -237,7 +236,8 @@
   "photo",
   "notebook",
   "quiz",
-  "glass"
+  "glass",
+  "gradient"
  ],
  "paused": false,
  "done": {
