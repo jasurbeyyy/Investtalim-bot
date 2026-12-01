@@ -125,7 +125,6 @@
    "Birikuvchi olmoshlar: Mutassil olmoshlar (Bajaruvchi olmoshlar)"
   ],
   "ru": [
-   "Jins (Род): 'Кофе' so‘zining jinsi",
    "Shahar jamoat transporti lug‘ati",
    "Kelasi zamon: Будущее время (Быть + fe’l)",
    "Egalik olmoshlari: «чей», «чья», «чьё», «чьи»",
@@ -184,7 +183,8 @@
    "Do‘konda: «Набрать» va «Взять» fe’llari farqi",
    "Qiziqarli fakt: Rus tilida fe’lning o‘tgan zamoni kelib chiqishi",
    "Часто путаемые слова: «Повесить» va «Повешать»",
-   "Odob so‘zlari: «Прости» va «Извини» farqi"
+   "Odob so‘zlari: «Прости» va «Извини» farqi",
+   "Часто путаемые слова: «Уплатить» va «Оплатить»"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "test"
   ],
   "ru": [
-   "grammatika",
    "test",
    "dialog",
    "ibora",
@@ -222,11 +221,11 @@
    "test",
    "fakt",
    "ibora",
-   "farq"
+   "farq",
+   "tarjima"
   ]
  },
  "templates": [
-  "photo",
   "stripes",
   "photo",
   "notebook",
@@ -237,7 +236,8 @@
   "bigletter",
   "classic",
   "photo",
-  "quiz"
+  "quiz",
+  "photo"
  ],
  "paused": false,
  "done": {
