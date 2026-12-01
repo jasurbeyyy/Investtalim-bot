@@ -1,4 +1,3 @@
-2026-12-01 02:00:18,582 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-01 02:49:33,013 WARNING AI xato (gemini-3.5-flash): The read operation timed out
-2026-12-01 02:51:22,839 INFO Post en/xatoni_top urinish 1: baho 10, ['Matin matn hajmi 450-720 belgi talabiga moslashtirildi', "Tushuntirish qismiga foydali ibora ('a piece of information') qo‘shilib, grammatik qoida yanada mukammallashtirildi"]
-2026-12-01 03:00:01,044 INFO Kanalga chiqdi: 2026-12-01_0800_en
+2026-12-01 03:00:20,233 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-01 04:47:57,028 INFO Post ar/test urinish 1: baho 10, ["Mavzudagi 'Tashkiliy olmoshlar' noto'g'ri atamasi 'Birikuvchi olmoshlar'ga to'g'rilandi.", "Uzbek lotin alifbosidagi tutuq belgilari va o‘, g‘ harflari to'g'ri ko'rinishga keltirildi (o'tgan -> o‘tgan, fe'l -> fe’l).", "Post matni uzunligi talab qilingan 450-720 belgilar oralig'iga moslashtirildi."]
+2026-12-01 05:00:01,375 INFO Kanalga chiqdi: 2026-12-01_1000_ar
