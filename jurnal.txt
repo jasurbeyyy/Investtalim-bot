@@ -1,2 +1,4 @@
-2026-11-30 21:00:57,841 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-01 02:00:02,533 INFO Kanalga chiqdi: 2026-12-01_0700_tong
+2026-12-01 02:00:18,582 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-01 02:49:33,013 WARNING AI xato (gemini-3.5-flash): The read operation timed out
+2026-12-01 02:51:22,839 INFO Post en/xatoni_top urinish 1: baho 10, ['Matin matn hajmi 450-720 belgi talabiga moslashtirildi', "Tushuntirish qismiga foydali ibora ('a piece of information') qo‘shilib, grammatik qoida yanada mukammallashtirildi"]
+2026-12-01 03:00:01,044 INFO Kanalga chiqdi: 2026-12-01_0800_en
