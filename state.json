@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Ovqat bilan bog‘liq inglizcha iboralar",
    "Modal fe’llar: Majburiyat va maslahat (must, should, have to)",
    "Sanaladigan va sanalmaydigan otlar (Countable vs Uncountable)",
    "Sifatlarning qiyosiy darajasi: double consonants",
@@ -60,7 +59,8 @@
    "Eng uzun va eng qisqa qiyosiy sifatlar",
    "Imtihon iboralari: Fikrga qo‘shilish ('I completely agree')",
    "Kelasi zamon: 'Will' va 'Going to' farqi",
-   "As... as iborasi yordamida qiyoslash"
+   "As... as iborasi yordamida qiyoslash",
+   "Sanoqsiz otlar: 'Information' so‘zi xatosi"
   ],
   "ar": [
    "Kishilik olmoshlari (Muzakkar va Muannas)",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "lugat",
    "tarjima",
    "test",
    "farq",
@@ -198,7 +197,8 @@
    "fakt",
    "grammatika",
    "test",
-   "tarjima"
+   "tarjima",
+   "xatoni_top"
   ],
   "ar": [
    "grammatika",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "neon",
   "photo",
   "photo",
   "stripes",
@@ -237,7 +236,8 @@
   "gradient",
   "neon",
   "bigletter",
-  "classic"
+  "classic",
+  "photo"
  ],
  "paused": false,
  "done": {
