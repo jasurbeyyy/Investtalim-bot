@@ -125,7 +125,6 @@
    "CEFR: Ya'ni (أَيْ) va Li'anna (لِأَنَّ) farqi"
   ],
   "ru": [
-   "Shahar jamoat transporti lug‘ati",
    "Kelasi zamon: Будущее время (Быть + fe’l)",
    "Egalik olmoshlari: «чей», «чья», «чьё», «чьи»",
    "Часто путаемые слова: Одеть va Надеть",
@@ -184,7 +183,8 @@
    "Qiziqarli fakt: Rus tilida fe’lning o‘tgan zamoni kelib chiqishi",
    "Часто путаемые слова: «Повесить» va «Повешать»",
    "Odob so‘zlari: «Прости» va «Извини» farqi",
-   "Часто путаемые слова: «Уплатить» va «Оплатить»"
+   "Часто путаемые слова: «Уплатить» va «Оплатить»",
+   "Vaqt iboralari: O‘tgan va kelasi zamon iboralari"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "farq"
   ],
   "ru": [
-   "test",
    "dialog",
    "ibora",
    "xatoni_top",
@@ -222,11 +221,11 @@
    "fakt",
    "ibora",
    "farq",
-   "tarjima"
+   "tarjima",
+   "lugat"
   ]
  },
  "templates": [
-  "photo",
   "notebook",
   "quiz",
   "glass",
@@ -237,7 +236,8 @@
   "photo",
   "quiz",
   "photo",
-  "photo"
+  "photo",
+  "classic"
  ],
  "paused": false,
  "done": {
