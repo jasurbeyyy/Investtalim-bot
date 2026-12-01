@@ -1,3 +1,22 @@
-2026-12-01 10:00:30,539 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-01 11:48:43,682 INFO Post en/grammatika urinish 1: baho 10, ['‘half’ fe’l o‘rnida noto‘g‘ri qo‘llangan edi, grammatik jihatdan to‘g‘ri ot shaklidagi misol bilan almashtirildi.', 'Transkripsiyadagi noaniq belgilashlar o‘rniga standart IPA simvollari (/wɔːk/, /tɔːk/, /hɑːf/, /kɑːm/) qo‘yildi.', "Uzbekcha tutuq belgilari va o‘/g‘ harflari imlosi standartga moslashtirildi ('ba'zi' -> 'ba’zi').", 'Kaption uzunligi belgilangan 450-720 belgi oralig‘iga keltirildi.']
-2026-12-01 12:00:01,264 INFO Kanalga chiqdi: 2026-12-01_1700_en
+2026-12-01 12:00:22,875 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-01 15:48:03,768 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-01 15:48:08,114 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-01 15:48:32,765 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-01 15:48:39,539 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-01 16:00:01,051 INFO Kanalga chiqdi: 2026-12-01_2100_tun
