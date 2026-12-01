@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Modal fe’llar: Majburiyat va maslahat (must, should, have to)",
    "Sanaladigan va sanalmaydigan otlar (Countable vs Uncountable)",
    "Sifatlarning qiyosiy darajasi: double consonants",
    "Vaqt predloglari: In, On, At",
@@ -60,7 +59,8 @@
    "Imtihon iboralari: Fikrga qo‘shilish ('I completely agree')",
    "Kelasi zamon: 'Will' va 'Going to' farqi",
    "As... as iborasi yordamida qiyoslash",
-   "Sanoqsiz otlar: 'Information' so‘zi xatosi"
+   "Sanoqsiz otlar: 'Information' so‘zi xatosi",
+   "Silent L harfi talaffuzi"
   ],
   "ar": [
    "Salomlashish va ahvol so‘rash grammatikasi",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "tarjima",
    "test",
    "farq",
    "lugat",
@@ -198,7 +197,8 @@
    "grammatika",
    "test",
    "tarjima",
-   "xatoni_top"
+   "xatoni_top",
+   "grammatika"
   ],
   "ar": [
    "xatoni_top",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "notebook",
   "quiz",
   "glass",
   "gradient",
@@ -237,7 +236,8 @@
   "quiz",
   "photo",
   "photo",
-  "classic"
+  "classic",
+  "photo"
  ],
  "paused": false,
  "done": {
