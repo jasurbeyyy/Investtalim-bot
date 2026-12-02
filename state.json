@@ -125,7 +125,6 @@
    "Ovqatlanishda 'Fi' (فِي) harfi jari qo'llanishi"
   ],
   "ru": [
-   "Kelasi zamon: Будущее время (Быть + fe’l)",
    "Egalik olmoshlari: «чей», «чья», «чьё», «чьи»",
    "Часто путаемые слова: Одеть va Надеть",
    "Rus tilidagi «сорок» so‘zining kelib chiqishi",
@@ -184,7 +183,8 @@
    "Часто путаемые слова: «Повесить» va «Повешать»",
    "Odob so‘zlari: «Прости» va «Извини» farqi",
    "Часто путаемые слова: «Уплатить» va «Оплатить»",
-   "Vaqt iboralari: O‘tgan va kelasi zamon iboralari"
+   "Vaqt iboralari: O‘tgan va kelasi zamon iboralari",
+   "Roditelniy padejda inkor: «Net»"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "grammatika"
   ],
   "ru": [
-   "dialog",
    "ibora",
    "xatoni_top",
    "lugat",
@@ -222,11 +221,11 @@
    "ibora",
    "farq",
    "tarjima",
-   "lugat"
+   "lugat",
+   "xatoni_top"
   ]
  },
  "templates": [
-  "gradient",
   "neon",
   "bigletter",
   "classic",
@@ -237,7 +236,8 @@
   "classic",
   "photo",
   "gradient",
-  "waves"
+  "waves",
+  "neon"
  ],
  "paused": false,
  "done": {
