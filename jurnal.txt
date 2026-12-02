@@ -1,13 +1,3 @@
-2026-12-02 07:00:20,619 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-02 07:47:08,676 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "st
-2026-12-02 07:49:42,745 WARNING AI xato (gemini-3.5-flash): The read operation timed out
-2026-12-02 07:51:49,011 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
-2026-12-02 07:54:05,034 INFO Post ar/ibora urinish 1: baho 10, ['Arabcha iboralar va misollarning barchasiga to‘liq harakatlar (tashkeel) qo‘yildi.', 'O‘zbekcha matndagi apostroflar va tutuq belgilari to‘g‘ri formatga (o‘, g‘, ’) o‘tkazildi.', 'Rasm ichidagi matnlar belgilangan belgi cheklovlariga moslashtirildi va xatolari tuzatildi.', 'Matn uzunligi talab qilingan 450-720 belgi oralig‘ida saqlandi.']
-2026-12-02 08:00:02,319 INFO Kanalga chiqdi: 2026-12-02_1300_ar
+2026-12-02 08:00:47,815 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-02 09:47:42,336 INFO Post ru/ibora urinish 1: baho 10, ['Rus tilidagi iborada imlo xatosi tuzatildi: «Шила» o‘rniga nominativ/akuzativ shakli «Шило в мешке не утаишь» deb yozildi.', 'O‘zbekcha muqobil iboralar tabiiyroq va to‘g‘riroq maqollar bilan almashtirildi («muqvili» so‘zidagi xato tuzatildi).', 'O‘zbek alifbosidagi o‘, g‘ va tutuq belgisi ’ to‘g‘ri standartda yozildi.', 'Post matni uzunligi talab qilingan 450-720 belgilar oralig‘iga keltirildi.']
+2026-12-02 10:00:01,390 INFO Kanalga chiqdi: 2026-12-02_1500_ru
