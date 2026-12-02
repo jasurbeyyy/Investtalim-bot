@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Sifatlarning qiyosiy darajasi: double consonants",
    "Vaqt predloglari: In, On, At",
    "-ed qo‘shimchasining talaffuz qoidalari",
    "Sanalmaydigan oziq-ovqat otlari va ularning o‘lchov birliklari",
@@ -60,7 +59,8 @@
    "As... as iborasi yordamida qiyoslash",
    "Sanoqsiz otlar: 'Information' so‘zi xatosi",
    "Silent L harfi talaffuzi",
-   "Make va Do fe’llarining farqi"
+   "Make va Do fe’llarining farqi",
+   "Farthest va Furthest o‘rtasidagi farq"
   ],
   "ar": [
    "Sabr va uning mevalari haqida maqol",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "farq",
    "lugat",
    "kunning_sozi",
    "fakt",
@@ -198,7 +197,8 @@
    "tarjima",
    "xatoni_top",
    "grammatika",
-   "lugat"
+   "lugat",
+   "farq"
   ],
   "ar": [
    "farq",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "classic",
   "photo",
   "quiz",
   "photo",
@@ -237,7 +236,8 @@
   "waves",
   "neon",
   "split",
-  "glass"
+  "glass",
+  "stripes"
  ],
  "paused": false,
  "done": {
