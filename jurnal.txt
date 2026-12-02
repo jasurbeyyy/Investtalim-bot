@@ -1,3 +1,3 @@
-2026-12-02 02:00:37,529 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-02 02:47:58,610 INFO Post en/lugat urinish 1: baho 10, ['Rasm matnidagi belgilangan belgilar sonidan oshgan qator moslashtirildi', 'Uzbekcha imlo va tutuq belgilari (o‘, fe’l) standartga keltirildi', 'Matn uzunligi 450-720 belgidan iborat me’yorga muvofiqlashtirildi']
-2026-12-02 03:00:01,241 INFO Kanalga chiqdi: 2026-12-02_0800_en
+2026-12-02 03:00:34,677 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-02 04:48:42,691 INFO Post ar/grammatika urinish 1: baho 10, ['الْطَّعَامُ so‘zidagi quyosh harfi imlo xatosi to‘g‘rilandi (الطَّعَامُ).', "Ma’no jihatdan xato bo‘lgan 'فِي الطَّاوِلَةِ' (stolning ichida) birikmasi 'فِي الثَّلَّاجَةِ' (sovutgichda) birikmasiga almashtirildi.", "Tushunarsiz 'الْآكِلُ' (eyoqchi) so‘zi o‘rniga 'الرَّجُلُ' (kishi) so‘zi qo‘llanildi.", 'Arabcha misollarning barchasiga to‘liq harakatlar (tashkeel) qo‘yildi.']
+2026-12-02 05:00:01,102 INFO Kanalga chiqdi: 2026-12-02_1000_ar
