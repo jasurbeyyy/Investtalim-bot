@@ -63,7 +63,6 @@
    "Make va Do fe’llarining farqi"
   ],
   "ar": [
-   "CEFR: بِـ (Bi) va لِـ (Li) jar harflari o‘rtasidagi farq",
    "Sabr va uning mevalari haqida maqol",
    "CEFR arab tili: Ta'limga oid muhim so'zlar",
    "Uyga oid ibora: Bayti - baytuk (Mening uyim — sening uying)",
@@ -122,7 +121,8 @@
    "Birlik va ikkilik dialogda (Musanno)",
    "Birikuvchi olmoshlar: Mutassil olmoshlar (Bajaruvchi olmoshlar)",
    "CEFR: Ya'ni (أَيْ) va Li'anna (لِأَنَّ) farqi",
-   "Ovqatlanishda 'Fi' (فِي) harfi jari qo'llanishi"
+   "Ovqatlanishda 'Fi' (فِي) harfi jari qo'llanishi",
+   "So‘zlashuv iboralari: Ahlan wa sahlan"
   ],
   "ru": [
    "Egalik olmoshlari: «чей», «чья», «чьё», «чьи»",
@@ -201,7 +201,6 @@
    "lugat"
   ],
   "ar": [
-   "dialog",
    "farq",
    "lugat",
    "tarjima",
@@ -210,7 +209,8 @@
    "dialog",
    "test",
    "farq",
-   "grammatika"
+   "grammatika",
+   "ibora"
   ],
   "ru": [
    "ibora",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "neon",
   "bigletter",
   "classic",
   "photo",
@@ -237,7 +236,8 @@
   "photo",
   "gradient",
   "waves",
-  "neon"
+  "neon",
+  "split"
  ],
  "paused": false,
  "done": {
