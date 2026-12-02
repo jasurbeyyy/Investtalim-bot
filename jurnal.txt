@@ -1,2 +1,3 @@
-2026-12-01 21:01:04,321 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-02 02:00:00,683 INFO Kanalga chiqdi: 2026-12-02_0700_tong
+2026-12-02 02:00:37,529 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-02 02:47:58,610 INFO Post en/lugat urinish 1: baho 10, ['Rasm matnidagi belgilangan belgilar sonidan oshgan qator moslashtirildi', 'Uzbekcha imlo va tutuq belgilari (o‘, fe’l) standartga keltirildi', 'Matn uzunligi 450-720 belgidan iborat me’yorga muvofiqlashtirildi']
+2026-12-02 03:00:01,241 INFO Kanalga chiqdi: 2026-12-02_0800_en
