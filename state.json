@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Sanaladigan va sanalmaydigan otlar (Countable vs Uncountable)",
    "Sifatlarning qiyosiy darajasi: double consonants",
    "Vaqt predloglari: In, On, At",
    "-ed qo‘shimchasining talaffuz qoidalari",
@@ -60,7 +59,8 @@
    "Kelasi zamon: 'Will' va 'Going to' farqi",
    "As... as iborasi yordamida qiyoslash",
    "Sanoqsiz otlar: 'Information' so‘zi xatosi",
-   "Silent L harfi talaffuzi"
+   "Silent L harfi talaffuzi",
+   "Make va Do fe’llarining farqi"
   ],
   "ar": [
    "Salomlashish va ahvol so‘rash grammatikasi",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "test",
    "farq",
    "lugat",
    "kunning_sozi",
@@ -198,7 +197,8 @@
    "test",
    "tarjima",
    "xatoni_top",
-   "grammatika"
+   "grammatika",
+   "lugat"
   ],
   "ar": [
    "xatoni_top",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "quiz",
   "glass",
   "gradient",
   "neon",
@@ -237,7 +236,8 @@
   "photo",
   "photo",
   "classic",
-  "photo"
+  "photo",
+  "gradient"
  ],
  "paused": false,
  "done": {
