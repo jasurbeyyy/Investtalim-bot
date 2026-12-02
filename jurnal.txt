@@ -1,3 +1,13 @@
-2026-12-02 10:00:26,032 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-02 11:50:14,028 INFO Post en/farq urinish 1: baho 10, ['"For furthest information" ingliz tili grammatikasida noto‘g‘ri ibora bo‘lgani uchun (to‘g‘risi "further information") tabiiy va to‘g‘ri misol bilan almashtirildi', 'O‘zbekcha matndagi tutuq va shakldosh belgilar (o‘, g‘, ’) standart shaklga keltirildi', 'Rasm matnidagi apostrof belgisi to‘g‘rilandi']
-2026-12-02 12:00:00,549 INFO Kanalga chiqdi: 2026-12-02_1700_en
+2026-12-02 12:00:19,177 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-02 15:47:01,396 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-02 15:47:05,799 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-02 15:49:43,939 WARNING AI xato (gemini-3.6-flash): The read operation timed out
+2026-12-02 16:00:00,904 INFO Kanalga chiqdi: 2026-12-02_2100_tun
