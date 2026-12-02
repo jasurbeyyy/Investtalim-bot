@@ -125,7 +125,6 @@
    "So‘zlashuv iboralari: Ahlan wa sahlan"
   ],
   "ru": [
-   "Egalik olmoshlari: «чей», «чья», «чьё», «чьи»",
    "Часто путаемые слова: Одеть va Надеть",
    "Rus tilidagi «сорок» so‘zining kelib chiqishi",
    "Rus tilida soatni aytish (В ... часов)",
@@ -184,7 +183,8 @@
    "Odob so‘zlari: «Прости» va «Извини» farqi",
    "Часто путаемые слова: «Уплатить» va «Оплатить»",
    "Vaqt iboralari: O‘tgan va kelasi zamon iboralari",
-   "Roditelniy padejda inkor: «Net»"
+   "Roditelniy padejda inkor: «Net»",
+   "Ибора: «Шило в мешке не утаишь»"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "ibora"
   ],
   "ru": [
-   "ibora",
    "xatoni_top",
    "lugat",
    "test",
@@ -222,11 +221,11 @@
    "farq",
    "tarjima",
    "lugat",
-   "xatoni_top"
+   "xatoni_top",
+   "ibora"
   ]
  },
  "templates": [
-  "bigletter",
   "classic",
   "photo",
   "quiz",
@@ -237,7 +236,8 @@
   "gradient",
   "waves",
   "neon",
-  "split"
+  "split",
+  "glass"
  ],
  "paused": false,
  "done": {
