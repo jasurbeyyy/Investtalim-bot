@@ -125,7 +125,6 @@
    "Bozor lug‘ati: Narxni so‘rash va miqdor"
   ],
   "ru": [
-   "Часто путаемые слова: Одеть va Надеть",
    "Rus tilidagi «сорок» so‘zining kelib chiqishi",
    "Rus tilida soatni aytish (В ... часов)",
    "Глаголы движения: «Идти» va «Ходить» farqi",
@@ -184,7 +183,8 @@
    "Часто путаемые слова: «Уплатить» va «Оплатить»",
    "Vaqt iboralari: O‘tgan va kelasi zamon iboralari",
    "Roditelniy padejda inkor: «Net»",
-   "Ибора: «Шило в мешке не утаишь»"
+   "Ибора: «Шило в мешке не утаишь»",
+   "Egalik so‘roq olmoshlari: Чей? Чья? Чьё? Чьи?"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "test"
   ],
   "ru": [
-   "xatoni_top",
    "lugat",
    "test",
    "fakt",
@@ -222,11 +221,11 @@
    "tarjima",
    "lugat",
    "xatoni_top",
-   "ibora"
+   "ibora",
+   "kunning_sozi"
   ]
  },
  "templates": [
-  "photo",
   "photo",
   "classic",
   "photo",
@@ -237,7 +236,8 @@
   "glass",
   "stripes",
   "gradient",
-  "quiz"
+  "quiz",
+  "photo"
  ],
  "paused": false,
  "done": {
