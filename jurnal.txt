@@ -1,39 +1,42 @@
-2026-12-03 07:00:20,739 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-03 07:47:01,346 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+2026-12-03 08:00:21,969 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-03 09:47:01,759 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
     "st
-2026-12-03 07:47:05,479 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
-2026-12-03 07:47:13,708 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
+2026-12-03 09:47:06,263 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
     "st
-2026-12-03 07:47:17,829 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
-2026-12-03 07:47:29,400 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+2026-12-03 09:47:17,022 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
     "st
-2026-12-03 07:47:33,511 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 429 {
+2026-12-03 09:47:22,000 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-03 09:47:34,876 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-03 09:47:49,668 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-03 09:47:57,762 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
-2026-12-03 07:47:41,623 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 429 {
+2026-12-03 09:48:40,689 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
-2026-12-03 07:47:45,748 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
-2026-12-03 07:48:32,253 WARNING AI xato (gemini-3-flash-preview): JSON topilmadi
-2026-12-03 07:48:47,407 INFO Post ar/kunning_sozi urinish 1: baho 10, ['Caption uzunligi 450-720 belgigacha yetkazildi (614 belgi).', 'Arabcha so‘zlarga to‘liq harakatlar (tashkeel) qo‘yildi.', 'Mubtado va xabar terminlari aniqlandi va to‘g‘ri qo‘llanildi.', 'Spoiler yordamida javob yashirildi.', 'Mavzuga doir test (quiz) qo‘shildi.', 'Rasm matnlari belgilangan uzunlikka moslab qisqartirildi.']
-2026-12-03 08:00:01,665 INFO Kanalga chiqdi: 2026-12-03_1300_ar
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-03 09:49:07,426 INFO Post ru/grammatika urinish 1: baho 10, ['O‘ va g‘ harflari hamda tutuq belgisi (’) to‘g‘ri shaklga keltirildi', 'Rus tilidagi grammatik atamalar (kelishik va fe’l mayli) qo‘shildi', 'Rasm matni va sarlavhalar tahrir qilinib, urg‘u belgilari qo‘yildi', 'Mavzuga doir test va yashirin javobli topshiriq qo‘shildi', 'Hashtaglar caption ichidan olib tashlandi']
+2026-12-03 10:00:03,652 INFO Kanalga chiqdi: 2026-12-03_1500_ru
