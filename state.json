@@ -125,7 +125,6 @@
    "Ot gap: Mubtado va xabar moslashuvi (Jinsda)"
   ],
   "ru": [
-   "Rus tilidagi «сорок» so‘zining kelib chiqishi",
    "Rus tilida soatni aytish (В ... часов)",
    "Глаголы движения: «Идти» va «Ходить» farqi",
    "«Из» va «С» predloglari farqi",
@@ -184,7 +183,8 @@
    "Vaqt iboralari: O‘tgan va kelasi zamon iboralari",
    "Roditelniy padejda inkor: «Net»",
    "Ибора: «Шило в мешке не утаишь»",
-   "Egalik so‘roq olmoshlari: Чей? Чья? Чьё? Чьи?"
+   "Egalik so‘roq olmoshlari: Чей? Чья? Чьё? Чьи?",
+   "Maqollar: Do‘stlik haqidagi maqol"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "kunning_sozi"
   ],
   "ru": [
-   "lugat",
    "test",
    "fakt",
    "ibora",
@@ -222,11 +221,11 @@
    "lugat",
    "xatoni_top",
    "ibora",
-   "kunning_sozi"
+   "kunning_sozi",
+   "grammatika"
   ]
  },
  "templates": [
-  "classic",
   "photo",
   "gradient",
   "waves",
@@ -237,7 +236,8 @@
   "gradient",
   "quiz",
   "photo",
-  "neon"
+  "neon",
+  "classic"
  ],
  "paused": false,
  "done": {
