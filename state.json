@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Vaqt predloglari: In, On, At",
    "-ed qo‘shimchasining talaffuz qoidalari",
    "Sanalmaydigan oziq-ovqat otlari va ularning o‘lchov birliklari",
    "Conditionals iborasi: If worst comes to worst",
@@ -60,7 +59,8 @@
    "Sanoqsiz otlar: 'Information' so‘zi xatosi",
    "Silent L harfi talaffuzi",
    "Make va Do fe’llarining farqi",
-   "Farthest va Furthest o‘rtasidagi farq"
+   "Farthest va Furthest o‘rtasidagi farq",
+   "Can modal fe’li va asosiy fe’l xatosi"
   ],
   "ar": [
    "Sabr va uning mevalari haqida maqol",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "lugat",
    "kunning_sozi",
    "fakt",
    "grammatika",
@@ -198,7 +197,8 @@
    "xatoni_top",
    "grammatika",
    "lugat",
-   "farq"
+   "farq",
+   "xatoni_top"
   ],
   "ar": [
    "farq",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "photo",
   "quiz",
   "photo",
   "photo",
@@ -237,7 +236,8 @@
   "neon",
   "split",
   "glass",
-  "stripes"
+  "stripes",
+  "gradient"
  ],
  "paused": false,
  "done": {
