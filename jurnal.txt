@@ -1,2 +1,7 @@
-2026-12-02 21:00:59,690 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-03 02:00:01,509 INFO Kanalga chiqdi: 2026-12-03_0700_tong
+2026-12-03 02:00:19,525 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-03 02:49:31,085 WARNING AI xato (gemini-3.5-flash): The read operation timed out
+2026-12-03 02:52:01,129 WARNING AI xato (gemini-3.6-flash): The read operation timed out
+2026-12-03 02:54:34,364 WARNING AI xato (gemini-3.5-flash): The read operation timed out
+2026-12-03 02:57:04,401 WARNING AI xato (gemini-3.6-flash): The read operation timed out
+2026-12-03 02:57:45,863 INFO Post en/xatoni_top urinish 1: baho 10, ['Caption uzunligi talabga moslandi (450-720 belgi).', 'O‘zbek tili imlosi (o‘, g‘, ’) to‘g‘rilandi.', 'Grammatik qoida aniqroq va tushunarliroq bayon etildi.', 'Interaktivlikni oshirish uchun test (quiz) qo‘shildi.', 'Rasm matnlari belgilangan uzunlik cheklovlariga moslandi.']
+2026-12-03 03:00:47,529 INFO Kanalga chiqdi: 2026-12-03_0800_en
