@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "-ed qo‘shimchasining talaffuz qoidalari",
    "Sanalmaydigan oziq-ovqat otlari va ularning o‘lchov birliklari",
    "Conditionals iborasi: If worst comes to worst",
    "Kundalik iborali fe’llar: 'Wake up' va 'Get up' farqi",
@@ -60,7 +59,8 @@
    "Silent L harfi talaffuzi",
    "Make va Do fe’llarining farqi",
    "Farthest va Furthest o‘rtasidagi farq",
-   "Can modal fe’li va asosiy fe’l xatosi"
+   "Can modal fe’li va asosiy fe’l xatosi",
+   "May va Might modal fe’llarining tarixiy farqi"
   ],
   "ar": [
    "Uyga oid ibora: Bayti - baytuk (Mening uyim — sening uying)",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "kunning_sozi",
    "fakt",
    "grammatika",
    "test",
@@ -198,7 +197,8 @@
    "grammatika",
    "lugat",
    "farq",
-   "xatoni_top"
+   "xatoni_top",
+   "fakt"
   ],
   "ar": [
    "tarjima",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "photo",
   "gradient",
   "waves",
   "neon",
@@ -237,7 +236,8 @@
   "quiz",
   "photo",
   "neon",
-  "classic"
+  "classic",
+  "photo"
  ],
  "paused": false,
  "done": {
