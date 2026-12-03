@@ -1,42 +1,40 @@
-2026-12-03 03:01:04,444 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-03 04:47:37,997 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+2026-12-03 05:00:32,470 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-03 06:47:55,838 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
     "st
-2026-12-03 04:47:43,190 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+2026-12-03 06:48:00,235 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
     "st
-2026-12-03 04:47:52,106 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
+2026-12-03 06:48:10,855 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
     "st
-2026-12-03 04:47:56,530 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
+2026-12-03 06:48:19,565 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
     "st
-2026-12-03 04:48:08,007 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+2026-12-03 06:48:32,971 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
     "st
-2026-12-03 04:48:12,374 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "st
-2026-12-03 04:48:53,074 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "st
-2026-12-03 04:48:57,166 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 429 {
+2026-12-03 06:48:37,065 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
-2026-12-03 04:49:26,081 INFO Post ar/test urinish 1: baho 10, ['Caption matni 450 belgidan kam edi, mazmun boyitildi va kerakli uzunlikka yetkazildi', 'Barcha arabcha so‘z va gaplarga to‘liq harakatlar (tashkeel) qo‘yildi', '‘So‘roq olmoshi’ atamasi arab tili grammatikasiga mosroq bo‘lgan ‘so‘roq ismi’ (ismul istifhom) atamasiga almashtirildi', 'O‘zbek tili imlosi (o‘, g‘, ’) va tinish belgilari xalqaro standartga muvofiqlashtirildi', 'Rasm ichidagi matnlar qisqartirildi va harakatlar bilan boyitildi', 'Caption oxiriga spoiler bilan yashirilgan kichik vazifa qo‘shildi']
-2026-12-03 05:00:01,024 INFO Kanalga chiqdi: 2026-12-03_1000_ar
+2026-12-03 06:48:45,165 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
+2026-12-03 06:48:49,250 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
+2026-12-03 06:49:29,813 INFO Post ru/kunning_sozi urinish 1: baho 10, ['Matn uzunligi 450-720 belgigacha yetkazildi', 'O‘zbek tili imlosi (o‘, g‘, ’) qoidalarga muvofiq tuzatildi', 'Rus tilidagi so‘zlarga urg‘u (acute accent) qo‘yildi', 'Mantiqsiz sinonimlar o‘rniga aniq misollar va mashq qo‘shildi', 'Bilimni mustahkamlash uchun test qo‘shildi']
+2026-12-03 07:00:00,833 INFO Kanalga chiqdi: 2026-12-03_1200_ru
