@@ -125,7 +125,6 @@
    "Hikmatli so‘zlar: Vaqt va oltin haqida maqoldagi xato"
   ],
   "ru": [
-   "Rus tilida soatni aytish (В ... часов)",
    "Глаголы движения: «Идти» va «Ходить» farqi",
    "«Из» va «С» predloglari farqi",
    "Kelishik iborasi: «С глаз доло́й — из се́рдца вон»",
@@ -184,7 +183,8 @@
    "Roditelniy padejda inkor: «Net»",
    "Ибора: «Шило в мешке не утаишь»",
    "Egalik so‘roq olmoshlari: Чей? Чья? Чьё? Чьи?",
-   "Maqollar: Do‘stlik haqidagi maqol"
+   "Maqollar: Do‘stlik haqidagi maqol",
+   "Xatoni top: Tushlik vaqtidagi odob so‘zlari"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "xatoni_top"
   ],
   "ru": [
-   "test",
    "fakt",
    "ibora",
    "farq",
@@ -222,11 +221,11 @@
    "xatoni_top",
    "ibora",
    "kunning_sozi",
-   "grammatika"
+   "grammatika",
+   "xatoni_top"
   ]
  },
  "templates": [
-  "neon",
   "split",
   "glass",
   "stripes",
@@ -237,7 +236,8 @@
   "classic",
   "photo",
   "bigletter",
-  "split"
+  "split",
+  "waves"
  ],
  "paused": false,
  "done": {
