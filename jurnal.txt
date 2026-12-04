@@ -1,3 +1,8 @@
-2026-12-04 03:00:23,591 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-04 04:48:12,762 INFO Post ar/xatoni_top urinish 1: baho 10, ['«Cümledagi» turkcha imlo xatosi o‘zbek tilidagi «Jumladagi» so‘ziga tuzatildi.', 'Rasm matnidagi to‘g‘ri javob (الوَقْتُ كَالذَّهَبِ) savol berilishidan oldin javobni oshkor qilib qo‘ygani uchun topshiriq matniga almashtirildi.', 'Kaption uzunligi talab etilgan 450-720 belgi oralig‘iga moslashtirildi.', 'Arabcha misollardagi barcha kalit so‘zlarga to‘liq harakatlar (tashkeel) qo‘yildi va grammmatika atamasi (harf jari) to‘g‘ri qo‘llandi.']
-2026-12-04 05:00:01,402 INFO Kanalga chiqdi: 2026-12-04_1000_ar
+2026-12-04 05:00:18,814 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-04 06:47:14,347 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-04 06:47:38,137 INFO Post ru/xatoni_top urinish 1: baho 10, ['Rasm matnidagi kirill va lotin yozuvlari aralashmasi to‘g‘rilandi hamda o‘zbekcha lotin alifbosiga keltirildi.', '«Покушай» fe’lining uslubiy (stilistik) xatosi va uning muloqotdagi to‘g me’yorlari aniqroq tushuntirildi.', 'Post matni simvollari hajmi belgilangan me’yorga (450-720 belgi) moslashtirildi.']
+2026-12-04 07:00:01,318 INFO Kanalga chiqdi: 2026-12-04_1200_ru
