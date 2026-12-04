@@ -1,3 +1,2 @@
-2026-12-04 10:00:23,765 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-04 11:47:16,136 INFO Post en/ibora urinish 1: baho 9, ["Rasm subtitridagi tutuq belgisi to‘g‘rilandi (so'zlar -> so‘zlar).", "Sarlavhadagi g‘aliz 'bila olasizmi' birikmasi tabiiy 'bilasizmi' shakliga o‘zgartirildi.", "Fonetika qoidasiga to‘g‘ri kelmaydigan 'So‘zma-so‘z ma’nosi' qismi olib tashlanib, matn mazmuni va qoidasi aniqlashtirildi."]
-2026-12-04 12:00:01,366 INFO Kanalga chiqdi: 2026-12-04_1700_en
+2026-12-04 12:00:20,595 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-04 16:00:01,671 INFO Kanalga chiqdi: 2026-12-04_2100_tun
