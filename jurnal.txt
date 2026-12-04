@@ -1,8 +1,3 @@
-2026-12-04 05:00:18,814 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-04 06:47:14,347 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "st
-2026-12-04 06:47:38,137 INFO Post ru/xatoni_top urinish 1: baho 10, ['Rasm matnidagi kirill va lotin yozuvlari aralashmasi to‘g‘rilandi hamda o‘zbekcha lotin alifbosiga keltirildi.', '«Покушай» fe’lining uslubiy (stilistik) xatosi va uning muloqotdagi to‘g me’yorlari aniqroq tushuntirildi.', 'Post matni simvollari hajmi belgilangan me’yorga (450-720 belgi) moslashtirildi.']
-2026-12-04 07:00:01,318 INFO Kanalga chiqdi: 2026-12-04_1200_ru
+2026-12-04 07:00:21,861 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-04 07:47:17,907 INFO Post ar/farq urinish 1: baho 10, ["Arabcha 'هَٰذَا هَدِيَّةٌ' jumlasi grammatik jihatdan xato edi (muannas so'z uchun 'هَٰذِهِ' ishlatiladi), 'هَٰذِهِ هَدِيَّةٌ مِنْ أُمِّي' deb tuzatildi.", "Uzbekcha matndagi 'Kelin' so'zi 'Keling' deb va 'uzoqronish' degan imloviy xato 'uzoqlashish' deb tuzatildi.", "Arabcha misollarga to'liq harakatlar (tashkeel) qo'yildi va jumlalar me'yoriy fusha shakliga keltirildi.", "Matn uzunligi 450-720 belgi oralig'iga keltirildi va rasm matnlari belgilangan belgi cheklovlariga moslashtirildi."]
+2026-12-04 08:00:01,085 INFO Kanalga chiqdi: 2026-12-04_1300_ar
