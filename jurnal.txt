@@ -1,3 +1,3 @@
-2026-12-04 02:00:24,461 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-04 02:48:35,092 INFO Post en/tarjima urinish 1: baho 10, ['Rasm matnidagi apostrof belgisi to‘g‘ri tutuq/okina belgisi (g‘) bilan almashtirildi.', "Postdagi 'judayam' va 'soyaboningni' so‘zlari mos ravishda 'juda' hamda xushmuomala 'soyaboningizni' shakliga tuzatildi.", "Kaption uzunligi belgilangan 450-720 belgidan iborat me'yorga to‘g‘rilandi."]
-2026-12-04 03:00:01,344 INFO Kanalga chiqdi: 2026-12-04_0800_en
+2026-12-04 03:00:23,591 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-04 04:48:12,762 INFO Post ar/xatoni_top urinish 1: baho 10, ['«Cümledagi» turkcha imlo xatosi o‘zbek tilidagi «Jumladagi» so‘ziga tuzatildi.', 'Rasm matnidagi to‘g‘ri javob (الوَقْتُ كَالذَّهَبِ) savol berilishidan oldin javobni oshkor qilib qo‘ygani uchun topshiriq matniga almashtirildi.', 'Kaption uzunligi talab etilgan 450-720 belgi oralig‘iga moslashtirildi.', 'Arabcha misollardagi barcha kalit so‘zlarga to‘liq harakatlar (tashkeel) qo‘yildi va grammmatika atamasi (harf jari) to‘g‘ri qo‘llandi.']
+2026-12-04 05:00:01,402 INFO Kanalga chiqdi: 2026-12-04_1000_ar
