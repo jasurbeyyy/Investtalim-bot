@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Conditionals iborasi: If worst comes to worst",
    "Kundalik iborali fe’llar: 'Wake up' va 'Get up' farqi",
    "Talaffuzda 'ph' va 'gh' birikmalari",
    "Ob-havo va kiyim-kechak so‘z boyligi",
@@ -60,7 +59,8 @@
    "Farthest va Furthest o‘rtasidagi farq",
    "Can modal fe’li va asosiy fe’l xatosi",
    "May va Might modal fe’llarining tarixiy farqi",
-   "Ob-havo lug‘ati: Tarjima mashqi"
+   "Ob-havo lug‘ati: Tarjima mashqi",
+   "Talaffuzda 'Silent W' harfi qoidasi"
   ],
   "ar": [
    "Arab tilida so‘z turkumlari: Ism, fe’l va harf",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "grammatika",
    "test",
    "tarjima",
    "xatoni_top",
@@ -198,7 +197,8 @@
    "farq",
    "xatoni_top",
    "fakt",
-   "tarjima"
+   "tarjima",
+   "ibora"
   ],
   "ar": [
    "xatoni_top",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "stripes",
   "gradient",
   "quiz",
   "photo",
@@ -237,7 +236,8 @@
   "split",
   "waves",
   "stripes",
-  "quiz"
+  "quiz",
+  "gradient"
  ],
  "paused": false,
  "done": {
