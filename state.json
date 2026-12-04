@@ -125,7 +125,6 @@
    "Harfi jar: Min (مِنْ) va An (عَنْ) farqi"
   ],
   "ru": [
-   "Глаголы движения: «Идти» va «Ходить» farqi",
    "«Из» va «С» predloglari farqi",
    "Kelishik iborasi: «С глаз доло́й — из се́рдца вон»",
    "Mehnat va harakat haqida ruscha maqollar",
@@ -184,7 +183,8 @@
    "Ибора: «Шило в мешке не утаишь»",
    "Egalik so‘roq olmoshlari: Чей? Чья? Чьё? Чьи?",
    "Maqollar: Do‘stlik haqidagi maqol",
-   "Xatoni top: Tushlik vaqtidagi odob so‘zlari"
+   "Xatoni top: Tushlik vaqtidagi odob so‘zlari",
+   "Rod: Neuter gender words ending in -о and -е"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "farq"
   ],
   "ru": [
-   "fakt",
    "ibora",
    "farq",
    "tarjima",
@@ -222,11 +221,11 @@
    "ibora",
    "kunning_sozi",
    "grammatika",
-   "xatoni_top"
+   "xatoni_top",
+   "test"
   ]
  },
  "templates": [
-  "glass",
   "stripes",
   "gradient",
   "quiz",
@@ -237,7 +236,8 @@
   "bigletter",
   "split",
   "waves",
-  "stripes"
+  "stripes",
+  "quiz"
  ],
  "paused": false,
  "done": {
