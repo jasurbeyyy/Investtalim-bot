@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Sanalmaydigan oziq-ovqat otlari va ularning o‘lchov birliklari",
    "Conditionals iborasi: If worst comes to worst",
    "Kundalik iborali fe’llar: 'Wake up' va 'Get up' farqi",
    "Talaffuzda 'ph' va 'gh' birikmalari",
@@ -60,7 +59,8 @@
    "Make va Do fe’llarining farqi",
    "Farthest va Furthest o‘rtasidagi farq",
    "Can modal fe’li va asosiy fe’l xatosi",
-   "May va Might modal fe’llarining tarixiy farqi"
+   "May va Might modal fe’llarining tarixiy farqi",
+   "Ob-havo lug‘ati: Tarjima mashqi"
   ],
   "ar": [
    "Uyga oid ibora: Bayti - baytuk (Mening uyim — sening uying)",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "fakt",
    "grammatika",
    "test",
    "tarjima",
@@ -198,7 +197,8 @@
    "lugat",
    "farq",
    "xatoni_top",
-   "fakt"
+   "fakt",
+   "tarjima"
   ],
   "ar": [
    "tarjima",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "gradient",
   "waves",
   "neon",
   "split",
@@ -237,7 +236,8 @@
   "photo",
   "neon",
   "classic",
-  "photo"
+  "photo",
+  "bigletter"
  ],
  "paused": false,
  "done": {
