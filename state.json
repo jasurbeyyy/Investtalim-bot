@@ -63,7 +63,6 @@
    "Ob-havo lug‘ati: Tarjima mashqi"
   ],
   "ar": [
-   "Uyga oid ibora: Bayti - baytuk (Mening uyim — sening uying)",
    "Kunning so‘zi: كِتَابٌ (Kitob) - Ism turkumi",
    "Arab tilida so‘z turkumlari: Ism, fe’l va harf",
    "Arab tilida ikkilik shakli (Musanno)",
@@ -122,7 +121,8 @@
    "Ovqatlanishda 'Fi' (فِي) harfi jari qo'llanishi",
    "So‘zlashuv iboralari: Ahlan wa sahlan",
    "Bozor lug‘ati: Narxni so‘rash va miqdor",
-   "Ot gap: Mubtado va xabar moslashuvi (Jinsda)"
+   "Ot gap: Mubtado va xabar moslashuvi (Jinsda)",
+   "Hikmatli so‘zlar: Vaqt va oltin haqida maqoldagi xato"
   ],
   "ru": [
    "Rus tilida soatni aytish (В ... часов)",
@@ -201,7 +201,6 @@
    "tarjima"
   ],
   "ar": [
-   "tarjima",
    "grammatika",
    "xatoni_top",
    "dialog",
@@ -210,7 +209,8 @@
    "grammatika",
    "ibora",
    "test",
-   "kunning_sozi"
+   "kunning_sozi",
+   "xatoni_top"
   ],
   "ru": [
    "test",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "waves",
   "neon",
   "split",
   "glass",
@@ -237,7 +236,8 @@
   "neon",
   "classic",
   "photo",
-  "bigletter"
+  "bigletter",
+  "split"
  ],
  "paused": false,
  "done": {
