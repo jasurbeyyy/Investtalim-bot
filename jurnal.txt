@@ -1,4 +1,3 @@
-2026-12-04 08:00:21,836 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-04 09:01:10,921 WARNING Telegram tarmoq xatosi (getUpdates): [Errno 104] Connection reset by peer
-2026-12-04 09:48:28,302 INFO Post ru/test urinish 1: baho 9, ['Kapsiyondagi transliteratsiyada yozilgan ruscha misol (vkusnoye yabloko) kirill alifbosiga o‘tkazildi hamda test javobini kutilmaganda oshkor qilib qo‘ymasligi uchun boshqa so‘zga almashtirildi.', 'Kapsion uzunligi belgilangan standartga (450-720 belgi) moslab kengaytirildi va Uzbek Latin harflari (o‘, g‘) to‘g‘rilandi.']
-2026-12-04 10:00:01,718 INFO Kanalga chiqdi: 2026-12-04_1500_ru
+2026-12-04 10:00:23,765 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-04 11:47:16,136 INFO Post en/ibora urinish 1: baho 9, ["Rasm subtitridagi tutuq belgisi to‘g‘rilandi (so'zlar -> so‘zlar).", "Sarlavhadagi g‘aliz 'bila olasizmi' birikmasi tabiiy 'bilasizmi' shakliga o‘zgartirildi.", "Fonetika qoidasiga to‘g‘ri kelmaydigan 'So‘zma-so‘z ma’nosi' qismi olib tashlanib, matn mazmuni va qoidasi aniqlashtirildi."]
+2026-12-04 12:00:01,366 INFO Kanalga chiqdi: 2026-12-04_1700_en
