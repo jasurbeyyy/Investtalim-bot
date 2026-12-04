@@ -1,3 +1,4 @@
-2026-12-04 07:00:21,861 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-04 07:47:17,907 INFO Post ar/farq urinish 1: baho 10, ["Arabcha 'هَٰذَا هَدِيَّةٌ' jumlasi grammatik jihatdan xato edi (muannas so'z uchun 'هَٰذِهِ' ishlatiladi), 'هَٰذِهِ هَدِيَّةٌ مِنْ أُمِّي' deb tuzatildi.", "Uzbekcha matndagi 'Kelin' so'zi 'Keling' deb va 'uzoqronish' degan imloviy xato 'uzoqlashish' deb tuzatildi.", "Arabcha misollarga to'liq harakatlar (tashkeel) qo'yildi va jumlalar me'yoriy fusha shakliga keltirildi.", "Matn uzunligi 450-720 belgi oralig'iga keltirildi va rasm matnlari belgilangan belgi cheklovlariga moslashtirildi."]
-2026-12-04 08:00:01,085 INFO Kanalga chiqdi: 2026-12-04_1300_ar
+2026-12-04 08:00:21,836 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-04 09:01:10,921 WARNING Telegram tarmoq xatosi (getUpdates): [Errno 104] Connection reset by peer
+2026-12-04 09:48:28,302 INFO Post ru/test urinish 1: baho 9, ['Kapsiyondagi transliteratsiyada yozilgan ruscha misol (vkusnoye yabloko) kirill alifbosiga o‘tkazildi hamda test javobini kutilmaganda oshkor qilib qo‘ymasligi uchun boshqa so‘zga almashtirildi.', 'Kapsion uzunligi belgilangan standartga (450-720 belgi) moslab kengaytirildi va Uzbek Latin harflari (o‘, g‘) to‘g‘rilandi.']
+2026-12-04 10:00:01,718 INFO Kanalga chiqdi: 2026-12-04_1500_ru
