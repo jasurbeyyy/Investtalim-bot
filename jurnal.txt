@@ -1,3 +1,3 @@
-2026-12-05 07:00:22,848 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-05 07:47:20,448 INFO Post ar/test urinish 1: baho 10, ['Grammatika tushunchasi aniqlashtirildi: son ma’dudning birlik shaklidagi jinsiga qarab teskari moslashishi va ma’dud ko‘plik majrur bo‘lishi batafsil tushuntirildi', 'Matn hajmi 450-720 belgi oralig‘iga yetkazildi va o‘zbekcha lotin imlosidagi tuturuq va o‘/g‘ belgilari standartlashtirildi', "Rasm sarlavhasidagi arabcha ibora to‘g‘ri grammatik shaklga ('الأَعْدَادُ (٣ - ١٠)') keltirildi va harakatlandi"]
-2026-12-05 08:00:01,244 INFO Kanalga chiqdi: 2026-12-05_1300_ar
+2026-12-05 08:00:24,447 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-05 09:48:28,151 INFO Post ru/tarjima urinish 1: baho 10, ['"Noprotsessual fe\'l" atamasi to‘g‘ri grammatik atama — "tugallanmagan ko‘rinishdagi (несовершенный вид) fe’l" birikmasiga almashtirildi.', 'Uzbek tilidagi apostrof va tutuq belgilari standartga moslandi (o‘, fe’l).', 'Post matni hajmi 450-720 belgilar oralig‘iga keltirildi va aniqlik kiritildi.']
+2026-12-05 10:00:00,796 INFO Kanalga chiqdi: 2026-12-05_1500_ru
