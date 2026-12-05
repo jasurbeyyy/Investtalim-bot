@@ -1,2 +1,4 @@
-2026-12-04 21:01:19,731 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-05 02:00:01,971 INFO Kanalga chiqdi: 2026-12-05_0700_tong
+2026-12-05 02:00:21,058 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-05 02:47:13,975 INFO Post en/xatoni_top urinish 1: baho 10, ["O‘zbekcha tarjimada kelishik qo‘shimchasi to‘g‘rilandi ('Namangan' -> 'Namanganda').", 'Post matni uzunligi talab qilingan 450-720 belgi oralig‘iga yetkazildi.']
+2026-12-05 02:47:19,846 WARNING Telegram tarmoq xatosi (sendMessage): [Errno 104] Connection reset by peer
+2026-12-05 03:00:01,168 INFO Kanalga chiqdi: 2026-12-05_0800_en
