@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Talaffuzda 'ph' va 'gh' birikmalari",
    "Ob-havo va kiyim-kechak so‘z boyligi",
    "Kollokatsiya: 'Make a mistake' iborasi",
    "Modal fe’llar: Can va Could",
@@ -60,7 +59,8 @@
    "May va Might modal fe’llarining tarixiy farqi",
    "Ob-havo lug‘ati: Tarjima mashqi",
    "Talaffuzda 'Silent W' harfi qoidasi",
-   "Present Perfect bilan 'since' va 'for' ishlatilishi"
+   "Present Perfect bilan 'since' va 'for' ishlatilishi",
+   "‘Once in a blue moon’ iborasi"
   ],
   "ar": [
    "Tanishish va o‘zini tanishtirish iboralari",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "tarjima",
    "xatoni_top",
    "grammatika",
    "lugat",
@@ -198,7 +197,8 @@
    "fakt",
    "tarjima",
    "ibora",
-   "xatoni_top"
+   "xatoni_top",
+   "dialog"
   ],
   "ar": [
    "test",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "photo",
   "bigletter",
   "split",
   "waves",
@@ -237,7 +236,8 @@
   "waves",
   "stripes",
   "quiz",
-  "gradient"
+  "gradient",
+  "notebook"
  ],
  "paused": false,
  "done": {
