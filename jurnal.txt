@@ -1,3 +1,6 @@
-2026-12-05 08:00:24,447 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-05 09:48:28,151 INFO Post ru/tarjima urinish 1: baho 10, ['"Noprotsessual fe\'l" atamasi to‘g‘ri grammatik atama — "tugallanmagan ko‘rinishdagi (несовершенный вид) fe’l" birikmasiga almashtirildi.', 'Uzbek tilidagi apostrof va tutuq belgilari standartga moslandi (o‘, fe’l).', 'Post matni hajmi 450-720 belgilar oralig‘iga keltirildi va aniqlik kiritildi.']
-2026-12-05 10:00:00,796 INFO Kanalga chiqdi: 2026-12-05_1500_ru
+2026-12-05 10:00:40,547 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-05 11:16:00,300 WARNING Telegram tarmoq xatosi (getUpdates): Server disconnected without sending a response.
+2026-12-05 11:47:17,361 INFO Post en/dialog urinish 1: baho 10, ['"Odatingizcha" so‘zidagi xato tarjima "Odatda juda band bo‘laman" shaklida tuzatildi.', "Rasm osti matnidagi to‘g‘ri o‘zburchak tutuq belgisi (bo'ladigan -> bo‘ladigan) to‘g‘rilandi.", 'Kaption hajmi belgilangan talabga (450-720 belgi) keltirildi.']
+2026-12-05 11:57:22,254 WARNING Telegram tarmoq xatosi (getUpdates): Server disconnected without sending a response.
+2026-12-05 11:58:25,749 WARNING Telegram tarmoq xatosi (getUpdates): Server disconnected without sending a response.
+2026-12-05 12:00:00,871 INFO Kanalga chiqdi: 2026-12-05_1700_en
