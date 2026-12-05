@@ -125,7 +125,6 @@
    "Uzoqni ko‘rsatuvchi olmoshlar: Dhalika va Tilka"
   ],
   "ru": [
-   "«Из» va «С» predloglari farqi",
    "Kelishik iborasi: «С глаз доло́й — из се́рдца вон»",
    "Mehnat va harakat haqida ruscha maqollar",
    "Shifokorda: Kasallik va og‘riq haqida gapirish (У меня болит)",
@@ -184,7 +183,8 @@
    "Egalik so‘roq olmoshlari: Чей? Чья? Чьё? Чьи?",
    "Maqollar: Do‘stlik haqidagi maqol",
    "Xatoni top: Tushlik vaqtidagi odob so‘zlari",
-   "Rod: Neuter gender words ending in -о and -е"
+   "Rod: Neuter gender words ending in -о and -е",
+   "Часто путаемые слова: «Встать» va «Вставать»"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "grammatika"
   ],
   "ru": [
-   "ibora",
    "farq",
    "tarjima",
    "lugat",
@@ -222,11 +221,11 @@
    "kunning_sozi",
    "grammatika",
    "xatoni_top",
-   "test"
+   "test",
+   "kunning_sozi"
   ]
  },
  "templates": [
-  "photo",
   "neon",
   "classic",
   "photo",
@@ -237,7 +236,8 @@
   "quiz",
   "gradient",
   "photo",
-  "waves"
+  "waves",
+  "stripes"
  ],
  "paused": false,
  "done": {
