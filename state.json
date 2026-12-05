@@ -125,7 +125,6 @@
    "3 dan 10 gacha bo‘lgan sonlarning ma’dud bilan moslashuvi"
   ],
   "ru": [
-   "Kelishik iborasi: «С глаз доло́й — из се́рдца вон»",
    "Mehnat va harakat haqida ruscha maqollar",
    "Shifokorda: Kasallik va og‘riq haqida gapirish (У меня болит)",
    "Часто путаемые слова: «Положить» va «Класть»",
@@ -184,7 +183,8 @@
    "Maqollar: Do‘stlik haqidagi maqol",
    "Xatoni top: Tushlik vaqtidagi odob so‘zlari",
    "Rod: Neuter gender words ending in -о and -е",
-   "Часто путаемые слова: «Встать» va «Вставать»"
+   "Часто путаемые слова: «Встать» va «Вставать»",
+   "Kelasi murakkab zamon (Будущее сложное время)"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "test"
   ],
   "ru": [
-   "farq",
    "tarjima",
    "lugat",
    "xatoni_top",
@@ -222,11 +221,11 @@
    "grammatika",
    "xatoni_top",
    "test",
-   "kunning_sozi"
+   "kunning_sozi",
+   "tarjima"
   ]
  },
  "templates": [
-  "classic",
   "photo",
   "bigletter",
   "split",
@@ -237,7 +236,8 @@
   "photo",
   "waves",
   "stripes",
-  "quiz"
+  "quiz",
+  "gradient"
  ],
  "paused": false,
  "done": {
