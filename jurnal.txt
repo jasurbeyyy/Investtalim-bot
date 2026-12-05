@@ -1,3 +1,3 @@
-2026-12-05 03:00:18,689 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-05 04:47:21,098 INFO Post ar/grammatika urinish 1: baho 10, ['Arabcha so‘zlar va misollarga to‘liq harakatlar (tashkeel) berildi.', 'Grammatik atamalar (ismul-ishora lil-ba’id, g‘ayri oqil ko‘plik) aniqlashtirildi.', 'Post matnining uzunligi talab qilingan 450-720 belgi oralig‘iga keltirildi va O‘zbekcha lotin imlosi to‘g‘rilandi.']
-2026-12-05 05:00:01,199 INFO Kanalga chiqdi: 2026-12-05_1000_ar
+2026-12-05 05:00:19,998 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-05 06:47:12,568 INFO Post ru/kunning_sozi urinish 1: baho 10, ['Uzbek tilidagi harflar (o‘, g‘) va tutuq belgilari standartga moslandi.', 'Fe’l ko‘rinishlari (вид) izohi va sinonimlar uchun urg‘ular to‘g‘ri qo‘yildi.', 'Rasm ichidagi matn uzunlik cheklovlariga va grammatika qoidalariga moslashtirildi.']
+2026-12-05 07:00:01,354 INFO Kanalga chiqdi: 2026-12-05_1200_ru
