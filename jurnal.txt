@@ -1,6 +1,2 @@
-2026-12-05 12:00:35,688 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-05 12:32:09,534 WARNING Telegram tarmoq xatosi (getUpdates): Server disconnected without sending a response.
-2026-12-05 12:33:28,499 WARNING Telegram tarmoq xatosi (getUpdates): Server disconnected without sending a response.
-2026-12-05 15:17:12,274 WARNING Telegram tarmoq xatosi (getUpdates): Server disconnected without sending a response.
-2026-12-05 15:20:12,076 WARNING Telegram tarmoq xatosi (getUpdates): Server disconnected without sending a response.
-2026-12-05 16:00:01,226 INFO Kanalga chiqdi: 2026-12-05_2100_tun
+2026-12-05 16:00:34,893 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-05 16:00:35,595 INFO Navbatdagi post: 2026-12-06 07:00:00+05:00. 02:00 gacha kutiladi.
