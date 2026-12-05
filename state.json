@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Kundalik iborali fe’llar: 'Wake up' va 'Get up' farqi",
    "Talaffuzda 'ph' va 'gh' birikmalari",
    "Ob-havo va kiyim-kechak so‘z boyligi",
    "Kollokatsiya: 'Make a mistake' iborasi",
@@ -60,7 +59,8 @@
    "Can modal fe’li va asosiy fe’l xatosi",
    "May va Might modal fe’llarining tarixiy farqi",
    "Ob-havo lug‘ati: Tarjima mashqi",
-   "Talaffuzda 'Silent W' harfi qoidasi"
+   "Talaffuzda 'Silent W' harfi qoidasi",
+   "Present Perfect bilan 'since' va 'for' ishlatilishi"
   ],
   "ar": [
    "Arab tilida so‘z turkumlari: Ism, fe’l va harf",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "test",
    "tarjima",
    "xatoni_top",
    "grammatika",
@@ -198,7 +197,8 @@
    "xatoni_top",
    "fakt",
    "tarjima",
-   "ibora"
+   "ibora",
+   "xatoni_top"
   ],
   "ar": [
    "xatoni_top",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "gradient",
   "quiz",
   "photo",
   "neon",
@@ -237,7 +236,8 @@
   "waves",
   "stripes",
   "quiz",
-  "gradient"
+  "gradient",
+  "photo"
  ],
  "paused": false,
  "done": {
