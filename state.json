@@ -63,7 +63,6 @@
    "Present Perfect bilan 'since' va 'for' ishlatilishi"
   ],
   "ar": [
-   "Arab tilida so‘z turkumlari: Ism, fe’l va harf",
    "Arab tilida ikkilik shakli (Musanno)",
    "Tanishish va o‘zini tanishtirish iboralari",
    "Xato top: Vaqtlashish iborasi (تُصْبِحُ عَلَى خَيْرٍ)",
@@ -122,7 +121,8 @@
    "Bozor lug‘ati: Narxni so‘rash va miqdor",
    "Ot gap: Mubtado va xabar moslashuvi (Jinsda)",
    "Hikmatli so‘zlar: Vaqt va oltin haqida maqoldagi xato",
-   "Harfi jar: Min (مِنْ) va An (عَنْ) farqi"
+   "Harfi jar: Min (مِنْ) va An (عَنْ) farqi",
+   "Uzoqni ko‘rsatuvchi olmoshlar: Dhalika va Tilka"
   ],
   "ru": [
    "«Из» va «С» predloglari farqi",
@@ -201,7 +201,6 @@
    "xatoni_top"
   ],
   "ar": [
-   "xatoni_top",
    "dialog",
    "test",
    "farq",
@@ -210,7 +209,8 @@
    "test",
    "kunning_sozi",
    "xatoni_top",
-   "farq"
+   "farq",
+   "grammatika"
   ],
   "ru": [
    "ibora",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "quiz",
   "photo",
   "neon",
   "classic",
@@ -237,7 +236,8 @@
   "stripes",
   "quiz",
   "gradient",
-  "photo"
+  "photo",
+  "waves"
  ],
  "paused": false,
  "done": {
