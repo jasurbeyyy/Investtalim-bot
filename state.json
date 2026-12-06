@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Kollokatsiya: 'Make a mistake' iborasi",
    "Modal fe’llar: Can va Could",
    "Borrow va Lend fe’llarining farqi",
    "'Travel' va 'Trip' so‘zlarining farqi",
@@ -60,7 +59,8 @@
    "Talaffuzda 'Silent W' harfi qoidasi",
    "Present Perfect bilan 'since' va 'for' ishlatilishi",
    "‘Once in a blue moon’ iborasi",
-   "Affect va Effect o‘rtasidagi farq"
+   "Affect va Effect o‘rtasidagi farq",
+   "Aniq artikl 'The' va o‘ziga xos narsalar"
   ],
   "ar": [
    "Arab tilida muannas (jins) ko‘pligi: Idorada",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "grammatika",
    "lugat",
    "farq",
    "xatoni_top",
@@ -198,7 +197,8 @@
    "ibora",
    "xatoni_top",
    "dialog",
-   "lugat"
+   "lugat",
+   "grammatika"
   ],
   "ar": [
    "grammatika",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "gradient",
   "photo",
   "waves",
   "stripes",
@@ -237,7 +236,8 @@
   "bigletter",
   "glass",
   "waves",
-  "classic"
+  "classic",
+  "notebook"
  ],
  "paused": false,
  "done": {
