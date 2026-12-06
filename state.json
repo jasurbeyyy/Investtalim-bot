@@ -63,7 +63,6 @@
    "Affect va Effect o‘rtasidagi farq"
   ],
   "ar": [
-   "Tanishish va o‘zini tanishtirish iboralari",
    "Xato top: Vaqtlashish iborasi (تُصْبِحُ عَلَى خَيْرٍ)",
    "Arab tilida muannas (jins) ko‘pligi: Idorada",
    "Xayrlashuv iboralari: Ma’as-salāmah va Ilal-liqā’",
@@ -122,7 +121,8 @@
    "Hikmatli so‘zlar: Vaqt va oltin haqida maqoldagi xato",
    "Harfi jar: Min (مِنْ) va An (عَنْ) farqi",
    "Uzoqni ko‘rsatuvchi olmoshlar: Dhalika va Tilka",
-   "3 dan 10 gacha bo‘lgan sonlarning ma’dud bilan moslashuvi"
+   "3 dan 10 gacha bo‘lgan sonlarning ma’dud bilan moslashuvi",
+   "Idofa va sifat birikmasi dialogda"
   ],
   "ru": [
    "Mehnat va harakat haqida ruscha maqollar",
@@ -201,7 +201,6 @@
    "lugat"
   ],
   "ar": [
-   "test",
    "farq",
    "grammatika",
    "ibora",
@@ -210,7 +209,8 @@
    "xatoni_top",
    "farq",
    "grammatika",
-   "test"
+   "test",
+   "dialog"
   ],
   "ru": [
    "tarjima",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "split",
   "waves",
   "stripes",
   "quiz",
@@ -237,7 +236,8 @@
   "quiz",
   "gradient",
   "notebook",
-  "neon"
+  "neon",
+  "bigletter"
  ],
  "paused": false,
  "done": {
