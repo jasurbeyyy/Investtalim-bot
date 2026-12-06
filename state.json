@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Ob-havo va kiyim-kechak so‘z boyligi",
    "Kollokatsiya: 'Make a mistake' iborasi",
    "Modal fe’llar: Can va Could",
    "Borrow va Lend fe’llarining farqi",
@@ -60,7 +59,8 @@
    "Ob-havo lug‘ati: Tarjima mashqi",
    "Talaffuzda 'Silent W' harfi qoidasi",
    "Present Perfect bilan 'since' va 'for' ishlatilishi",
-   "‘Once in a blue moon’ iborasi"
+   "‘Once in a blue moon’ iborasi",
+   "Affect va Effect o‘rtasidagi farq"
   ],
   "ar": [
    "Tanishish va o‘zini tanishtirish iboralari",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "xatoni_top",
    "grammatika",
    "lugat",
    "farq",
@@ -198,7 +197,8 @@
    "tarjima",
    "ibora",
    "xatoni_top",
-   "dialog"
+   "dialog",
+   "lugat"
   ],
   "ar": [
    "test",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "bigletter",
   "split",
   "waves",
   "stripes",
@@ -237,7 +236,8 @@
   "stripes",
   "quiz",
   "gradient",
-  "notebook"
+  "notebook",
+  "neon"
  ],
  "paused": false,
  "done": {
