@@ -1,5 +1,2 @@
-2026-12-06 10:00:19,064 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-06 11:49:30,560 WARNING AI xato (gemini-3.5-flash): The read operation timed out
-2026-12-06 11:52:00,687 WARNING AI xato (gemini-3.6-flash): The read operation timed out
-2026-12-06 11:52:28,306 INFO Post en/grammatika urinish 1: baho 10, ['Ingliz tilidagi misollarda so‘zlar o‘rtasidagi noo‘rin katta harflar kichik harflarga to‘g‘rilandi (the sun, the moon)', 'O‘zbekcha matndagi o‘ va tutuq belgilari to‘g‘ri shablonda yozildi', 'Post matni hajmi belgilangan me’yorga (450-720 belgi) keltirildi']
-2026-12-06 12:00:01,422 INFO Kanalga chiqdi: 2026-12-06_1700_en
+2026-12-06 12:00:18,945 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-06 16:00:01,139 INFO Kanalga chiqdi: 2026-12-06_2100_tun
