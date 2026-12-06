@@ -63,7 +63,6 @@
    "Affect va Effect o‘rtasidagi farq"
   ],
   "ar": [
-   "Xato top: Vaqtlashish iborasi (تُصْبِحُ عَلَى خَيْرٍ)",
    "Arab tilida muannas (jins) ko‘pligi: Idorada",
    "Xayrlashuv iboralari: Ma’as-salāmah va Ilal-liqā’",
    "Fe’li moziy (O‘tgan zamon fe’li) sodda ko‘rinishi",
@@ -122,7 +121,8 @@
    "Harfi jar: Min (مِنْ) va An (عَنْ) farqi",
    "Uzoqni ko‘rsatuvchi olmoshlar: Dhalika va Tilka",
    "3 dan 10 gacha bo‘lgan sonlarning ma’dud bilan moslashuvi",
-   "Idofa va sifat birikmasi dialogda"
+   "Idofa va sifat birikmasi dialogda",
+   "Ko‘rsatish olmoshlari: Ko‘plikda Ha'ula'i va Ula'ika"
   ],
   "ru": [
    "Shifokorda: Kasallik va og‘riq haqida gapirish (У меня болит)",
@@ -201,7 +201,6 @@
    "lugat"
   ],
   "ar": [
-   "farq",
    "grammatika",
    "ibora",
    "test",
@@ -210,7 +209,8 @@
    "farq",
    "grammatika",
    "test",
-   "dialog"
+   "dialog",
+   "lugat"
   ],
   "ru": [
    "lugat",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "stripes",
   "quiz",
   "gradient",
   "photo",
@@ -237,7 +236,8 @@
   "notebook",
   "neon",
   "bigletter",
-  "glass"
+  "glass",
+  "waves"
  ],
  "paused": false,
  "done": {
