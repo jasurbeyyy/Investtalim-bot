@@ -1,2 +1,3 @@
-2026-12-05 21:01:21,328 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-06 02:00:00,467 INFO Kanalga chiqdi: 2026-12-06_0700_tong
+2026-12-06 02:00:16,179 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-06 02:47:59,599 INFO Post en/lugat urinish 1: baho 10, ["Mavzu nomidagi 'Suares' so‘zidagi xatolik tuzatildi.", 'O‘zbekcha apostrof hamda o‘/g‘ harflarining yozilishi standartlashtirildi.', "Mavzuni yanada to‘liqroq yoritish uchun 'Effect' so‘ziga ham alohida misol qo‘shildi va post uzunligi (632 belgi) talabga moslashtirildi."]
+2026-12-06 03:00:00,861 INFO Kanalga chiqdi: 2026-12-06_0800_en
