@@ -125,7 +125,6 @@
    "Ko‘rsatish olmoshlari: Ko‘plikda Ha'ula'i va Ula'ika"
   ],
   "ru": [
-   "Shifokorda: Kasallik va og‘riq haqida gapirish (У меня болит)",
    "Часто путаемые слова: «Положить» va «Класть»",
    "Наречие времени: Вчера (Kecha)",
    "«Го́лод не тётка» maqolining kelib chiqishi",
@@ -184,7 +183,8 @@
    "Rod: Neuter gender words ending in -о and -е",
    "Часто путаемые слова: «Встать» va «Вставать»",
    "Kelasi murakkab zamon (Будущее сложное время)",
-   "«Буду» va «Стану» kelasi zamon fe’llari farqi"
+   "«Буду» va «Стану» kelasi zamon fe’llari farqi",
+   "Kelasi zamon rejalari: Fe'l iboralari"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "lugat"
   ],
   "ru": [
-   "lugat",
    "xatoni_top",
    "ibora",
    "kunning_sozi",
@@ -222,11 +221,11 @@
    "test",
    "kunning_sozi",
    "tarjima",
-   "farq"
+   "farq",
+   "lugat"
   ]
  },
  "templates": [
-  "quiz",
   "gradient",
   "photo",
   "waves",
@@ -237,7 +236,8 @@
   "neon",
   "bigletter",
   "glass",
-  "waves"
+  "waves",
+  "classic"
  ],
  "paused": false,
  "done": {
