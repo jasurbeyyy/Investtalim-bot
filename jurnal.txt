@@ -1,3 +1,3 @@
-2026-12-06 07:00:23,160 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-06 07:48:43,701 INFO Post ar/lugat urinish 1: baho 10, ['Arabcha so‘zlar va misollarga to‘liq harakatlar (tashkeel) qo‘yildi.', 'Ko‘rsatish olmoshlari faqat oqil (insonlar) ko‘pligi uchun ishlatilishi haqidagi qoida aniqlashtirildi.', 'Matn hajmi 450-720 belgi talabiga moslab kengaytirildi va ikkinchi misol qo‘shildi.', 'Hashtaglar ajratilib, to‘g‘ri formatga keltirildi.']
-2026-12-06 08:00:00,797 INFO Kanalga chiqdi: 2026-12-06_1300_ar
+2026-12-06 08:00:20,716 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-06 09:47:21,692 INFO Post ru/lugat urinish 1: baho 10, ["Uzbek matnidagi 'орзуни' so'zida kirill harflari tuzatildi ('orzuni').", "Fe'llarga grammatik belgilashlar (НСВ/СВ) va birikish qoidalari qo'shildi.", "Matn uzunligi talab qilingan 450-720 belgi oralig'iga keltirildi."]
+2026-12-06 10:00:01,197 INFO Kanalga chiqdi: 2026-12-06_1500_ru
