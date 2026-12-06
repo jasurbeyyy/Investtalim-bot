@@ -125,7 +125,6 @@
    "Idofa va sifat birikmasi dialogda"
   ],
   "ru": [
-   "Mehnat va harakat haqida ruscha maqollar",
    "Shifokorda: Kasallik va og‘riq haqida gapirish (У меня болит)",
    "Часто путаемые слова: «Положить» va «Класть»",
    "Наречие времени: Вчера (Kecha)",
@@ -184,7 +183,8 @@
    "Xatoni top: Tushlik vaqtidagi odob so‘zlari",
    "Rod: Neuter gender words ending in -о and -е",
    "Часто путаемые слова: «Встать» va «Вставать»",
-   "Kelasi murakkab zamon (Будущее сложное время)"
+   "Kelasi murakkab zamon (Будущее сложное время)",
+   "«Буду» va «Стану» kelasi zamon fe’llari farqi"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "dialog"
   ],
   "ru": [
-   "tarjima",
    "lugat",
    "xatoni_top",
    "ibora",
@@ -222,11 +221,11 @@
    "xatoni_top",
    "test",
    "kunning_sozi",
-   "tarjima"
+   "tarjima",
+   "farq"
   ]
  },
  "templates": [
-  "waves",
   "stripes",
   "quiz",
   "gradient",
@@ -237,7 +236,8 @@
   "gradient",
   "notebook",
   "neon",
-  "bigletter"
+  "bigletter",
+  "glass"
  ],
  "paused": false,
  "done": {
