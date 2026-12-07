@@ -125,7 +125,6 @@
    "Kunning so‘zi: Uy lug‘ati – Gurfa (غُرْفَةٌ)"
   ],
   "ru": [
-   "Часто путаемые слова: «Положить» va «Класть»",
    "Наречие времени: Вчера (Kecha)",
    "«Го́лод не тётка» maqolining kelib chiqishi",
    "Rod: Мужской va Женский родda «он» va «она» almashinuvi",
@@ -184,7 +183,8 @@
    "Часто путаемые слова: «Встать» va «Вставать»",
    "Kelasi murakkab zamon (Будущее сложное время)",
    "«Буду» va «Стану» kelasi zamon fe’llari farqi",
-   "Kelasi zamon rejalari: Fe'l iboralari"
+   "Kelasi zamon rejalari: Fe'l iboralari",
+   "Часто путаемые слова: «Эффективный» va «Эффектный»"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "kunning_sozi"
   ],
   "ru": [
-   "xatoni_top",
    "ibora",
    "kunning_sozi",
    "grammatika",
@@ -222,11 +221,11 @@
    "kunning_sozi",
    "tarjima",
    "farq",
-   "lugat"
+   "lugat",
+   "test"
   ]
  },
  "templates": [
-  "stripes",
   "quiz",
   "gradient",
   "notebook",
@@ -237,7 +236,8 @@
   "classic",
   "notebook",
   "photo",
-  "stripes"
+  "stripes",
+  "quiz"
  ],
  "paused": false,
  "done": {
