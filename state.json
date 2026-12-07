@@ -63,7 +63,6 @@
    "Imtihon iboralari: 'On the other hand' iborasi"
   ],
   "ar": [
-   "Xayrlashuv iboralari: Ma’as-salāmah va Ilal-liqā’",
    "Fe’li moziy (O‘tgan zamon fe’li) sodda ko‘rinishi",
    "Fe’li muzori’ (Hozirgi-kelasi zamon fe’li) va uning qo‘llanishi",
    "Xato top: Harf va Ismning birikishi (Jar harflari)",
@@ -122,7 +121,8 @@
    "3 dan 10 gacha bo‘lgan sonlarning ma’dud bilan moslashuvi",
    "Idofa va sifat birikmasi dialogda",
    "Ko‘rsatish olmoshlari: Ko‘plikda Ha'ula'i va Ula'ika",
-   "Kunning so‘zi: Uy lug‘ati – Gurfa (غُرْفَةٌ)"
+   "Kunning so‘zi: Uy lug‘ati – Gurfa (غُرْفَةٌ)",
+   "Idofada al- aniqlik artiklining xato qo'llanishi"
   ],
   "ru": [
    "Наречие времени: Вчера (Kecha)",
@@ -201,7 +201,6 @@
    "ibora"
   ],
   "ar": [
-   "ibora",
    "test",
    "kunning_sozi",
    "xatoni_top",
@@ -210,7 +209,8 @@
    "test",
    "dialog",
    "lugat",
-   "kunning_sozi"
+   "kunning_sozi",
+   "xatoni_top"
   ],
   "ru": [
    "ibora",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "quiz",
   "gradient",
   "notebook",
   "neon",
@@ -237,7 +236,8 @@
   "notebook",
   "photo",
   "stripes",
-  "quiz"
+  "quiz",
+  "glass"
  ],
  "paused": false,
  "done": {
