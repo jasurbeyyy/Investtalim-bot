@@ -1,3 +1,3 @@
-2026-12-07 07:00:22,983 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-07 07:47:14,046 INFO Post ar/xatoni_top urinish 1: baho 10, ["Matin uzunligi talab qilingan 450-720 belgi oralig'iga moslashtirildi", "O'zbekcha matndagi tutuq belgilari va o' hamda g' harflari standart ko'rinishga (o‘, g‘) keltirildi", "Idofa grammatik qoidasi to'liqroq va aniqroq tushuntirildi (muzof va muzofun ilayh atamalari qo'llanildi)"]
-2026-12-07 08:00:01,637 INFO Kanalga chiqdi: 2026-12-07_1300_ar
+2026-12-07 08:00:21,369 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-07 09:47:25,893 INFO Post ru/xatoni_top urinish 1: baho 10, ['Buzilgan va tushunarsiz spoiler matni to‘liq qayta yozildi va grammatik qoida (Винительный падеж vs Предложный падеж) aniq tushuntirildi.', 'Maqol varianti aniqlashtirildi: xato sifatida «в лесу» berilib, to‘g‘ri varianti «в лес» ekani ko‘rsatildi.', "Post matni belgilar soni me'yoriga (450-720 belgi) keltirildi.", 'Rasm matnlaridagi imlo xatolari to‘g‘rilandi va belgi cheklovlariga moslashtirildi.']
+2026-12-07 10:00:01,265 INFO Kanalga chiqdi: 2026-12-07_1500_ru
