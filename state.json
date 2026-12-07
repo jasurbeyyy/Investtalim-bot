@@ -63,7 +63,6 @@
    "Imtihon iboralari: 'On the other hand' iborasi"
   ],
   "ar": [
-   "Arab tilida muannas (jins) ko‘pligi: Idorada",
    "Xayrlashuv iboralari: Ma’as-salāmah va Ilal-liqā’",
    "Fe’li moziy (O‘tgan zamon fe’li) sodda ko‘rinishi",
    "Fe’li muzori’ (Hozirgi-kelasi zamon fe’li) va uning qo‘llanishi",
@@ -122,7 +121,8 @@
    "Uzoqni ko‘rsatuvchi olmoshlar: Dhalika va Tilka",
    "3 dan 10 gacha bo‘lgan sonlarning ma’dud bilan moslashuvi",
    "Idofa va sifat birikmasi dialogda",
-   "Ko‘rsatish olmoshlari: Ko‘plikda Ha'ula'i va Ula'ika"
+   "Ko‘rsatish olmoshlari: Ko‘plikda Ha'ula'i va Ula'ika",
+   "Kunning so‘zi: Uy lug‘ati – Gurfa (غُرْفَةٌ)"
   ],
   "ru": [
    "Часто путаемые слова: «Положить» va «Класть»",
@@ -201,7 +201,6 @@
    "ibora"
   ],
   "ar": [
-   "grammatika",
    "ibora",
    "test",
    "kunning_sozi",
@@ -210,7 +209,8 @@
    "grammatika",
    "test",
    "dialog",
-   "lugat"
+   "lugat",
+   "kunning_sozi"
   ],
   "ru": [
    "xatoni_top",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "waves",
   "stripes",
   "quiz",
   "gradient",
@@ -237,7 +236,8 @@
   "waves",
   "classic",
   "notebook",
-  "photo"
+  "photo",
+  "stripes"
  ],
  "paused": false,
  "done": {
