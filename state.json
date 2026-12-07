@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Borrow va Lend fe’llarining farqi",
    "'Travel' va 'Trip' so‘zlarining farqi",
    "Pay attention kollokatsiyasi",
    "Sog‘liq va shifokor qabuli so‘zlari",
@@ -60,7 +59,8 @@
    "‘Once in a blue moon’ iborasi",
    "Affect va Effect o‘rtasidagi farq",
    "Aniq artikl 'The' va o‘ziga xos narsalar",
-   "Imtihon iboralari: 'On the other hand' iborasi"
+   "Imtihon iboralari: 'On the other hand' iborasi",
+   "Modal fe’llar: Can va Could yordamida iltimos qilish"
   ],
   "ar": [
    "Fe’li moziy (O‘tgan zamon fe’li) sodda ko‘rinishi",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "farq",
    "xatoni_top",
    "fakt",
    "tarjima",
@@ -198,7 +197,8 @@
    "dialog",
    "lugat",
    "grammatika",
-   "ibora"
+   "ibora",
+   "dialog"
   ],
   "ar": [
    "test",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "notebook",
   "neon",
   "bigletter",
   "glass",
@@ -237,7 +236,8 @@
   "stripes",
   "quiz",
   "glass",
-  "split"
+  "split",
+  "neon"
  ],
  "paused": false,
  "done": {
