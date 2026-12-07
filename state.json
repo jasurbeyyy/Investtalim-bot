@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Modal fe’llar: Can va Could",
    "Borrow va Lend fe’llarining farqi",
    "'Travel' va 'Trip' so‘zlarining farqi",
    "Pay attention kollokatsiyasi",
@@ -60,7 +59,8 @@
    "Present Perfect bilan 'since' va 'for' ishlatilishi",
    "‘Once in a blue moon’ iborasi",
    "Affect va Effect o‘rtasidagi farq",
-   "Aniq artikl 'The' va o‘ziga xos narsalar"
+   "Aniq artikl 'The' va o‘ziga xos narsalar",
+   "Imtihon iboralari: 'On the other hand' iborasi"
   ],
   "ar": [
    "Arab tilida muannas (jins) ko‘pligi: Idorada",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "lugat",
    "farq",
    "xatoni_top",
    "fakt",
@@ -198,7 +197,8 @@
    "xatoni_top",
    "dialog",
    "lugat",
-   "grammatika"
+   "grammatika",
+   "ibora"
   ],
   "ar": [
    "grammatika",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "photo",
   "waves",
   "stripes",
   "quiz",
@@ -237,7 +236,8 @@
   "glass",
   "waves",
   "classic",
-  "notebook"
+  "notebook",
+  "photo"
  ],
  "paused": false,
  "done": {
