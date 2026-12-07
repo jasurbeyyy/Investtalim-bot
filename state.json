@@ -125,7 +125,6 @@
    "Idofada al- aniqlik artiklining xato qo'llanishi"
   ],
   "ru": [
-   "Наречие времени: Вчера (Kecha)",
    "«Го́лод не тётка» maqolining kelib chiqishi",
    "Rod: Мужской va Женский родda «он» va «она» almashinuvi",
    "Do‘stlik haqida ruscha maqollar",
@@ -184,7 +183,8 @@
    "Kelasi murakkab zamon (Будущее сложное время)",
    "«Буду» va «Стану» kelasi zamon fe’llari farqi",
    "Kelasi zamon rejalari: Fe'l iboralari",
-   "Часто путаемые слова: «Эффективный» va «Эффектный»"
+   "Часто путаемые слова: «Эффективный» va «Эффектный»",
+   "Xatoni top: Maqoldagi predlog va kelishik «Работа не волк...»"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "xatoni_top"
   ],
   "ru": [
-   "ibora",
    "kunning_sozi",
    "grammatika",
    "xatoni_top",
@@ -222,11 +221,11 @@
    "tarjima",
    "farq",
    "lugat",
-   "test"
+   "test",
+   "xatoni_top"
   ]
  },
  "templates": [
-  "gradient",
   "notebook",
   "neon",
   "bigletter",
@@ -237,7 +236,8 @@
   "photo",
   "stripes",
   "quiz",
-  "glass"
+  "glass",
+  "split"
  ],
  "paused": false,
  "done": {
