@@ -1,3 +1,4 @@
-2026-12-07 08:00:21,369 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-07 09:47:25,893 INFO Post ru/xatoni_top urinish 1: baho 10, ['Buzilgan va tushunarsiz spoiler matni to‘liq qayta yozildi va grammatik qoida (Винительный падеж vs Предложный падеж) aniq tushuntirildi.', 'Maqol varianti aniqlashtirildi: xato sifatida «в лесу» berilib, to‘g‘ri varianti «в лес» ekani ko‘rsatildi.', "Post matni belgilar soni me'yoriga (450-720 belgi) keltirildi.", 'Rasm matnlaridagi imlo xatolari to‘g‘rilandi va belgi cheklovlariga moslashtirildi.']
-2026-12-07 10:00:01,265 INFO Kanalga chiqdi: 2026-12-07_1500_ru
+2026-12-07 10:00:29,349 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-07 11:49:30,457 WARNING AI xato (gemini-3.5-flash): The read operation timed out
+2026-12-07 11:53:23,713 INFO Post en/dialog urinish 1: baho 10, ['Muloqotdagi tarjima yanada tabiiy va aniq shaklga keltirildi.', 'Post matni uzunligi talab qilingan 450-720 belgi oralig‘iga muvofiqlashtirildi.']
+2026-12-07 12:00:01,853 INFO Kanalga chiqdi: 2026-12-07_1700_en
