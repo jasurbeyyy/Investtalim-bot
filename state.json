@@ -125,7 +125,6 @@
    "Ibora: Oila haqi (Ahli oila)"
   ],
   "ru": [
-   "«Го́лод не тётка» maqolining kelib chiqishi",
    "Rod: Мужской va Женский родda «он» va «она» almashinuvi",
    "Do‘stlik haqida ruscha maqollar",
    "Часто путаемые слова: «Поступить» va «Поступиться»",
@@ -184,7 +183,8 @@
    "«Буду» va «Стану» kelasi zamon fe’llari farqi",
    "Kelasi zamon rejalari: Fe'l iboralari",
    "Часто путаемые слова: «Эффективный» va «Эффектный»",
-   "Xatoni top: Maqoldagi predlog va kelishik «Работа не волк...»"
+   "Xatoni top: Maqoldagi predlog va kelishik «Работа не волк...»",
+   "Rod: Umumiy jins otlari (Общий род)"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "ibora"
   ],
   "ru": [
-   "kunning_sozi",
    "grammatika",
    "xatoni_top",
    "test",
@@ -222,11 +221,11 @@
    "farq",
    "lugat",
    "test",
-   "xatoni_top"
+   "xatoni_top",
+   "kunning_sozi"
   ]
  },
  "templates": [
-  "glass",
   "waves",
   "classic",
   "notebook",
@@ -237,7 +236,8 @@
   "split",
   "neon",
   "notebook",
-  "stripes"
+  "stripes",
+  "gradient"
  ],
  "paused": false,
  "done": {
