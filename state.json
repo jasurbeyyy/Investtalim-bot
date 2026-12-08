@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "'Travel' va 'Trip' so‘zlarining farqi",
    "Pay attention kollokatsiyasi",
    "Sog‘liq va shifokor qabuli so‘zlari",
    "‘Catch a cold’ va ‘Take a break’ kollokatsiyalari",
@@ -60,7 +59,8 @@
    "Affect va Effect o‘rtasidagi farq",
    "Aniq artikl 'The' va o‘ziga xos narsalar",
    "Imtihon iboralari: 'On the other hand' iborasi",
-   "Modal fe’llar: Can va Could yordamida iltimos qilish"
+   "Modal fe’llar: Can va Could yordamida iltimos qilish",
+   "Present Continuous zamonida harakat fe’llari"
   ],
   "ar": [
    "Fe’li moziy (O‘tgan zamon fe’li) sodda ko‘rinishi",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "xatoni_top",
    "fakt",
    "tarjima",
    "ibora",
@@ -198,7 +197,8 @@
    "lugat",
    "grammatika",
    "ibora",
-   "dialog"
+   "dialog",
+   "lugat"
   ],
   "ar": [
    "test",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "neon",
   "bigletter",
   "glass",
   "waves",
@@ -237,7 +236,8 @@
   "quiz",
   "glass",
   "split",
-  "neon"
+  "neon",
+  "notebook"
  ],
  "paused": false,
  "done": {
