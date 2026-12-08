@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Pay attention kollokatsiyasi",
    "Sog‘liq va shifokor qabuli so‘zlari",
    "‘Catch a cold’ va ‘Take a break’ kollokatsiyalari",
    "Hozirgi tugallangan zamon: Present Perfect",
@@ -60,7 +59,8 @@
    "Aniq artikl 'The' va o‘ziga xos narsalar",
    "Imtihon iboralari: 'On the other hand' iborasi",
    "Modal fe’llar: Can va Could yordamida iltimos qilish",
-   "Present Continuous zamonida harakat fe’llari"
+   "Present Continuous zamonida harakat fe’llari",
+   "Kundalik iborali fe’l: Look for"
   ],
   "ar": [
    "Xato top: Harf va Ismning birikishi (Jar harflari)",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "fakt",
    "tarjima",
    "ibora",
    "xatoni_top",
@@ -198,7 +197,8 @@
    "grammatika",
    "ibora",
    "dialog",
-   "lugat"
+   "lugat",
+   "kunning_sozi"
   ],
   "ar": [
    "xatoni_top",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "notebook",
   "photo",
   "stripes",
   "quiz",
@@ -237,7 +236,8 @@
   "stripes",
   "gradient",
   "glass",
-  "bigletter"
+  "bigletter",
+  "classic"
  ],
  "paused": false,
  "done": {
