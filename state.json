@@ -125,7 +125,6 @@
    "Ko‘rsatish olmoshlari: Ikkilik ko‘rinishi (Thānika va Tānika)"
   ],
   "ru": [
-   "Rod: Мужской va Женский родda «он» va «она» almashinuvi",
    "Do‘stlik haqida ruscha maqollar",
    "Часто путаемые слова: «Поступить» va «Поступиться»",
    "Sana va oylarni aytish (Дни недели и месяцы)",
@@ -184,7 +183,8 @@
    "Kelasi zamon rejalari: Fe'l iboralari",
    "Часто путаемые слова: «Эффективный» va «Эффектный»",
    "Xatoni top: Maqoldagi predlog va kelishik «Работа не волк...»",
-   "Rod: Umumiy jins otlari (Общий род)"
+   "Rod: Umumiy jins otlari (Общий род)",
+   "Tartib sonlar: Порядковые числительные (sana)"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "tarjima"
   ],
   "ru": [
-   "grammatika",
    "xatoni_top",
    "test",
    "kunning_sozi",
@@ -222,11 +221,11 @@
    "lugat",
    "test",
    "xatoni_top",
-   "kunning_sozi"
+   "kunning_sozi",
+   "grammatika"
   ]
  },
  "templates": [
-  "classic",
   "notebook",
   "photo",
   "stripes",
@@ -237,7 +236,8 @@
   "notebook",
   "stripes",
   "gradient",
-  "glass"
+  "glass",
+  "bigletter"
  ],
  "paused": false,
  "done": {
