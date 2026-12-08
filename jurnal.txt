@@ -1,3 +1,3 @@
-2026-12-08 02:00:21,921 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-08 02:47:14,422 INFO Post en/lugat urinish 1: baho 10, ["Tarjimadagi 'hozirgina' xatosi 'ayni damda' deb to‘g‘rilandi ('right now' ma'nosiga moslab).", 'Lug‘at so‘zlari tarjimasi aniqroq va mantiqiyroq qilindi.', "Uzbek lotin yozuvidagi 'o‘' va tuturuq belgilari to‘g‘rilandi.", 'Post tavsifi talab qilingan 450-720 belgilar oralig‘iga yetkazildi.']
-2026-12-08 03:00:01,080 INFO Kanalga chiqdi: 2026-12-08_0800_en
+2026-12-08 03:00:22,594 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-08 04:47:15,903 INFO Post ar/ibora urinish 1: baho 10, ["O‘zbekcha imlo xatolari tuzatildi ('muqvili' -> 'muqobili', 'dildand' -> 'dilband').", 'Arabcha ibora va misollarga to‘liq harakatlar (tashkil) qo‘yildi.', 'Matn uzunligi talab qilingan belgi mezoniga (450-720 belgi) moslashtirildi.']
+2026-12-08 05:00:01,818 INFO Kanalga chiqdi: 2026-12-08_1000_ar
