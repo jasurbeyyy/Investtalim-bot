@@ -1,3 +1,9 @@
-2026-12-08 05:00:36,285 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-08 06:47:47,940 INFO Post ru/kunning_sozi urinish 1: baho 9, ['Birikmalardagi defis belgisi ( - ) tire ( — ) bilan almashtirildi', 'O‘zbekcha matndagi o‘ harfi to‘g‘ri belgilar bilan takomillashtirildi', 'Matn uzunligi belgilangan 450-720 belgilar oralig‘iga keltirildi']
-2026-12-08 07:00:01,809 INFO Kanalga chiqdi: 2026-12-08_1200_ru
+2026-12-08 07:00:45,916 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-08 07:47:22,800 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-08 07:49:56,878 WARNING AI xato (gemini-3.5-flash): The read operation timed out
+2026-12-08 07:50:30,243 INFO Post ar/tarjima urinish 1: baho 10, ["Transliteratsiyada 'thānika' o‘rniga 'ذ' harfiga ko‘proq mos keluvchi 'dhānika' shakli berildi.", 'Post matni belgilar soni talabiga mos ravishda (607 belgi) optimallashtirildi.', 'Arabcha gap va olmoshlarda barcha harakatlar (tashkeel) to‘liq va to‘g me’yorida ko‘rsatildi.']
+2026-12-08 08:00:03,409 INFO Kanalga chiqdi: 2026-12-08_1300_ar
