@@ -1,3 +1,3 @@
-2026-12-08 03:00:22,594 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-08 04:47:15,903 INFO Post ar/ibora urinish 1: baho 10, ["O‘zbekcha imlo xatolari tuzatildi ('muqvili' -> 'muqobili', 'dildand' -> 'dilband').", 'Arabcha ibora va misollarga to‘liq harakatlar (tashkil) qo‘yildi.', 'Matn uzunligi talab qilingan belgi mezoniga (450-720 belgi) moslashtirildi.']
-2026-12-08 05:00:01,818 INFO Kanalga chiqdi: 2026-12-08_1000_ar
+2026-12-08 05:00:36,285 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-08 06:47:47,940 INFO Post ru/kunning_sozi urinish 1: baho 9, ['Birikmalardagi defis belgisi ( - ) tire ( — ) bilan almashtirildi', 'O‘zbekcha matndagi o‘ harfi to‘g‘ri belgilar bilan takomillashtirildi', 'Matn uzunligi belgilangan 450-720 belgilar oralig‘iga keltirildi']
+2026-12-08 07:00:01,809 INFO Kanalga chiqdi: 2026-12-08_1200_ru
