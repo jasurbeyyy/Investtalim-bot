@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Sog‘liq va shifokor qabuli so‘zlari",
    "‘Catch a cold’ va ‘Take a break’ kollokatsiyalari",
    "Hozirgi tugallangan zamon: Present Perfect",
    "So‘zlar farqi: Make va Do",
@@ -60,7 +59,8 @@
    "Imtihon iboralari: 'On the other hand' iborasi",
    "Modal fe’llar: Can va Could yordamida iltimos qilish",
    "Present Continuous zamonida harakat fe’llari",
-   "Kundalik iborali fe’l: Look for"
+   "Kundalik iborali fe’l: Look for",
+   "Talaffuzda Silent K harfi qoidasi"
   ],
   "ar": [
    "Xato top: Harf va Ismning birikishi (Jar harflari)",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "tarjima",
    "ibora",
    "xatoni_top",
    "dialog",
@@ -198,7 +197,8 @@
    "ibora",
    "dialog",
    "lugat",
-   "kunning_sozi"
+   "kunning_sozi",
+   "test"
   ],
   "ar": [
    "xatoni_top",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "photo",
   "stripes",
   "quiz",
   "glass",
@@ -237,7 +236,8 @@
   "gradient",
   "glass",
   "bigletter",
-  "classic"
+  "classic",
+  "quiz"
  ],
  "paused": false,
  "done": {
