@@ -1,3 +1,2 @@
-2026-12-09 10:00:25,573 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-09 11:48:01,362 INFO Post en/dialog urinish 1: baho 10, ['"bo‘lsachi" so‘zi imlo qoidasiga ko‘ra chiziqcha bilan "bo‘lsa-chi" qilib to‘g‘rilandi va "parkga" o‘rniga "bog‘ga" ishlatildi.', "Rasm matnida to‘g‘ri o‘/g‘ tutuq belgisi (`Yomg'ir` -> `Yomg‘ir`) o‘rnatildi.", 'Matn uzunligi belgilangan 450-720 belgilik mezoniga moslashtirildi va grammatik qoida aniqroq ko‘rsatildi.']
-2026-12-09 12:00:01,127 INFO Kanalga chiqdi: 2026-12-09_1700_en
+2026-12-09 12:00:24,482 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-09 16:00:00,798 INFO Kanalga chiqdi: 2026-12-09_2100_tun
