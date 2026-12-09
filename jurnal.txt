@@ -1,5 +1,3 @@
-2026-12-09 08:00:37,905 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-09 09:49:30,767 WARNING AI xato (gemini-3.5-flash): The read operation timed out
-2026-12-09 09:52:00,789 WARNING AI xato (gemini-3.6-flash): The read operation timed out
-2026-12-09 09:52:22,927 INFO Post ru/dialog urinish 1: baho 9, ['"Key iboralar" iborasi o‘zbek tilidagi "Muhim iboralar" iborasiga almashtirildi.', 'Tarjimadagi mantiqiy xato ("oylarini" o‘rniga to‘g‘ri ma\'no va sodda birikma) tuzatildi.', "Rus tilidagi urg‘u belgilari standart ko‘rinishga keltirildi va grammatik izohlarga fe'l ko‘rinishi (аспект) hamda jins ma'lumotlari qo‘shildi.", 'Matn simvollar soni talab qilingan 450-720 oralig‘iga moslashtirildi.']
-2026-12-09 10:00:01,069 INFO Kanalga chiqdi: 2026-12-09_1500_ru
+2026-12-09 10:00:25,573 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-09 11:48:01,362 INFO Post en/dialog urinish 1: baho 10, ['"bo‘lsachi" so‘zi imlo qoidasiga ko‘ra chiziqcha bilan "bo‘lsa-chi" qilib to‘g‘rilandi va "parkga" o‘rniga "bog‘ga" ishlatildi.', "Rasm matnida to‘g‘ri o‘/g‘ tutuq belgisi (`Yomg'ir` -> `Yomg‘ir`) o‘rnatildi.", 'Matn uzunligi belgilangan 450-720 belgilik mezoniga moslashtirildi va grammatik qoida aniqroq ko‘rsatildi.']
+2026-12-09 12:00:01,127 INFO Kanalga chiqdi: 2026-12-09_1700_en
