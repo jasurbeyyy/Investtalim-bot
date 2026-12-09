@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "‘Catch a cold’ va ‘Take a break’ kollokatsiyalari",
    "Hozirgi tugallangan zamon: Present Perfect",
    "So‘zlar farqi: Make va Do",
    "Ingliz tilida g‘alati talaffuz qilinadigan so‘zlar",
@@ -60,7 +59,8 @@
    "Modal fe’llar: Can va Could yordamida iltimos qilish",
    "Present Continuous zamonida harakat fe’llari",
    "Kundalik iborali fe’l: Look for",
-   "Talaffuzda Silent K harfi qoidasi"
+   "Talaffuzda Silent K harfi qoidasi",
+   "Birinchi tur shartli gaplar (First Conditional)"
   ],
   "ar": [
    "1 va 2 sonlarining sanoq qoidasi",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "ibora",
    "xatoni_top",
    "dialog",
    "lugat",
@@ -198,7 +197,8 @@
    "dialog",
    "lugat",
    "kunning_sozi",
-   "test"
+   "test",
+   "dialog"
   ],
   "ar": [
    "grammatika",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "neon",
   "notebook",
   "stripes",
   "gradient",
@@ -237,7 +236,8 @@
   "quiz",
   "photo",
   "waves",
-  "stripes"
+  "stripes",
+  "bigletter"
  ],
  "paused": false,
  "done": {
