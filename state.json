@@ -125,7 +125,6 @@
    "Harfi jar: 'Ala (عَلَى) va uning kelishik berish qoidasi"
   ],
   "ru": [
-   "Do‘stlik haqida ruscha maqollar",
    "Часто путаемые слова: «Поступить» va «Поступиться»",
    "Sana va oylarni aytish (Дни недели и месяцы)",
    "Часто путаемые слова: «Подня́ть» va «Повы́сить»",
@@ -184,7 +183,8 @@
    "Часто путаемые слова: «Эффективный» va «Эффектный»",
    "Xatoni top: Maqoldagi predlog va kelishik «Работа не волк...»",
    "Rod: Umumiy jins otlari (Общий род)",
-   "Tartib sonlar: Порядковые числительные (sana)"
+   "Tartib sonlar: Порядковые числительные (sana)",
+   "Ibora: «Ни пу́ха ни пера́»"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "test"
   ],
   "ru": [
-   "xatoni_top",
    "test",
    "kunning_sozi",
    "tarjima",
@@ -222,11 +221,11 @@
    "test",
    "xatoni_top",
    "kunning_sozi",
-   "grammatika"
+   "grammatika",
+   "ibora"
   ]
  },
  "templates": [
-  "quiz",
   "glass",
   "split",
   "neon",
@@ -237,7 +236,8 @@
   "bigletter",
   "classic",
   "quiz",
-  "quiz"
+  "quiz",
+  "photo"
  ],
  "paused": false,
  "done": {
