@@ -125,7 +125,6 @@
    "Birikuvchi egalik olmoshlari (Muttasil olmoshlar)"
   ],
   "ru": [
-   "Часто путаемые слова: «Поступить» va «Поступиться»",
    "Sana va oylarni aytish (Дни недели и месяцы)",
    "Часто путаемые слова: «Подня́ть» va «Повы́сить»",
    "Rod (Jins): 'Яблоко' so‘zining jinsi va moslashuvi",
@@ -184,7 +183,8 @@
    "Xatoni top: Maqoldagi predlog va kelishik «Работа не волк...»",
    "Rod: Umumiy jins otlari (Общий род)",
    "Tartib sonlar: Порядковые числительные (sana)",
-   "Ibora: «Ни пу́ха ни пера́»"
+   "Ibora: «Ни пу́ха ни пера́»",
+   "O‘tgan va kelasi zamon: Rejalar va natijalar"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "grammatika"
   ],
   "ru": [
-   "test",
    "kunning_sozi",
    "tarjima",
    "farq",
@@ -222,11 +221,11 @@
    "xatoni_top",
    "kunning_sozi",
    "grammatika",
-   "ibora"
+   "ibora",
+   "dialog"
   ]
  },
  "templates": [
-  "split",
   "neon",
   "notebook",
   "stripes",
@@ -237,7 +236,8 @@
   "quiz",
   "quiz",
   "photo",
-  "waves"
+  "waves",
+  "stripes"
  ],
  "paused": false,
  "done": {
