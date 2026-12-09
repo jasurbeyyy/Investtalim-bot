@@ -1,3 +1,8 @@
-2026-12-09 02:00:21,399 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-09 02:47:19,704 INFO Post en/test urinish 1: baho 10, ['Post matni uzunligi 450 belgidan kam edi, 504 belgiga yetkazib uzaytirildi.', 'Qavs ichidagi noaniq talaffuz shakllari xalqaro IPA transkripsiyasiga almashtirildi.', 'O‘zbekcha matndagi apostrof va tutuq belgilari to‘g‘rilandi (ya’ni, o‘, g‘ belgilari standartlashtirildi).']
-2026-12-09 03:00:01,716 INFO Kanalga chiqdi: 2026-12-09_0800_en
+2026-12-09 03:00:20,336 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-09 04:47:36,611 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-09 04:48:28,433 INFO Post ar/test urinish 1: baho 10, ['Caption matnidagi «Kattob» imlo xatosi «Kitob»ga tuzatildi.', "Rasm matnidagi tutuq va o‘/g‘ harflari to‘g‘ri shaklga keltirildi (to'g'ri -> to‘g‘ri).", 'Caption belgilari soni kam bo‘lgani uchun 450-720 belgilar oralig‘iga yetkazildi.', 'Izoh (explanation) qismidagi to‘g‘ri javob kaliti spoiler (||...||) ichiga olindi.']
+2026-12-09 05:00:03,269 INFO Kanalga chiqdi: 2026-12-09_1000_ar
