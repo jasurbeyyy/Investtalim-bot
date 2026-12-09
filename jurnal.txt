@@ -1,3 +1,3 @@
-2026-12-09 05:00:24,284 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-09 06:47:17,711 INFO Post ru/ibora urinish 1: baho 10, ['«Muqvili» so‘zidagi imlo xatosi «muqobili»ga tuzatildi.', 'O‘zbekcha matndagi tutuq belgisi (’) hamda «o‘» harflari standart Lotin alifbosiga moslashtirildi.', '«К черту» so‘zida «ё» harfi va urg‘ular to‘g‘rilandi.', 'Post matni belgilar soni talabga (450-720 belgi) keltirildi.']
-2026-12-09 07:00:01,033 INFO Kanalga chiqdi: 2026-12-09_1200_ru
+2026-12-09 07:00:21,231 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-09 07:47:13,133 INFO Post ar/grammatika urinish 1: baho 10, ['Arabcha so‘z va birikmalarga to‘liq harakatlar (tashkeel) qo‘yildi', "Uzbekcha matndagi xatolar tuzatildi ('Uning kitobing' -> 'Uning kitobi', 'To‘g me'yor' -> 'to‘g‘ri')", 'Uzbek tili grammatik atamalari (muzakkar, muannas, muzof, idofa) va o‘/g‘ harflari to‘g‘rilandi', "Matn uzunligi belgilangan me'yorga (450-720 belgi) keltirildi"]
+2026-12-09 08:00:00,715 INFO Kanalga chiqdi: 2026-12-09_1300_ar
