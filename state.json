@@ -63,7 +63,6 @@
    "Talaffuzda Silent K harfi qoidasi"
   ],
   "ar": [
-   "Sayohat lug‘ati: Aeroportda kerakli so‘zlar",
    "1 va 2 sonlarining sanoq qoidasi",
    "Harfi jar: عَلَى (Ala) va فِي (Fi) farqi",
    "Arab tilida ot gap haqida qiziqarli fakt",
@@ -122,7 +121,8 @@
    "Idofada al- aniqlik artiklining xato qo'llanishi",
    "Ibora: Oila haqi (Ahli oila)",
    "Ko‘rsatish olmoshlari: Ikkilik ko‘rinishi (Thānika va Tānika)",
-   "Harfi jar: 'Ala (عَلَى) va uning kelishik berish qoidasi"
+   "Harfi jar: 'Ala (عَلَى) va uning kelishik berish qoidasi",
+   "Birikuvchi egalik olmoshlari (Muttasil olmoshlar)"
   ],
   "ru": [
    "Часто путаемые слова: «Поступить» va «Поступиться»",
@@ -201,7 +201,6 @@
    "test"
   ],
   "ar": [
-   "farq",
    "grammatika",
    "test",
    "dialog",
@@ -210,7 +209,8 @@
    "xatoni_top",
    "ibora",
    "tarjima",
-   "test"
+   "test",
+   "grammatika"
   ],
   "ru": [
    "test",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "glass",
   "split",
   "neon",
   "notebook",
@@ -237,7 +236,8 @@
   "classic",
   "quiz",
   "quiz",
-  "photo"
+  "photo",
+  "waves"
  ],
  "paused": false,
  "done": {
