@@ -125,7 +125,6 @@
    "Moziy fe’li tuslanishi (O‘tgan zamon)"
   ],
   "ru": [
-   "Часто путаемые слова: «Подня́ть» va «Повы́сить»",
    "Rod (Jins): 'Яблоко' so‘zining jinsi va moslashuvi",
    "Kelishik iborasi: «Ни ответа ни привета»",
    "Ish: Intervyu va ishga joylashish (Suhbat)",
@@ -184,7 +183,8 @@
    "Tartib sonlar: Порядковые числительные (sana)",
    "Ibora: «Ни пу́ха ни пера́»",
    "O‘tgan va kelasi zamon: Rejalar va natijalar",
-   "Fe’l ko‘rinishlari: «Решать» va «Решить» farqi"
+   "Fe’l ko‘rinishlari: «Решать» va «Решить» farqi",
+   "Часто путаемые слова: «Главный» va «Заглавный»"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "tarjima"
   ],
   "ru": [
-   "tarjima",
    "farq",
    "lugat",
    "test",
@@ -222,11 +221,11 @@
    "grammatika",
    "ibora",
    "dialog",
-   "farq"
+   "farq",
+   "lugat"
   ]
  },
  "templates": [
-  "bigletter",
   "classic",
   "quiz",
   "quiz",
@@ -237,7 +236,8 @@
   "neon",
   "classic",
   "waves",
-  "glass"
+  "glass",
+  "gradient"
  ],
  "paused": false,
  "done": {
