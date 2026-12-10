@@ -1,3 +1,3 @@
-2026-12-10 02:00:32,807 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-10 02:48:01,653 INFO Post en/grammatika urinish 1: baho 10, ["To'g'ridan-to'g'ri so‘zidagi va boshqa o‘rinlardagi tutuq/okina belgilari to‘g‘ri o‘/g‘ hamda ’ belgilariga almashtirildi.", "Hashtaglardagi 'sözboyligi' so‘zi 'sozboyligi' ga to‘g‘rilandi.", 'Matin va grammatik tushuntirishlar o‘zbek hamda ingliz tili imlo va uslubiy qoidalariga mos ravishda ravonlashtirildi.']
-2026-12-10 03:00:00,803 INFO Kanalga chiqdi: 2026-12-10_0800_en
+2026-12-10 03:00:21,903 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-10 04:47:40,263 INFO Post ar/kunning_sozi urinish 1: baho 10, ['Arab tilidagi imloviy xato tuzatildi: «لِلْصِّحَّةِ» birikmasida alif harfi tushib qolib, «لِلصِّحَّةِ» shaklida yozildi.', 'O‘zbekcha tarjimadagi «safrat» degan xato so‘z «safar»ga tuzatildi.', 'Matn uzunligi va harakatlar to‘liq talabga moslashtirildi.']
+2026-12-10 05:00:01,608 INFO Kanalga chiqdi: 2026-12-10_1000_ar
