@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "So‘zlar farqi: Make va Do",
    "Ingliz tilida g‘alati talaffuz qilinadigan so‘zlar",
    "Sifatlarning orttirma darajasi (Superlatives)",
    "Imtihon iboralari: According to my opinion xatosi",
@@ -60,7 +59,8 @@
    "Kundalik iborali fe’l: Look for",
    "Talaffuzda Silent K harfi qoidasi",
    "Birinchi tur shartli gaplar (First Conditional)",
-   "Say va Tell fe’llari farqi"
+   "Say va Tell fe’llari farqi",
+   "Vaqt bilan bog‘liq iboralar (Time idioms)"
   ],
   "ar": [
    "Arab tilida ot gap haqida qiziqarli fakt",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "dialog",
    "lugat",
    "grammatika",
    "ibora",
@@ -198,7 +197,8 @@
    "kunning_sozi",
    "test",
    "dialog",
-   "grammatika"
+   "grammatika",
+   "lugat"
   ],
   "ar": [
    "dialog",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "classic",
   "quiz",
   "quiz",
   "photo",
@@ -237,7 +236,8 @@
   "classic",
   "waves",
   "glass",
-  "gradient"
+  "gradient",
+  "bigletter"
  ],
  "paused": false,
  "done": {
