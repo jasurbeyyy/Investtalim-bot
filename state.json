@@ -125,7 +125,6 @@
    "Kunning so‘zi: Sayohat lug‘ati – Safar (سَفَرٌ)"
   ],
   "ru": [
-   "Sana va oylarni aytish (Дни недели и месяцы)",
    "Часто путаемые слова: «Подня́ть» va «Повы́сить»",
    "Rod (Jins): 'Яблоко' so‘zining jinsi va moslashuvi",
    "Kelishik iborasi: «Ни ответа ни привета»",
@@ -184,7 +183,8 @@
    "Rod: Umumiy jins otlari (Общий род)",
    "Tartib sonlar: Порядковые числительные (sana)",
    "Ibora: «Ни пу́ха ни пера́»",
-   "O‘tgan va kelasi zamon: Rejalar va natijalar"
+   "O‘tgan va kelasi zamon: Rejalar va natijalar",
+   "Fe’l ko‘rinishlari: «Решать» va «Решить» farqi"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "kunning_sozi"
   ],
   "ru": [
-   "kunning_sozi",
    "tarjima",
    "farq",
    "lugat",
@@ -222,11 +221,11 @@
    "kunning_sozi",
    "grammatika",
    "ibora",
-   "dialog"
+   "dialog",
+   "farq"
   ]
  },
  "templates": [
-  "gradient",
   "glass",
   "bigletter",
   "classic",
@@ -237,7 +236,8 @@
   "stripes",
   "bigletter",
   "neon",
-  "classic"
+  "classic",
+  "waves"
  ],
  "paused": false,
  "done": {
