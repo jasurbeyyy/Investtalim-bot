@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Hozirgi tugallangan zamon: Present Perfect",
    "So‘zlar farqi: Make va Do",
    "Ingliz tilida g‘alati talaffuz qilinadigan so‘zlar",
    "Sifatlarning orttirma darajasi (Superlatives)",
@@ -60,7 +59,8 @@
    "Present Continuous zamonida harakat fe’llari",
    "Kundalik iborali fe’l: Look for",
    "Talaffuzda Silent K harfi qoidasi",
-   "Birinchi tur shartli gaplar (First Conditional)"
+   "Birinchi tur shartli gaplar (First Conditional)",
+   "Say va Tell fe’llari farqi"
   ],
   "ar": [
    "1 va 2 sonlarining sanoq qoidasi",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "xatoni_top",
    "dialog",
    "lugat",
    "grammatika",
@@ -198,7 +197,8 @@
    "lugat",
    "kunning_sozi",
    "test",
-   "dialog"
+   "dialog",
+   "grammatika"
   ],
   "ar": [
    "grammatika",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "notebook",
   "stripes",
   "gradient",
   "glass",
@@ -237,7 +236,8 @@
   "photo",
   "waves",
   "stripes",
-  "bigletter"
+  "bigletter",
+  "neon"
  ],
  "paused": false,
  "done": {
