@@ -1,3 +1,2 @@
-2026-12-10 10:00:24,603 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-10 11:47:15,706 INFO Post en/lugat urinish 1: baho 10, ['Rasm matnidagi birinchi qator (38 belgi) ruxsat etilgan maksimal uzunlikdan (34 belgi) oshib ketgani uchun qisqartirildi.']
-2026-12-10 12:00:00,691 INFO Kanalga chiqdi: 2026-12-10_1700_en
+2026-12-10 12:00:24,031 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-10 16:00:01,234 INFO Kanalga chiqdi: 2026-12-10_2100_tun
