@@ -1,3 +1,5 @@
-2026-12-10 07:00:24,049 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-10 07:47:29,289 INFO Post ar/tarjima urinish 1: baho 10, ['Post matni uzunligi talab qilingan 450-720 belgiga yetkazildi (509 belgi).', "Rasmdagi subtitrdagi 'boyicha' so‘zi to‘g‘ri Uzbek lotin alifbosi me’yorlariga ko‘ra 'bo‘yicha' deb tuzatildi.", 'Arabcha misollar to‘liq harakatlar (tashkeel) bilan ta’minlandi.']
-2026-12-10 08:00:00,779 INFO Kanalga chiqdi: 2026-12-10_1300_ar
+2026-12-10 08:00:34,706 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-10 09:12:10,668 WARNING Telegram tarmoq xatosi (getUpdates): Server disconnected without sending a response.
+2026-12-10 09:34:31,289 WARNING Telegram tarmoq xatosi (getUpdates): Server disconnected without sending a response.
+2026-12-10 09:47:13,410 INFO Post ru/lugat urinish 1: baho 10, ['«Zafisiy» grammatik xatosi tuzatildi hamda o‘zbekcha tarjimasi aniqlashtirildi.', 'So‘zlarning so‘z turkumi (прилагательное) ko‘rsatildi va ruscha so‘zlarga urg‘ular qo‘yildi.', 'Post matni belgilar soni talabiga (450–720 belgi) to‘liq moslashtirildi.']
+2026-12-10 10:00:00,752 INFO Kanalga chiqdi: 2026-12-10_1500_ru
