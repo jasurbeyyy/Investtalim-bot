@@ -1,3 +1,3 @@
-2026-12-10 05:00:24,814 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-10 06:47:15,310 INFO Post ru/farq urinish 1: baho 10, ['Ruscha misollardagi lotin harflarida ketib qolgan so‘zlar to‘g‘ri kirill alifbosiga o‘tkazildi (зада́чу, пое́хать в Ташке́нт).', 'O‘zbekcha matndagi tutuq belgisi hamda o‘ harfi to‘g‘ri lotin grafikasi (o‘, ’) bilan almashtirildi.', 'Post matni uzunligi talab qilingan me’yorga (450-720 belgi) moslashtirildi.']
-2026-12-10 07:00:01,557 INFO Kanalga chiqdi: 2026-12-10_1200_ru
+2026-12-10 07:00:24,049 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-10 07:47:29,289 INFO Post ar/tarjima urinish 1: baho 10, ['Post matni uzunligi talab qilingan 450-720 belgiga yetkazildi (509 belgi).', "Rasmdagi subtitrdagi 'boyicha' so‘zi to‘g‘ri Uzbek lotin alifbosi me’yorlariga ko‘ra 'bo‘yicha' deb tuzatildi.", 'Arabcha misollar to‘liq harakatlar (tashkeel) bilan ta’minlandi.']
+2026-12-10 08:00:00,779 INFO Kanalga chiqdi: 2026-12-10_1300_ar
