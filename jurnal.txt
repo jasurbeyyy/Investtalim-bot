@@ -1,3 +1,3 @@
-2026-12-11 02:00:38,398 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-11 02:47:15,492 INFO Post en/kunning_sozi urinish 1: baho 9, ['Caption uzunligi talab qilingan 450–720 belgi doirasiga yetkazildi.', 'O‘zbekcha matndagi tuturuq belgisi va tutroqlar to‘g‘rilandi (o‘, g‘, ’).', 'Nomaqbul sinonim (Face the music) o‘rniga aniqroq iboralar qo‘yildi.', 'Rasm matnidagi qatorlar uzunligi 34 belgidan oshmaydigan qilib moslashtirildi.']
-2026-12-11 03:00:01,388 INFO Kanalga chiqdi: 2026-12-11_0800_en
+2026-12-11 03:00:26,163 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-11 04:47:17,588 INFO Post ar/test urinish 1: baho 9, ['Matndagi «Tog‘ri» so‘zidagi imlo xatosi «To‘g‘ri» shakliga tuzatildi.', 'Post matni uzunligi talab qilingan me’yorga (450-720 belgi) yetkazildi.', 'Arabcha so‘zlar va misollarga to‘liq harakatlar (tashkeel) berildi.']
+2026-12-11 05:00:01,182 INFO Kanalga chiqdi: 2026-12-11_1000_ar
