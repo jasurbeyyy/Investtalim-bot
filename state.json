@@ -125,7 +125,6 @@
    "Maktab qurollari lug‘ati (Ismlar)"
   ],
   "ru": [
-   "Kelishik iborasi: «Ни ответа ни привета»",
    "Ish: Intervyu va ishga joylashish (Suhbat)",
    "Fe’l ko‘rinishlari: «Выучить» va «Учить» farqi",
    "Часто путаемые слова: Узнать va Учиться",
@@ -184,7 +183,8 @@
    "O‘tgan va kelasi zamon: Rejalar va natijalar",
    "Fe’l ko‘rinishlari: «Решать» va «Решить» farqi",
    "Часто путаемые слова: «Главный» va «Заглавный»",
-   "Fe’l ko‘rinishlari: «Писать» va «Написать» farqi"
+   "Fe’l ko‘rinishlari: «Писать» va «Написать» farqi",
+   "Kundalik lug‘at: Shifokorda (Записаться на приём)"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "lugat"
   ],
   "ru": [
-   "lugat",
    "test",
    "xatoni_top",
    "kunning_sozi",
@@ -222,11 +221,11 @@
    "dialog",
    "farq",
    "lugat",
-   "grammatika"
+   "grammatika",
+   "test"
   ]
  },
  "templates": [
-  "stripes",
   "bigletter",
   "neon",
   "classic",
@@ -237,7 +236,8 @@
   "stripes",
   "photo",
   "neon",
-  "photo"
+  "photo",
+  "quiz"
  ],
  "paused": false,
  "done": {
