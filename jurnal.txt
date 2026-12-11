@@ -1,3 +1,8 @@
-2026-12-11 03:00:26,163 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-11 04:47:17,588 INFO Post ar/test urinish 1: baho 9, ['Matndagi «Tog‘ri» so‘zidagi imlo xatosi «To‘g‘ri» shakliga tuzatildi.', 'Post matni uzunligi talab qilingan me’yorga (450-720 belgi) yetkazildi.', 'Arabcha so‘zlar va misollarga to‘liq harakatlar (tashkeel) berildi.']
-2026-12-11 05:00:01,182 INFO Kanalga chiqdi: 2026-12-11_1000_ar
+2026-12-11 05:00:23,592 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-11 06:47:08,033 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-11 06:47:22,827 INFO Post ru/grammatika urinish 1: baho 10, ['«yozayapman» so‘zidagi imloviy xato «yozyapman» shakliga to‘g‘rilandi.', 'Turkcha «cümlangizni» so‘zi o‘zbekcha «gapingizni» so‘ziga almashtirildi.', 'Cümlada keraksiz joyda ishlatilgan bosh harf («Har doim») kichik harfga o‘zgartirildi.', 'Matn ravonligi oshirilib, belgilar soni talab qilingan me’yorga (450–720) keltirildi.']
+2026-12-11 07:00:01,262 INFO Kanalga chiqdi: 2026-12-11_1200_ru
