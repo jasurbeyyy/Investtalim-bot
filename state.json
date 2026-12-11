@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Sifatlarning orttirma darajasi (Superlatives)",
    "Imtihon iboralari: According to my opinion xatosi",
    "Ikkinchi tur shartli gaplar (Second Conditional)",
    "Past Continuous (O‘tgan zamon davom fe’li)",
@@ -60,7 +59,8 @@
    "Birinchi tur shartli gaplar (First Conditional)",
    "Say va Tell fe’llari farqi",
    "Vaqt bilan bog‘liq iboralar (Time idioms)",
-   "Idiom: Bite the bullet"
+   "Idiom: Bite the bullet",
+   "Idiom: Lesser of two evils"
   ],
   "ar": [
    "«Aynun basīratun va yadun qasīratun» iborasi va muannas jinsi",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "grammatika",
    "ibora",
    "dialog",
    "lugat",
@@ -198,7 +197,8 @@
    "dialog",
    "grammatika",
    "lugat",
-   "kunning_sozi"
+   "kunning_sozi",
+   "ibora"
   ],
   "ar": [
    "kunning_sozi",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "bigletter",
   "neon",
   "classic",
   "waves",
@@ -237,7 +236,8 @@
   "photo",
   "neon",
   "photo",
-  "quiz"
+  "quiz",
+  "photo"
  ],
  "paused": false,
  "done": {
