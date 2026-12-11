@@ -125,7 +125,6 @@
    "Harflarning turlari: Harfi jar va Harfi atf"
   ],
   "ru": [
-   "Rod (Jins): 'Яблоко' so‘zining jinsi va moslashuvi",
    "Kelishik iborasi: «Ни ответа ни привета»",
    "Ish: Intervyu va ishga joylashish (Suhbat)",
    "Fe’l ko‘rinishlari: «Выучить» va «Учить» farqi",
@@ -184,7 +183,8 @@
    "Ibora: «Ни пу́ха ни пера́»",
    "O‘tgan va kelasi zamon: Rejalar va natijalar",
    "Fe’l ko‘rinishlari: «Решать» va «Решить» farqi",
-   "Часто путаемые слова: «Главный» va «Заглавный»"
+   "Часто путаемые слова: «Главный» va «Заглавный»",
+   "Fe’l ko‘rinishlari: «Писать» va «Написать» farqi"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "test"
   ],
   "ru": [
-   "farq",
    "lugat",
    "test",
    "xatoni_top",
@@ -222,11 +221,11 @@
    "ibora",
    "dialog",
    "farq",
-   "lugat"
+   "lugat",
+   "grammatika"
   ]
  },
  "templates": [
-  "photo",
   "waves",
   "stripes",
   "bigletter",
@@ -237,7 +236,8 @@
   "gradient",
   "bigletter",
   "stripes",
-  "photo"
+  "photo",
+  "neon"
  ],
  "paused": false,
  "done": {
