@@ -63,7 +63,6 @@
    "Idiom: Bite the bullet"
   ],
   "ar": [
-   "Arab tilida ot gap haqida qiziqarli fakt",
    "Harfi jar: Irab qoidasi va majrur ism",
    "«Aynun basīratun va yadun qasīratun» iborasi va muannas jinsi",
    "Ot gap: Mubtado va Xabar bog‘lanishi",
@@ -122,7 +121,8 @@
    "Harfi jar: 'Ala (عَلَى) va uning kelishik berish qoidasi",
    "Birikuvchi egalik olmoshlari (Muttasil olmoshlar)",
    "Kunning so‘zi: Sayohat lug‘ati – Safar (سَفَرٌ)",
-   "Moziy fe’li tuslanishi (O‘tgan zamon)"
+   "Moziy fe’li tuslanishi (O‘tgan zamon)",
+   "Harflarning turlari: Harfi jar va Harfi atf"
   ],
   "ru": [
    "Rod (Jins): 'Яблоко' so‘zining jinsi va moslashuvi",
@@ -201,7 +201,6 @@
    "kunning_sozi"
   ],
   "ar": [
-   "dialog",
    "lugat",
    "kunning_sozi",
    "xatoni_top",
@@ -210,7 +209,8 @@
    "test",
    "grammatika",
    "kunning_sozi",
-   "tarjima"
+   "tarjima",
+   "test"
   ],
   "ru": [
    "farq",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "quiz",
   "photo",
   "waves",
   "stripes",
@@ -237,7 +236,8 @@
   "glass",
   "gradient",
   "bigletter",
-  "stripes"
+  "stripes",
+  "photo"
  ],
  "paused": false,
  "done": {
