@@ -125,7 +125,6 @@
    "Sayohat lug‘ati: Matar (aeroport) so‘zida harfi jar xatosi"
   ],
   "ru": [
-   "Ish: Intervyu va ishga joylashish (Suhbat)",
    "Fe’l ko‘rinishlari: «Выучить» va «Учить» farqi",
    "Часто путаемые слова: Узнать va Учиться",
    "Xatoni top: Ish: «На работе» va «В работе» predloglari",
@@ -184,7 +183,8 @@
    "Fe’l ko‘rinishlari: «Решать» va «Решить» farqi",
    "Часто путаемые слова: «Главный» va «Заглавный»",
    "Fe’l ko‘rinishlari: «Писать» va «Написать» farqi",
-   "Kundalik lug‘at: Shifokorda (Записаться на приём)"
+   "Kundalik lug‘at: Shifokorda (Записаться на приём)",
+   "Odob so‘zlari: «Благодарю́» so‘zi va qo‘llanishi"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "xatoni_top"
   ],
   "ru": [
-   "test",
    "xatoni_top",
    "kunning_sozi",
    "grammatika",
@@ -222,11 +221,11 @@
    "farq",
    "lugat",
    "grammatika",
-   "test"
+   "test",
+   "kunning_sozi"
   ]
  },
  "templates": [
-  "waves",
   "glass",
   "gradient",
   "bigletter",
@@ -237,7 +236,8 @@
   "quiz",
   "photo",
   "photo",
-  "gradient"
+  "gradient",
+  "neon"
  ],
  "paused": false,
  "done": {
