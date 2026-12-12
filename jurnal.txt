@@ -1,3 +1,3 @@
-2026-12-12 02:00:22,416 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-12 02:47:52,060 INFO Post en/xatoni_top urinish 1: baho 10, ["Post interaktivligini oshirish va 'Xatoni top' formatiga to‘liq moslash uchun berilgan gapdagi fe’llar o‘rni mantiqiy xato sifatida almashtirildi va javob spoiler ichiga berkitildi.", 'Tutuq belgisi (’), o‘ va g‘ harflarining yozilishi to‘g‘rilandi.', 'Kaption belgilari soni talab qilingan 450–720 me’yoriga keltirildi.']
-2026-12-12 03:00:00,900 INFO Kanalga chiqdi: 2026-12-12_0800_en
+2026-12-12 03:00:19,756 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-12 04:47:14,759 INFO Post ar/xatoni_top urinish 1: baho 10, ["«Minik» so‘zi o‘rniga to‘g‘ri o‘zbekcha «transport vositalari» va «vosita ma'nosi» tushunchasi ishlatildi", 'Alif maqsura/wasla belgilari standart o‘quv harakatlariga moslashtirildi', "Rasm matnidagi javob ma'lumot beruvchi belgilarga almashtirildi", "Matn uzunligi talab qilingan me'yorga (450-720 belgi) yetkazildi"]
+2026-12-12 05:00:01,545 INFO Kanalga chiqdi: 2026-12-12_1000_ar
