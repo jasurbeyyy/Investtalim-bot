@@ -125,7 +125,6 @@
    "Ibora: Al-Yadu fil-yadi (Hamkorlik haqida)"
   ],
   "ru": [
-   "Fe’l ko‘rinishlari: «Выучить» va «Учить» farqi",
    "Часто путаемые слова: Узнать va Учиться",
    "Xatoni top: Ish: «На работе» va «В работе» predloglari",
    "Часто путаемые слова: «Главный» va «Заглавный»",
@@ -184,7 +183,8 @@
    "Часто путаемые слова: «Главный» va «Заглавный»",
    "Fe’l ko‘rinishlari: «Писать» va «Написать» farqi",
    "Kundalik lug‘at: Shifokorda (Записаться на приём)",
-   "Odob so‘zlari: «Благодарю́» so‘zi va qo‘llanishi"
+   "Odob so‘zlari: «Благодарю́» so‘zi va qo‘llanishi",
+   "Rod: -ь bilan tugaydigan erkak jinsidagi otlar"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "ibora"
   ],
   "ru": [
-   "xatoni_top",
    "kunning_sozi",
    "grammatika",
    "ibora",
@@ -222,11 +221,11 @@
    "lugat",
    "grammatika",
    "test",
-   "kunning_sozi"
+   "kunning_sozi",
+   "lugat"
   ]
  },
  "templates": [
-  "gradient",
   "bigletter",
   "stripes",
   "photo",
@@ -237,7 +236,8 @@
   "photo",
   "gradient",
   "neon",
-  "bigletter"
+  "bigletter",
+  "stripes"
  ],
  "paused": false,
  "done": {
