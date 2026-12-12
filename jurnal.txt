@@ -1,3 +1,16 @@
-2026-12-12 05:00:40,669 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-12 06:48:40,548 INFO Post ru/kunning_sozi urinish 1: baho 9, ['«Tasakkur» so‘zidagi imloviy xato «tashakkur» deb tuzatildi', 'Fe’l grammatik xususiyatlari (hozirgi zamon, birinchi shaxs birlik) aniqroq ko‘rsatildi', 'Shtrix va urg‘u belgilari ruscha so‘zlarga to‘g‘ri joylashtirildi', 'O‘zbekcha matndagi tutuq belgisi va o‘/g‘ harflari standartlashtirildi']
-2026-12-12 07:00:01,510 INFO Kanalga chiqdi: 2026-12-12_1200_ru
+2026-12-12 07:00:22,684 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-12 07:49:30,628 WARNING AI xato (gemini-3.5-flash): The read operation timed out
+2026-12-12 07:50:42,994 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-12 07:53:17,051 WARNING AI xato (gemini-3.6-flash): The read operation timed out
+2026-12-12 07:55:50,389 WARNING AI xato (gemini-3.5-flash): The read operation timed out
+2026-12-12 07:56:13,964 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-12 07:57:50,982 INFO Post ar/ibora urinish 1: baho 10, ["Arabcha ibora va misollardagi harakatlar (tashkeel) to'liq va aniq qilindi.", "O'zbekcha matndagi tutuq belgilar va o‘, g‘ harflari standartlashtirildi.", "Matn uzunligi va grammatik atamalar ko'zdan kechirilib, talablarga tamoman moslashtirildi."]
+2026-12-12 08:00:52,811 INFO Kanalga chiqdi: 2026-12-12_1300_ar
