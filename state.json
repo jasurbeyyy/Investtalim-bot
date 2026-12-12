@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Imtihon iboralari: According to my opinion xatosi",
    "Ikkinchi tur shartli gaplar (Second Conditional)",
    "Past Continuous (O‘tgan zamon davom fe’li)",
    "Talaffuzda 'Silent W' harfi qoidasi va 'Wrong' so‘zi tahlili",
@@ -60,7 +59,8 @@
    "Say va Tell fe’llari farqi",
    "Vaqt bilan bog‘liq iboralar (Time idioms)",
    "Idiom: Bite the bullet",
-   "Idiom: Lesser of two evils"
+   "Idiom: Lesser of two evils",
+   "Kundalik iborali fe’l: Wake up va Get up farqi"
   ],
   "ar": [
    "«Aynun basīratun va yadun qasīratun» iborasi va muannas jinsi",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "ibora",
    "dialog",
    "lugat",
    "kunning_sozi",
@@ -198,7 +197,8 @@
    "grammatika",
    "lugat",
    "kunning_sozi",
-   "ibora"
+   "ibora",
+   "xatoni_top"
   ],
   "ar": [
    "kunning_sozi",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "neon",
   "classic",
   "waves",
   "glass",
@@ -237,6 +236,7 @@
   "neon",
   "photo",
   "quiz",
+  "photo",
   "photo"
  ],
  "paused": false,
