@@ -1,16 +1,4 @@
-2026-12-12 07:00:22,684 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-12 07:49:30,628 WARNING AI xato (gemini-3.5-flash): The read operation timed out
-2026-12-12 07:50:42,994 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "st
-2026-12-12 07:53:17,051 WARNING AI xato (gemini-3.6-flash): The read operation timed out
-2026-12-12 07:55:50,389 WARNING AI xato (gemini-3.5-flash): The read operation timed out
-2026-12-12 07:56:13,964 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "st
-2026-12-12 07:57:50,982 INFO Post ar/ibora urinish 1: baho 10, ["Arabcha ibora va misollardagi harakatlar (tashkeel) to'liq va aniq qilindi.", "O'zbekcha matndagi tutuq belgilar va o‘, g‘ harflari standartlashtirildi.", "Matn uzunligi va grammatik atamalar ko'zdan kechirilib, talablarga tamoman moslashtirildi."]
-2026-12-12 08:00:52,811 INFO Kanalga chiqdi: 2026-12-12_1300_ar
+2026-12-12 08:01:16,227 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-12 09:50:13,802 WARNING AI xato (gemini-3.5-flash): The read operation timed out
+2026-12-12 09:50:26,529 INFO Post ru/lugat urinish 1: baho 10, ["Mavjud bo‘lmagan 'Гладо́ль' so‘zi 'Учи́тель' (o‘qituvchi) so‘ziga almashtirildi (rus tilida 'глагол' -ь bilan tugamaydi).", "Misoldagi 'по русский языку' grammatik xatosi to‘g‘ri rod va kelshikda 'по ру́сскому языку́' deb tuzatildi.", "O‘zbekcha matndagi 'o‘', 'g‘' va tutuq belgilari '’' standartga keltirildi.", 'Matn uzunligi talab qilingan 450-720 belgi oralig‘iga yetkazildi.']
+2026-12-12 10:00:01,141 INFO Kanalga chiqdi: 2026-12-12_1500_ru
