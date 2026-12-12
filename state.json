@@ -63,7 +63,6 @@
    "Kundalik iborali fe’l: Wake up va Get up farqi"
   ],
   "ar": [
-   "Ot gap: Mubtado va Xabar bog‘lanishi",
    "Xato top: Mubtado va fe’l gapda ega-kesim moslashuvi",
    "Harfi jar: Irab va ma'nosi (مِنْ va إِلَى)",
    "Ko‘rsatish olmoshlari ko‘pligi: Hā’ulā’i va Ulā’ika",
@@ -122,7 +121,8 @@
    "Moziy fe’li tuslanishi (O‘tgan zamon)",
    "Harflarning turlari: Harfi jar va Harfi atf",
    "Maktab qurollari lug‘ati (Ismlar)",
-   "Sayohat lug‘ati: Matar (aeroport) so‘zida harfi jar xatosi"
+   "Sayohat lug‘ati: Matar (aeroport) so‘zida harfi jar xatosi",
+   "Ibora: Al-Yadu fil-yadi (Hamkorlik haqida)"
   ],
   "ru": [
    "Fe’l ko‘rinishlari: «Выучить» va «Учить» farqi",
@@ -201,7 +201,6 @@
    "xatoni_top"
   ],
   "ar": [
-   "xatoni_top",
    "ibora",
    "tarjima",
    "test",
@@ -210,7 +209,8 @@
    "tarjima",
    "test",
    "lugat",
-   "xatoni_top"
+   "xatoni_top",
+   "ibora"
   ],
   "ru": [
    "xatoni_top",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "glass",
   "gradient",
   "bigletter",
   "stripes",
@@ -237,7 +236,8 @@
   "photo",
   "photo",
   "gradient",
-  "neon"
+  "neon",
+  "bigletter"
  ],
  "paused": false,
  "done": {
