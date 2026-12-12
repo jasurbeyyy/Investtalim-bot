@@ -1,4 +1,3 @@
-2026-12-11 21:01:23,624 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-11 23:47:54,540 WARNING Telegram tarmoq xatosi (getUpdates): Server disconnected without sending a response.
-2026-12-11 23:49:13,434 WARNING Telegram tarmoq xatosi (getUpdates): Server disconnected without sending a response.
-2026-12-12 02:00:01,245 INFO Kanalga chiqdi: 2026-12-12_0700_tong
+2026-12-12 02:00:22,416 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-12 02:47:52,060 INFO Post en/xatoni_top urinish 1: baho 10, ["Post interaktivligini oshirish va 'Xatoni top' formatiga to‘liq moslash uchun berilgan gapdagi fe’llar o‘rni mantiqiy xato sifatida almashtirildi va javob spoiler ichiga berkitildi.", 'Tutuq belgisi (’), o‘ va g‘ harflarining yozilishi to‘g‘rilandi.', 'Kaption belgilari soni talab qilingan 450–720 me’yoriga keltirildi.']
+2026-12-12 03:00:00,900 INFO Kanalga chiqdi: 2026-12-12_0800_en
