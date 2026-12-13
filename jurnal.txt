@@ -1,3 +1,3 @@
-2026-12-12 21:00:50,610 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-12 23:01:47,545 WARNING Telegram tarmoq xatosi (getUpdates): [Errno 104] Connection reset by peer
-2026-12-13 02:00:01,693 INFO Kanalga chiqdi: 2026-12-13_0700_tong
+2026-12-13 02:00:20,698 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-13 02:49:26,760 INFO Post en/grammatika urinish 1: baho 10, ['"Muzika" so‘zi standart o‘zbek tili qoidalariga ko‘ra "musiqa" so‘ziga almashtirildi.', '"Ob’ekt" so‘zi grammatik jihatdan aniqroq bo‘lgan "to‘ldiruvchi" atamasi bilan almashtirildi.', '"Did you hear that noise?" jumlasidagi "Anavi" so‘zi aniqroq bo‘lgan "O‘sha" so‘ziga o‘zgartirildi.', 'Matn hajmi va tuturuq belgilarining (o‘, g‘, ’) to‘g‘ri qo‘llanishi ko‘rib chiqildi.']
+2026-12-13 03:00:01,572 INFO Kanalga chiqdi: 2026-12-13_0800_en
