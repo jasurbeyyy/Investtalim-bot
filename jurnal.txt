@@ -1,43 +1,41 @@
-2026-12-13 03:00:36,476 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-13 04:47:01,401 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+2026-12-13 05:00:17,636 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-13 06:47:00,986 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
     "st
-2026-12-13 04:47:05,799 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+2026-12-13 06:47:05,156 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
     "st
-2026-12-13 04:47:14,314 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
+2026-12-13 06:47:15,875 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
     "st
-2026-12-13 04:47:20,442 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
+2026-12-13 06:47:25,125 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
     "st
-2026-12-13 04:48:38,051 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+2026-12-13 06:47:41,603 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
     "st
-2026-12-13 04:48:42,733 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+2026-12-13 06:47:45,677 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
+2026-12-13 06:48:26,122 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
     "st
-2026-12-13 04:48:51,546 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
+2026-12-13 06:48:30,194 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 429 {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "st
-2026-12-13 04:48:55,944 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "st
-2026-12-13 04:49:24,035 INFO Post ar/tarjima urinish 1: baho 10, ['Arabcha gaplarga to‘liq harakatlar (tashkeel) qo‘yildi', 'O‘zbek tili imlosi (o‘, g‘, ’) va grammatik atamalar (mubtado, xabar) to‘g‘rilandi', 'Caption uzunligi talab qilingan 450-720 belgi oralig‘iga keltirildi', 'Rasm matnlari qisqartirildi va arabcha so‘zlar harakatlar bilan boyitildi', 'Mavzuga oid grammatik savoldan iborat test (quiz) qo‘shildi']
-2026-12-13 05:00:01,130 INFO Kanalga chiqdi: 2026-12-13_1000_ar
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
+2026-12-13 06:48:58,880 INFO Post ru/fakt urinish 1: baho 10, ['Ruscha so‘zlarga urg‘u belgilari qo‘shildi', 'Matn uzunligi 450-720 belgi oralig‘iga keltirildi', 'Lug‘at qismida so‘z turkumlari va jinslari aniq ko‘rsatildi', 'O‘zbek tili imlosi (o‘ g‘ ’) va tinish belgilari to‘g‘rilandi', 'Rasm matnlari qisqa va mazmunli ko‘rinishga keltirildi']
+2026-12-13 07:00:01,478 INFO Kanalga chiqdi: 2026-12-13_1200_ru
