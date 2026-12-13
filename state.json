@@ -63,7 +63,6 @@
    "Hear va Listen o‘rtasidagi farq"
   ],
   "ar": [
-   "Xato top: Mubtado va fe’l gapda ega-kesim moslashuvi",
    "Harfi jar: Irab va ma'nosi (مِنْ va إِلَى)",
    "Ko‘rsatish olmoshlari ko‘pligi: Hā’ulā’i va Ulā’ika",
    "Ot gap va Fe'l gap o'rtasidagi farq",
@@ -122,7 +121,8 @@
    "Harflarning turlari: Harfi jar va Harfi atf",
    "Maktab qurollari lug‘ati (Ismlar)",
    "Sayohat lug‘ati: Matar (aeroport) so‘zida harfi jar xatosi",
-   "Ibora: Al-Yadu fil-yadi (Hamkorlik haqida)"
+   "Ibora: Al-Yadu fil-yadi (Hamkorlik haqida)",
+   "Hikmatli so‘zlar: Sabr va zafar haqida"
   ],
   "ru": [
    "Часто путаемые слова: Узнать va Учиться",
@@ -201,7 +201,6 @@
    "grammatika"
   ],
   "ar": [
-   "ibora",
    "tarjima",
    "test",
    "grammatika",
@@ -210,7 +209,8 @@
    "test",
    "lugat",
    "xatoni_top",
-   "ibora"
+   "ibora",
+   "tarjima"
   ],
   "ru": [
    "kunning_sozi",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "photo",
   "neon",
   "photo",
   "quiz",
@@ -237,7 +236,8 @@
   "bigletter",
   "stripes",
   "quiz",
-  "split"
+  "split",
+  "photo"
  ],
  "paused": false,
  "done": {
