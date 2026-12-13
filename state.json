@@ -125,7 +125,6 @@
    "Hikmatli so‘zlar: Sabr va zafar haqida"
   ],
   "ru": [
-   "Часто путаемые слова: Узнать va Учиться",
    "Xatoni top: Ish: «На работе» va «В работе» predloglari",
    "Часто путаемые слова: «Главный» va «Заглавный»",
    "Fe’l ko‘rinishlari: «Написать» va «Писать» farqi",
@@ -184,7 +183,8 @@
    "Fe’l ko‘rinishlari: «Писать» va «Написать» farqi",
    "Kundalik lug‘at: Shifokorda (Записаться на приём)",
    "Odob so‘zlari: «Благодарю́» so‘zi va qo‘llanishi",
-   "Rod: -ь bilan tugaydigan erkak jinsidagi otlar"
+   "Rod: -ь bilan tugaydigan erkak jinsidagi otlar",
+   "Rus tilida 'sorok' so‘zining kelib chiqishi"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "tarjima"
   ],
   "ru": [
-   "kunning_sozi",
    "grammatika",
    "ibora",
    "dialog",
@@ -222,11 +221,11 @@
    "grammatika",
    "test",
    "kunning_sozi",
-   "lugat"
+   "lugat",
+   "fakt"
   ]
  },
  "templates": [
-  "neon",
   "photo",
   "quiz",
   "photo",
@@ -237,6 +236,7 @@
   "stripes",
   "quiz",
   "split",
+  "photo",
   "photo"
  ],
  "paused": false,
