@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Past Continuous (O‘tgan zamon davom fe’li)",
    "Talaffuzda 'Silent W' harfi qoidasi va 'Wrong' so‘zi tahlili",
    "Put on va Take off fe'llari farqi",
    "First Conditional (Birinchi tur shartli gaplar)",
@@ -60,7 +59,8 @@
    "Idiom: Bite the bullet",
    "Idiom: Lesser of two evils",
    "Kundalik iborali fe’l: Wake up va Get up farqi",
-   "Sayohat lug‘ati: 'Trip' va 'Travel' farqi"
+   "Sayohat lug‘ati: 'Trip' va 'Travel' farqi",
+   "Hear va Listen o‘rtasidagi farq"
   ],
   "ar": [
    "Xato top: Mubtado va fe’l gapda ega-kesim moslashuvi",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "lugat",
    "kunning_sozi",
    "test",
    "dialog",
@@ -198,7 +197,8 @@
    "kunning_sozi",
    "ibora",
    "xatoni_top",
-   "test"
+   "test",
+   "grammatika"
   ],
   "ar": [
    "ibora",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "stripes",
   "photo",
   "neon",
   "photo",
@@ -237,7 +236,8 @@
   "neon",
   "bigletter",
   "stripes",
-  "quiz"
+  "quiz",
+  "split"
  ],
  "paused": false,
  "done": {
