@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Talaffuzda 'Silent W' harfi qoidasi va 'Wrong' so‘zi tahlili",
    "Put on va Take off fe'llari farqi",
    "First Conditional (Birinchi tur shartli gaplar)",
    "Talaffuzda 'Silent K' harfi qoidasi",
@@ -60,7 +59,8 @@
    "Idiom: Lesser of two evils",
    "Kundalik iborali fe’l: Wake up va Get up farqi",
    "Sayohat lug‘ati: 'Trip' va 'Travel' farqi",
-   "Hear va Listen o‘rtasidagi farq"
+   "Hear va Listen o‘rtasidagi farq",
+   "Ertalabki rejim uchun iborali fe’llar"
   ],
   "ar": [
    "Ko‘rsatish olmoshlari ko‘pligi: Hā’ulā’i va Ulā’ika",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "kunning_sozi",
    "test",
    "dialog",
    "grammatika",
@@ -198,7 +197,8 @@
    "ibora",
    "xatoni_top",
    "test",
-   "grammatika"
+   "grammatika",
+   "lugat"
   ],
   "ar": [
    "test",
@@ -227,7 +227,6 @@
  },
  "templates": [
   "photo",
-  "photo",
   "gradient",
   "neon",
   "bigletter",
@@ -237,7 +236,8 @@
   "photo",
   "photo",
   "gradient",
-  "neon"
+  "neon",
+  "bigletter"
  ],
  "paused": false,
  "done": {
