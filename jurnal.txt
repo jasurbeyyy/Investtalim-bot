@@ -1,9 +1,2 @@
-2026-12-14 12:00:38,544 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-14 15:49:30,431 WARNING AI xato (gemini-3.5-flash): The read operation timed out
-2026-12-14 15:49:40,897 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "st
-2026-12-14 15:52:15,026 WARNING AI xato (gemini-3.6-flash): The read operation timed out
-2026-12-14 16:00:01,916 INFO Kanalga chiqdi: 2026-12-14_2100_tun
+2026-12-14 16:00:39,153 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-14 16:00:39,914 INFO Navbatdagi post: 2026-12-15 07:00:00+05:00. 02:00 gacha kutiladi.
