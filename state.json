@@ -125,7 +125,6 @@
    "Ko‘rsatish va egalik olmoshlari dialogda"
   ],
   "ru": [
-   "Часто путаемые слова: «Главный» va «Заглавный»",
    "Fe’l ko‘rinishlari: «Написать» va «Писать» farqi",
    "Rod: Тапочки va Тапочка so‘zlarining jinsi",
    "Roditelniy kelishigi (Kogo? Chego?) predloglari",
@@ -184,7 +183,8 @@
    "Odob so‘zlari: «Благодарю́» so‘zi va qo‘llanishi",
    "Rod: -ь bilan tugaydigan erkak jinsidagi otlar",
    "Rus tilida 'sorok' so‘zining kelib chiqishi",
-   "Maqoldagi grammatika: «Не всё то золото, что блестит»"
+   "Maqoldagi grammatika: «Не всё то золото, что блестит»",
+   "Maqollar: «Пословица» va «Поговорка» farqi"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "dialog"
   ],
   "ru": [
-   "ibora",
    "dialog",
    "farq",
    "lugat",
@@ -222,11 +221,11 @@
    "kunning_sozi",
    "lugat",
    "fakt",
-   "grammatika"
+   "grammatika",
+   "farq"
   ]
  },
  "templates": [
-  "neon",
   "bigletter",
   "stripes",
   "quiz",
@@ -237,7 +236,8 @@
   "neon",
   "bigletter",
   "stripes",
-  "notebook"
+  "notebook",
+  "photo"
  ],
  "paused": false,
  "done": {
