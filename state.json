@@ -125,7 +125,6 @@
    "Harfi jar: Li (لِ) va Ilā (إِلَى) farqi"
   ],
   "ru": [
-   "Fe’l ko‘rinishlari: «Написать» va «Писать» farqi",
    "Rod: Тапочки va Тапочка so‘zlarining jinsi",
    "Roditelniy kelishigi (Kogo? Chego?) predloglari",
    "O‘tgan zamon: Fe’lning o‘tgan zamonda rodlar bo‘yicha o‘zgarishi",
@@ -184,7 +183,8 @@
    "Rod: -ь bilan tugaydigan erkak jinsidagi otlar",
    "Rus tilida 'sorok' so‘zining kelib chiqishi",
    "Maqoldagi grammatika: «Не всё то золото, что блестит»",
-   "Maqollar: «Пословица» va «Поговорка» farqi"
+   "Maqollar: «Пословица» va «Поговорка» farqi",
+   "Vaqtga oid iboralar (Время)"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "farq"
   ],
   "ru": [
-   "dialog",
    "farq",
    "lugat",
    "grammatika",
@@ -222,11 +221,11 @@
    "lugat",
    "fakt",
    "grammatika",
-   "farq"
+   "farq",
+   "lugat"
   ]
  },
  "templates": [
-  "stripes",
   "quiz",
   "split",
   "photo",
@@ -237,7 +236,8 @@
   "stripes",
   "notebook",
   "photo",
-  "photo"
+  "photo",
+  "waves"
  ],
  "paused": false,
  "done": {
