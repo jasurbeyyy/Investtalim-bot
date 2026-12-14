@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "First Conditional (Birinchi tur shartli gaplar)",
    "Talaffuzda 'Silent K' harfi qoidasi",
    "Kundalik iborali fe’l: Turn on va Turn off",
    "Say va Tell fe’llarining farqi",
@@ -60,7 +59,8 @@
    "Sayohat lug‘ati: 'Trip' va 'Travel' farqi",
    "Hear va Listen o‘rtasidagi farq",
    "Ertalabki rejim uchun iborali fe’llar",
-   "Sifatlarning orttirma darajasi (Superlatives)"
+   "Sifatlarning orttirma darajasi (Superlatives)",
+   "Talaffuz: Desert va Dessert so‘zlari farqi"
   ],
   "ar": [
    "3 dan 10 gacha bo‘lgan sonlar sanoq qoidasi",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "dialog",
    "grammatika",
    "lugat",
    "kunning_sozi",
@@ -198,7 +197,8 @@
    "test",
    "grammatika",
    "lugat",
-   "kunning_sozi"
+   "kunning_sozi",
+   "farq"
   ],
   "ar": [
    "kunning_sozi",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "quiz",
   "split",
   "photo",
   "photo",
@@ -237,7 +236,8 @@
   "notebook",
   "photo",
   "photo",
-  "waves"
+  "waves",
+  "gradient"
  ],
  "paused": false,
  "done": {
