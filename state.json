@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Put on va Take off fe'llari farqi",
    "First Conditional (Birinchi tur shartli gaplar)",
    "Talaffuzda 'Silent K' harfi qoidasi",
    "Kundalik iborali fe’l: Turn on va Turn off",
@@ -60,7 +59,8 @@
    "Kundalik iborali fe’l: Wake up va Get up farqi",
    "Sayohat lug‘ati: 'Trip' va 'Travel' farqi",
    "Hear va Listen o‘rtasidagi farq",
-   "Ertalabki rejim uchun iborali fe’llar"
+   "Ertalabki rejim uchun iborali fe’llar",
+   "Sifatlarning orttirma darajasi (Superlatives)"
   ],
   "ar": [
    "Ko‘rsatish olmoshlari ko‘pligi: Hā’ulā’i va Ulā’ika",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "test",
    "dialog",
    "grammatika",
    "lugat",
@@ -198,7 +197,8 @@
    "xatoni_top",
    "test",
    "grammatika",
-   "lugat"
+   "lugat",
+   "kunning_sozi"
   ],
   "ar": [
    "test",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "photo",
   "gradient",
   "neon",
   "bigletter",
@@ -237,7 +236,8 @@
   "photo",
   "gradient",
   "neon",
-  "bigletter"
+  "bigletter",
+  "stripes"
  ],
  "paused": false,
  "done": {
