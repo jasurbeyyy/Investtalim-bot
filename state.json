@@ -63,7 +63,6 @@
    "Sifatlarning orttirma darajasi (Superlatives)"
   ],
   "ar": [
-   "Ot gap va Fe'l gap o'rtasidagi farq",
    "3 dan 10 gacha bo‘lgan sonlar sanoq qoidasi",
    "Savol olmoshi: Man (مَنْ) va Mā (مَا) qo‘llanishi",
    "So‘roq olmoshlari (Ayna va Kayfa)",
@@ -122,7 +121,8 @@
    "Ibora: Al-Yadu fil-yadi (Hamkorlik haqida)",
    "Hikmatli so‘zlar: Sabr va zafar haqida",
    "Kunning so‘zi: Muannas ot – Madina (مَدِينَةٌ)",
-   "Ko‘rsatish va egalik olmoshlari dialogda"
+   "Ko‘rsatish va egalik olmoshlari dialogda",
+   "Harfi jar: Li (لِ) va Ilā (إِلَى) farqi"
   ],
   "ru": [
    "Fe’l ko‘rinishlari: «Написать» va «Писать» farqi",
@@ -201,7 +201,6 @@
    "kunning_sozi"
   ],
   "ar": [
-   "grammatika",
    "kunning_sozi",
    "tarjima",
    "test",
@@ -210,7 +209,8 @@
    "ibora",
    "tarjima",
    "kunning_sozi",
-   "dialog"
+   "dialog",
+   "farq"
   ],
   "ru": [
    "dialog",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "bigletter",
   "stripes",
   "quiz",
   "split",
@@ -237,6 +236,7 @@
   "bigletter",
   "stripes",
   "notebook",
+  "photo",
   "photo"
  ],
  "paused": false,
