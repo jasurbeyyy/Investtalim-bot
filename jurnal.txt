@@ -1,3 +1,3 @@
-2026-12-14 02:00:20,178 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-14 02:47:19,668 INFO Post en/kunning_sozi urinish 1: baho 10, ['Post matni uzunligi talab qilingan oraliqqa (450-720 belgi) moslashtirildi.', 'O‘zbek tilidagi `o‘` tutuq belgilari va imlo qoidalari to‘g‘rilandi.', 'Rasm ichidagi matn qatorlari ixchamlantirildi (har bir qator 34 belgidan kam).']
-2026-12-14 03:00:01,369 INFO Kanalga chiqdi: 2026-12-14_0800_en
+2026-12-14 03:00:16,358 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-14 04:47:29,016 INFO Post ar/dialog urinish 1: baho 9, ["Arabcha dialogdagi 'مَنْ هَٰذَا الْكِتَابُ؟' xatosi 'لِمَنْ هَٰذَا الْكِتَابُ؟' deb to‘g‘rilandi.", "Matndagi 'النَّقَّارَةُ (النَّظَّارَةُ)' imloviy xato hamda chalkashlik olib tashlandi.", 'Arabcha so‘z va jumlalarga to‘liq harakatlar (tashkeel) qo‘yildi.', 'Grammatika qismiga O‘zbek tilida qabul qilingan arab tili terminlari (اسم الإشارة, muzakkar, muannas) kiritildi.', 'Rasm matnining har bir satri me’yorga (<=34 belgi) moslashtirildi.']
+2026-12-14 05:00:01,500 INFO Kanalga chiqdi: 2026-12-14_1000_ar
