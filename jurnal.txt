@@ -1,7 +1,3 @@
-2026-12-15 03:00:22,190 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-15 04:47:07,046 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
-2026-12-15 04:47:26,026 INFO Post ar/lugat urinish 1: baho 10, ['Uch harfli (sulosiy) fe’llarning amr shaklidagi hamzatul-vasl imlosi to‘g‘rilandi (أ va إ shaklidagi hamzatul-qat’ o‘rniga hamzatul-vasl ا qo‘yildi).', 'O‘zbek tilidagi o‘ va g‘ harflari hamda tutuq belgisi imlosi standartlashtirildi.']
-2026-12-15 05:00:00,947 INFO Kanalga chiqdi: 2026-12-15_1000_ar
+2026-12-15 05:00:38,735 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-15 06:47:27,511 INFO Post ru/fakt urinish 1: baho 9, ['Sarlavhadagi «ZdravstvuEnterprise» avto-tuzatish xatosi «Здравствуйте» so‘ziga to‘g‘rilandi.', 'Matn ichidagi kirill alifbosida yozilgan o‘zbekcha so‘zlar («Ассалому алайкум / Соғ bo‘ling») standart lotin alifbosiga o‘tkazildi.', 'Post matni simvol soni talabiga (450-720 belgi) muvofiqlashtirildi.', 'Rasm matnidagi qatorlar uzunligi belgilangan talablarga (<= 34 belgi) moslashtirildi.']
+2026-12-15 07:00:01,361 INFO Kanalga chiqdi: 2026-12-15_1200_ru
