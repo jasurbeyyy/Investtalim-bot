@@ -1,2 +1,3 @@
-2026-12-14 16:00:39,153 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-14 16:00:39,914 INFO Navbatdagi post: 2026-12-15 07:00:00+05:00. 02:00 gacha kutiladi.
+2026-12-14 21:01:20,973 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-14 23:02:58,503 WARNING Telegram tarmoq xatosi (getUpdates): [Errno 104] Connection reset by peer
+2026-12-15 02:00:01,420 INFO Kanalga chiqdi: 2026-12-15_0700_tong
