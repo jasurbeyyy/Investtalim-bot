@@ -63,7 +63,6 @@
    "Modal fe’llar: 'Must' (majburiyat va qat’iy talab)"
   ],
   "ar": [
-   "3 dan 10 gacha bo‘lgan sonlar sanoq qoidasi",
    "Savol olmoshi: Man (مَنْ) va Mā (مَا) qo‘llanishi",
    "So‘roq olmoshlari (Ayna va Kayfa)",
    "CEFR: Atrof-muhit lug‘ati (Bi’a)",
@@ -122,7 +121,8 @@
    "Hikmatli so‘zlar: Sabr va zafar haqida",
    "Kunning so‘zi: Muannas ot – Madina (مَدِينَةٌ)",
    "Ko‘rsatish va egalik olmoshlari dialogda",
-   "Harfi jar: Li (لِ) va Ilā (إِلَى) farqi"
+   "Harfi jar: Li (لِ) va Ilā (إِلَى) farqi",
+   "Fe’li muzori’ tuslanishi: Buyruq fe’li (Amr) hosil qilish"
   ],
   "ru": [
    "Rod: Тапочки va Тапочка so‘zlarining jinsi",
@@ -201,7 +201,6 @@
    "tarjima"
   ],
   "ar": [
-   "kunning_sozi",
    "tarjima",
    "test",
    "lugat",
@@ -210,7 +209,8 @@
    "tarjima",
    "kunning_sozi",
    "dialog",
-   "farq"
+   "farq",
+   "lugat"
   ],
   "ru": [
    "farq",
@@ -227,7 +227,6 @@
  },
  "templates": [
   "photo",
-  "photo",
   "gradient",
   "neon",
   "bigletter",
@@ -237,7 +236,8 @@
   "photo",
   "waves",
   "gradient",
-  "stripes"
+  "stripes",
+  "photo"
  ],
  "paused": false,
  "done": {
