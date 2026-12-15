@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Talaffuzda 'Silent K' harfi qoidasi",
    "Kundalik iborali fe’l: Turn on va Turn off",
    "Say va Tell fe’llarining farqi",
    "Silent B harfi va Doubt so'zi talaffuzi",
@@ -60,7 +59,8 @@
    "Hear va Listen o‘rtasidagi farq",
    "Ertalabki rejim uchun iborali fe’llar",
    "Sifatlarning orttirma darajasi (Superlatives)",
-   "Talaffuz: Desert va Dessert so‘zlari farqi"
+   "Talaffuz: Desert va Dessert so‘zlari farqi",
+   "Modal fe’llar: 'Must' (majburiyat va qat’iy talab)"
   ],
   "ar": [
    "3 dan 10 gacha bo‘lgan sonlar sanoq qoidasi",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "grammatika",
    "lugat",
    "kunning_sozi",
    "ibora",
@@ -198,7 +197,8 @@
    "grammatika",
    "lugat",
    "kunning_sozi",
-   "farq"
+   "farq",
+   "tarjima"
   ],
   "ar": [
    "kunning_sozi",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "split",
   "photo",
   "photo",
   "gradient",
@@ -237,7 +236,8 @@
   "photo",
   "photo",
   "waves",
-  "gradient"
+  "gradient",
+  "stripes"
  ],
  "paused": false,
  "done": {
