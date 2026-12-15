@@ -125,7 +125,6 @@
    "Hikmatli so‘zlar: Amal va natija (Maqol)"
   ],
   "ru": [
-   "Roditelniy kelishigi (Kogo? Chego?) predloglari",
    "O‘tgan zamon: Fe’lning o‘tgan zamonda rodlar bo‘yicha o‘zgarishi",
    "Xatoni top: Kelasi zamon fe’lining noto‘g‘ri qo‘llanishi",
    "«В» va «На» predloglari (Предложный падеж)",
@@ -184,7 +183,8 @@
    "Maqoldagi grammatika: «Не всё то золото, что блестит»",
    "Maqollar: «Пословица» va «Поговорка» farqi",
    "Vaqtga oid iboralar (Время)",
-   "«Здравствуйте» so‘zining kelib chiqishi va ma’nosi"
+   "«Здравствуйте» so‘zining kelib chiqishi va ma’nosi",
+   "Глаголы движения: «Ехать» va «Ездить» farqi"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "kunning_sozi"
   ],
   "ru": [
-   "lugat",
    "grammatika",
    "test",
    "kunning_sozi",
@@ -222,11 +221,11 @@
    "grammatika",
    "farq",
    "lugat",
-   "fakt"
+   "fakt",
+   "test"
   ]
  },
  "templates": [
-  "neon",
   "bigletter",
   "stripes",
   "notebook",
@@ -237,7 +236,8 @@
   "stripes",
   "photo",
   "neon",
-  "photo"
+  "photo",
+  "quiz"
  ],
  "paused": false,
  "done": {
