@@ -63,7 +63,6 @@
    "Modal fe’llar: 'Must' (majburiyat va qat’iy talab)"
   ],
   "ar": [
-   "Savol olmoshi: Man (مَنْ) va Mā (مَا) qo‘llanishi",
    "So‘roq olmoshlari (Ayna va Kayfa)",
    "CEFR: Atrof-muhit lug‘ati (Bi’a)",
    "Arab tilida to‘g‘ri ko‘plik turlari: Salim va Mukassar",
@@ -122,7 +121,8 @@
    "Kunning so‘zi: Muannas ot – Madina (مَدِينَةٌ)",
    "Ko‘rsatish va egalik olmoshlari dialogda",
    "Harfi jar: Li (لِ) va Ilā (إِلَى) farqi",
-   "Fe’li muzori’ tuslanishi: Buyruq fe’li (Amr) hosil qilish"
+   "Fe’li muzori’ tuslanishi: Buyruq fe’li (Amr) hosil qilish",
+   "Hikmatli so‘zlar: Amal va natija (Maqol)"
   ],
   "ru": [
    "Roditelniy kelishigi (Kogo? Chego?) predloglari",
@@ -201,7 +201,6 @@
    "tarjima"
   ],
   "ar": [
-   "tarjima",
    "test",
    "lugat",
    "xatoni_top",
@@ -210,7 +209,8 @@
    "kunning_sozi",
    "dialog",
    "farq",
-   "lugat"
+   "lugat",
+   "kunning_sozi"
   ],
   "ru": [
    "lugat",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "gradient",
   "neon",
   "bigletter",
   "stripes",
@@ -237,7 +236,8 @@
   "gradient",
   "stripes",
   "photo",
-  "neon"
+  "neon",
+  "photo"
  ],
  "paused": false,
  "done": {
