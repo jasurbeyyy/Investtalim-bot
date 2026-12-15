@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Kundalik iborali fe’l: Turn on va Turn off",
    "Say va Tell fe’llarining farqi",
    "Silent B harfi va Doubt so'zi talaffuzi",
    "Xarid qilish (Shopping) lug‘ati",
@@ -60,7 +59,8 @@
    "Ertalabki rejim uchun iborali fe’llar",
    "Sifatlarning orttirma darajasi (Superlatives)",
    "Talaffuz: Desert va Dessert so‘zlari farqi",
-   "Modal fe’llar: 'Must' (majburiyat va qat’iy talab)"
+   "Modal fe’llar: 'Must' (majburiyat va qat’iy talab)",
+   "Say va Tell o‘rtasidagi farq"
   ],
   "ar": [
    "So‘roq olmoshlari (Ayna va Kayfa)",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "lugat",
    "kunning_sozi",
    "ibora",
    "xatoni_top",
@@ -198,7 +197,8 @@
    "lugat",
    "kunning_sozi",
    "farq",
-   "tarjima"
+   "tarjima",
+   "xatoni_top"
   ],
   "ar": [
    "test",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "bigletter",
   "stripes",
   "notebook",
   "photo",
@@ -237,7 +236,8 @@
   "photo",
   "neon",
   "photo",
-  "quiz"
+  "quiz",
+  "split"
  ],
  "paused": false,
  "done": {
