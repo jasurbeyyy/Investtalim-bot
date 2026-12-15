@@ -125,7 +125,6 @@
    "Fe’li muzori’ tuslanishi: Buyruq fe’li (Amr) hosil qilish"
   ],
   "ru": [
-   "Rod: Тапочки va Тапочка so‘zlarining jinsi",
    "Roditelniy kelishigi (Kogo? Chego?) predloglari",
    "O‘tgan zamon: Fe’lning o‘tgan zamonda rodlar bo‘yicha o‘zgarishi",
    "Xatoni top: Kelasi zamon fe’lining noto‘g‘ri qo‘llanishi",
@@ -184,7 +183,8 @@
    "Rus tilida 'sorok' so‘zining kelib chiqishi",
    "Maqoldagi grammatika: «Не всё то золото, что блестит»",
    "Maqollar: «Пословица» va «Поговорка» farqi",
-   "Vaqtga oid iboralar (Время)"
+   "Vaqtga oid iboralar (Время)",
+   "«Здравствуйте» so‘zining kelib chiqishi va ma’nosi"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "lugat"
   ],
   "ru": [
-   "farq",
    "lugat",
    "grammatika",
    "test",
@@ -222,11 +221,11 @@
    "fakt",
    "grammatika",
    "farq",
-   "lugat"
+   "lugat",
+   "fakt"
   ]
  },
  "templates": [
-  "photo",
   "gradient",
   "neon",
   "bigletter",
@@ -237,7 +236,8 @@
   "waves",
   "gradient",
   "stripes",
-  "photo"
+  "photo",
+  "neon"
  ],
  "paused": false,
  "done": {
