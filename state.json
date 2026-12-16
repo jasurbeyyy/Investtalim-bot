@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Say va Tell fe’llarining farqi",
    "Silent B harfi va Doubt so'zi talaffuzi",
    "Xarid qilish (Shopping) lug‘ati",
    "Hear va Listen fe'llari o'rtasidagi farq",
@@ -60,7 +59,8 @@
    "Sifatlarning orttirma darajasi (Superlatives)",
    "Talaffuz: Desert va Dessert so‘zlari farqi",
    "Modal fe’llar: 'Must' (majburiyat va qat’iy talab)",
-   "Say va Tell o‘rtasidagi farq"
+   "Say va Tell o‘rtasidagi farq",
+   "Kundalik iborali fe’l: Run out of"
   ],
   "ar": [
    "So‘roq olmoshlari (Ayna va Kayfa)",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "kunning_sozi",
    "ibora",
    "xatoni_top",
    "test",
@@ -198,7 +197,8 @@
    "kunning_sozi",
    "farq",
    "tarjima",
-   "xatoni_top"
+   "xatoni_top",
+   "ibora"
   ],
   "ar": [
    "test",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "stripes",
   "notebook",
   "photo",
   "photo",
@@ -237,7 +236,8 @@
   "neon",
   "photo",
   "quiz",
-  "split"
+  "split",
+  "waves"
  ],
  "paused": false,
  "done": {
