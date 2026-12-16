@@ -1,3 +1,4 @@
-2026-12-16 02:00:18,008 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-16 02:47:11,522 INFO Post en/ibora urinish 1: baho 9, ['"Suti-miz" so‘zidagi xato defis olib tashlanib, "Sutimiz" deb to‘g‘rilandi.', '"Literal meaning" va "Real meaning" inglizcha sarlavhalari o‘zbekcha tushunarli terminlarga ("To‘g‘ridan-to‘g‘ri ma’nosi", "Asosiy ma’nosi") o‘zgartirildi.', 'Matn uzunligi talab etilgan 450-720 belgilar oralig‘iga muvofiqlashtirildi.']
-2026-12-16 03:00:03,295 INFO Kanalga chiqdi: 2026-12-16_0800_en
+2026-12-16 03:00:21,895 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-16 04:49:57,709 WARNING AI xato (gemini-3.5-flash): The read operation timed out
+2026-12-16 04:50:50,904 INFO Post ar/test urinish 1: baho 10, ["Uzbek tili imlosidagi tutuq va o‘/g‘ belgilari standartlashtirildi (to'g'ri -> to‘g‘ri, fe'l -> fe’l).", 'Mubtadoning fe’l bilan emas, xabar bilan jins va sonda moslashishi haqidagi grammatik aniqlik kiritildi.', 'Matn uzunligi belgilangan standart talabiga (450-720 belgi) yetkazildi.', 'Barcha arabcha so‘z va misollarga to‘liq harakatlar (tashkeel) qo‘yildi.']
+2026-12-16 05:00:00,921 INFO Kanalga chiqdi: 2026-12-16_1000_ar
