@@ -125,7 +125,6 @@
    "Mustaqil shaxs olmoshlari (Dzamir Munfasil)"
   ],
   "ru": [
-   "O‘tgan zamon: Fe’lning o‘tgan zamonda rodlar bo‘yicha o‘zgarishi",
    "Xatoni top: Kelasi zamon fe’lining noto‘g‘ri qo‘llanishi",
    "«В» va «На» predloglari (Предложный падеж)",
    "Dativ kelishigi (Komu? Chemu?) — Jo‘nalish kelishigi",
@@ -184,7 +183,8 @@
    "Maqollar: «Пословица» va «Поговорка» farqi",
    "Vaqtga oid iboralar (Время)",
    "«Здравствуйте» so‘zining kelib chiqishi va ma’nosi",
-   "Глаголы движения: «Ехать» va «Ездить» farqi"
+   "Глаголы движения: «Ехать» va «Ездить» farqi",
+   "Часто путаемые слова: «Всякий» va «Каждый»"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "test"
   ],
   "ru": [
-   "grammatika",
    "test",
    "kunning_sozi",
    "lugat",
@@ -222,11 +221,11 @@
    "farq",
    "lugat",
    "fakt",
-   "test"
+   "test",
+   "ibora"
   ]
  },
  "templates": [
-  "photo",
   "photo",
   "waves",
   "gradient",
@@ -237,7 +236,8 @@
   "quiz",
   "split",
   "waves",
-  "quiz"
+  "quiz",
+  "bigletter"
  ],
  "paused": false,
  "done": {
