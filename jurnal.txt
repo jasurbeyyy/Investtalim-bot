@@ -1,3 +1,4 @@
-2026-12-16 08:00:22,908 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-16 09:48:21,769 INFO Post ru/kunning_sozi urinish 1: baho 10, ['Matndagi «doshdosh» tushunarsiz so‘zi o‘rniga grammatik jihatdan aniq tushuntirish berildi (sifat va fe’l moslashuvi).', 'O‘zbek tilidagi lotin yozuvi qoidalariga rioya qilindi (o‘ va tutuq belgilari to‘g‘rilandi).', 'Post matnining uzunligi belgilangan mezon oralig‘iga (450-720 belgi) keltirildi.']
-2026-12-16 10:00:00,806 INFO Kanalga chiqdi: 2026-12-16_1500_ru
+2026-12-16 10:00:21,728 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-16 10:00:22,596 WARNING Telegram tarmoq xatosi (deleteWebhook): [Errno 104] Connection reset by peer
+2026-12-16 11:47:57,554 INFO Post en/dialog urinish 1: baho 10, ["Matn o‘rtasida kelgan 'Aslida' so‘zining bosh harf bilan yozilishi to‘g‘rilandi.", 'O‘zbekcha tarjimalar tabiiylashtirildi va o‘, g‘ hamda tutuq belgilari to‘g‘ri shaklga keltirildi.', 'Matn uzunligi va formatlash talablari (450-720 belgi) to‘liq tekshirildi.']
+2026-12-16 12:00:01,196 INFO Kanalga chiqdi: 2026-12-16_1700_en
