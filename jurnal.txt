@@ -1,4 +1,3 @@
-2026-12-16 03:00:21,895 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-16 04:49:57,709 WARNING AI xato (gemini-3.5-flash): The read operation timed out
-2026-12-16 04:50:50,904 INFO Post ar/test urinish 1: baho 10, ["Uzbek tili imlosidagi tutuq va o‘/g‘ belgilari standartlashtirildi (to'g'ri -> to‘g‘ri, fe'l -> fe’l).", 'Mubtadoning fe’l bilan emas, xabar bilan jins va sonda moslashishi haqidagi grammatik aniqlik kiritildi.', 'Matn uzunligi belgilangan standart talabiga (450-720 belgi) yetkazildi.', 'Barcha arabcha so‘z va misollarga to‘liq harakatlar (tashkeel) qo‘yildi.']
-2026-12-16 05:00:00,921 INFO Kanalga chiqdi: 2026-12-16_1000_ar
+2026-12-16 05:00:36,436 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-16 06:49:28,204 INFO Post ru/ibora urinish 1: baho 10, ['«móжет» so‘zidagi lotincha «o» harfi kirillcha «о» harfiga almashtirildi.', '«SO‘Z HISOBLANADI» iborasi va tushuntirishlar uslubiy jihatdan to‘g‘rilandi va aniqlashtirildi.', 'O‘zbekcha matndagi imloviy xatolar va tishli tutuq belgilari (o‘, g‘) standartga keltirildi.', 'Matn hajmi talab qilingan belgilangan miqdorga (450–720 belgi) moslashtirildi.']
+2026-12-16 07:00:00,844 INFO Kanalga chiqdi: 2026-12-16_1200_ru
