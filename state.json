@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Silent B harfi va Doubt so'zi talaffuzi",
    "Xarid qilish (Shopping) lug‘ati",
    "Hear va Listen fe'llari o'rtasidagi farq",
    "Sayohat mavzusidagi 'On the road' iborasi",
@@ -60,7 +59,8 @@
    "Talaffuz: Desert va Dessert so‘zlari farqi",
    "Modal fe’llar: 'Must' (majburiyat va qat’iy talab)",
    "Say va Tell o‘rtasidagi farq",
-   "Kundalik iborali fe’l: Run out of"
+   "Kundalik iborali fe’l: Run out of",
+   "Idiom: 'Piece of cake' (Juda oson)"
   ],
   "ar": [
    "Arab tilida to‘g‘ri ko‘plik turlari: Salim va Mukassar",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "ibora",
    "xatoni_top",
    "test",
    "grammatika",
@@ -198,7 +197,8 @@
    "farq",
    "tarjima",
    "xatoni_top",
-   "ibora"
+   "ibora",
+   "dialog"
   ],
   "ar": [
    "xatoni_top",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "gradient",
   "stripes",
   "photo",
   "neon",
@@ -237,7 +236,8 @@
   "quiz",
   "bigletter",
   "photo",
-  "photo"
+  "photo",
+  "glass"
  ],
  "paused": false,
  "done": {
