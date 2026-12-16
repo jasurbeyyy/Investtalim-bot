@@ -63,7 +63,6 @@
    "Kundalik iborali fe’l: Run out of"
   ],
   "ar": [
-   "CEFR: Atrof-muhit lug‘ati (Bi’a)",
    "Arab tilida to‘g‘ri ko‘plik turlari: Salim va Mukassar",
    "Arab tilida Idofa (izofa) birikmasi",
    "Kunning so‘zi: Sayohat (سَفَرٌ)",
@@ -122,7 +121,8 @@
    "Harfi jar: Li (لِ) va Ilā (إِلَى) farqi",
    "Fe’li muzori’ tuslanishi: Buyruq fe’li (Amr) hosil qilish",
    "Hikmatli so‘zlar: Amal va natija (Maqol)",
-   "Mustaqil shaxs olmoshlari (Dzamir Munfasil)"
+   "Mustaqil shaxs olmoshlari (Dzamir Munfasil)",
+   "Ibora: Yas'ā jahdahu (Moziy va Muzori' fe'llari bilan)"
   ],
   "ru": [
    "Xatoni top: Kelasi zamon fe’lining noto‘g‘ri qo‘llanishi",
@@ -201,7 +201,6 @@
    "ibora"
   ],
   "ar": [
-   "lugat",
    "xatoni_top",
    "ibora",
    "tarjima",
@@ -210,7 +209,8 @@
    "farq",
    "lugat",
    "kunning_sozi",
-   "test"
+   "test",
+   "ibora"
   ],
   "ru": [
    "test",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "photo",
   "waves",
   "gradient",
   "stripes",
@@ -237,7 +236,8 @@
   "split",
   "waves",
   "quiz",
-  "bigletter"
+  "bigletter",
+  "photo"
  ],
  "paused": false,
  "done": {
