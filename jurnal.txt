@@ -1,3 +1,2 @@
-2026-12-17 12:00:20,168 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-17 14:01:45,513 WARNING Telegram tarmoq xatosi (getUpdates): [Errno 104] Connection reset by peer
-2026-12-17 16:00:03,621 INFO Kanalga chiqdi: 2026-12-17_2100_tun
+2026-12-17 16:00:27,134 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-17 16:00:27,879 INFO Navbatdagi post: 2026-12-18 07:00:00+05:00. 02:00 gacha kutiladi.
