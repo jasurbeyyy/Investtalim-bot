@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Xarid qilish (Shopping) lug‘ati",
    "Hear va Listen fe'llari o'rtasidagi farq",
    "Sayohat mavzusidagi 'On the road' iborasi",
    "‘Take a chance’ kollokatsiyasi",
@@ -60,7 +59,8 @@
    "Modal fe’llar: 'Must' (majburiyat va qat’iy talab)",
    "Say va Tell o‘rtasidagi farq",
    "Kundalik iborali fe’l: Run out of",
-   "Idiom: 'Piece of cake' (Juda oson)"
+   "Idiom: 'Piece of cake' (Juda oson)",
+   "Sifatlarning qiyosiy darajasi: 'Superior' so‘zi"
   ],
   "ar": [
    "Arab tilida to‘g‘ri ko‘plik turlari: Salim va Mukassar",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "xatoni_top",
    "test",
    "grammatika",
    "lugat",
@@ -198,7 +197,8 @@
    "tarjima",
    "xatoni_top",
    "ibora",
-   "dialog"
+   "dialog",
+   "kunning_sozi"
   ],
   "ar": [
    "xatoni_top",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "stripes",
   "photo",
   "neon",
   "photo",
@@ -237,7 +236,8 @@
   "bigletter",
   "photo",
   "photo",
-  "glass"
+  "glass",
+  "neon"
  ],
  "paused": false,
  "done": {
