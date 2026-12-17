@@ -125,7 +125,6 @@
    "So‘zlashuv: Hollarni so‘rash va javob berish"
   ],
   "ru": [
-   "Dativ kelishigi (Komu? Chemu?) — Jo‘nalish kelishigi",
    "Vaqt va sabr haqida ruscha maqollar",
    "Fe’l ko‘rinishlari: «Решать» va «Решить» farqi",
    "Odob so‘zlari: Xushmuomalalik bilan iltimos qilish («Будьте добры»)",
@@ -184,7 +183,8 @@
    "Глаголы движения: «Ехать» va «Ездить» farqi",
    "Часто путаемые слова: «Всякий» va «Каждый»",
    "Rod: -ь bilan tugaydigan ayol jinsidagi otlar",
-   "Kelasi zamon: Uchrashuv va rejalar iboralari"
+   "Kelasi zamon: Uchrashuv va rejalar iboralari",
+   "Fe’l ko‘rinishlari: «Читать» va «Прочитать» farqi"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "dialog"
   ],
   "ru": [
-   "lugat",
    "fakt",
    "grammatika",
    "farq",
@@ -222,11 +221,11 @@
    "test",
    "ibora",
    "kunning_sozi",
-   "lugat"
+   "lugat",
+   "dialog"
   ]
  },
  "templates": [
-  "quiz",
   "split",
   "waves",
   "quiz",
@@ -237,7 +236,8 @@
   "neon",
   "waves",
   "stripes",
-  "bigletter"
+  "bigletter",
+  "photo"
  ],
  "paused": false,
  "done": {
