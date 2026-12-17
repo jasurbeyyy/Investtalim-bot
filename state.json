@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Hear va Listen fe'llari o'rtasidagi farq",
    "Sayohat mavzusidagi 'On the road' iborasi",
    "‘Take a chance’ kollokatsiyasi",
    "Harakat predloglari (Prepositions of movement)",
@@ -60,7 +59,8 @@
    "Say va Tell o‘rtasidagi farq",
    "Kundalik iborali fe’l: Run out of",
    "Idiom: 'Piece of cake' (Juda oson)",
-   "Sifatlarning qiyosiy darajasi: 'Superior' so‘zi"
+   "Sifatlarning qiyosiy darajasi: 'Superior' so‘zi",
+   "‘Have to’ modal fe’lining kelib chiqishi"
   ],
   "ar": [
    "Kunning so‘zi: Sayohat (سَفَرٌ)",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "test",
    "grammatika",
    "lugat",
    "kunning_sozi",
@@ -198,7 +197,8 @@
    "xatoni_top",
    "ibora",
    "dialog",
-   "kunning_sozi"
+   "kunning_sozi",
+   "fakt"
   ],
   "ar": [
    "tarjima",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "split",
   "waves",
   "quiz",
   "bigletter",
@@ -237,6 +236,7 @@
   "waves",
   "stripes",
   "bigletter",
+  "photo",
   "photo"
  ],
  "paused": false,
