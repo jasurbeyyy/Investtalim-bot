@@ -1,3 +1,14 @@
-2026-12-17 03:00:32,934 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-17 04:50:11,299 INFO Post ar/farq urinish 1: baho 10, ['O‘zbekcha matndagi apostrof va tutuq belgilari to‘g‘rilandi (o‘, g‘, fe’l).', 'Fe’l gap va ot gapdagi moslashuv qoidasi aniqroq grammatik atamalar (fā’il, mubtado, xabar, birlik, ko‘plik) bilan to‘ldirildi.', 'Rasm matnidagi tinish belgilari to‘g‘rilandi va harakatlar to‘liq saqlandi.', 'Matn uzunligi belgilangan talab (450-720 belgi) doirasiga keltirildi.']
-2026-12-17 05:00:03,858 INFO Kanalga chiqdi: 2026-12-17_1000_ar
+2026-12-17 05:00:36,547 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-17 06:47:01,784 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-17 06:49:35,853 WARNING AI xato (gemini-3.5-flash): The read operation timed out
+2026-12-17 06:50:23,316 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-17 06:51:37,706 INFO Post ru/lugat urinish 1: baho 10, ["Mavzu sarlavhasidagi qo‘pol xatolik ('Vijdonsiz fe’llar') to‘g‘rilandi.", 'Post matni belgilar soni talabiga (450-720 belgi) moslashtirildi.', 'Fe’llarning grammatik shakli (сов. вид) va qo‘shimcha misol hamda tushuntirish kiritildi.', 'O‘zbekcha lotin yozuvidagi tuturuq va tutroq belgilari standartlashtirildi.']
+2026-12-17 07:00:01,503 INFO Kanalga chiqdi: 2026-12-17_1200_ru
