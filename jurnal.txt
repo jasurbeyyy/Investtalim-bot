@@ -1,14 +1,3 @@
-2026-12-17 05:00:36,547 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-17 06:47:01,784 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "st
-2026-12-17 06:49:35,853 WARNING AI xato (gemini-3.5-flash): The read operation timed out
-2026-12-17 06:50:23,316 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "st
-2026-12-17 06:51:37,706 INFO Post ru/lugat urinish 1: baho 10, ["Mavzu sarlavhasidagi qo‘pol xatolik ('Vijdonsiz fe’llar') to‘g‘rilandi.", 'Post matni belgilar soni talabiga (450-720 belgi) moslashtirildi.', 'Fe’llarning grammatik shakli (сов. вид) va qo‘shimcha misol hamda tushuntirish kiritildi.', 'O‘zbekcha lotin yozuvidagi tuturuq va tutroq belgilari standartlashtirildi.']
-2026-12-17 07:00:01,503 INFO Kanalga chiqdi: 2026-12-17_1200_ru
+2026-12-17 07:00:20,688 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-17 07:50:05,513 INFO Post ar/dialog urinish 1: baho 10, ["Rasm subtitlidagi 'diyalogi' imlo xatosi 'dialogi' ga tuzatildi", 'Rasm qatorlarining belgilari soni talab qilingan 34 tadan oshib ketgani sababli qisqartirildi', 'Kaption matni belgilangan hajmga (450-720 belgi) moslashtirildi va grammatik izohlar (muzakkar/muannas) qo‘shildi', 'Arabcha matnlardagi harakatlar to‘liq va to‘g‘ri qo‘yildi']
+2026-12-17 08:00:00,507 INFO Kanalga chiqdi: 2026-12-17_1300_ar
