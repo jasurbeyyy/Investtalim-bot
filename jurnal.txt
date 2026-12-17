@@ -1,3 +1,3 @@
-2026-12-17 10:00:21,353 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-17 11:49:43,422 INFO Post en/fakt urinish 1: baho 10, ["O‘zbekcha imloda 'yarim-modal' birikmasi chiziqchasiz 'yarim modal' shakliga keltirildi.", "Lug‘at bo‘limidagi 'o‘tgan zamon majburiyati' iborasi aniqroq mazmun berishi uchun 'o‘tgan zamondagi zarurat' deb to‘g‘rilandi.", 'Matn uzunligi va rasmdagi yozuvlar belgilangan talablarga to‘liq moslashtirildi.']
-2026-12-17 12:00:00,895 INFO Kanalga chiqdi: 2026-12-17_1700_en
+2026-12-17 12:00:20,168 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-17 14:01:45,513 WARNING Telegram tarmoq xatosi (getUpdates): [Errno 104] Connection reset by peer
+2026-12-17 16:00:03,621 INFO Kanalga chiqdi: 2026-12-17_2100_tun
