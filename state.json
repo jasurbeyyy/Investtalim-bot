@@ -63,7 +63,6 @@
    "Sifatlarning qiyosiy darajasi: 'Superior' so‘zi"
   ],
   "ar": [
-   "Arab tilida to‘g‘ri ko‘plik turlari: Salim va Mukassar",
    "Arab tilida Idofa (izofa) birikmasi",
    "Kunning so‘zi: Sayohat (سَفَرٌ)",
    "Vaqtga oid grammatika: Qachon (متى) so‘roq olmoshi",
@@ -122,7 +121,8 @@
    "Fe’li muzori’ tuslanishi: Buyruq fe’li (Amr) hosil qilish",
    "Hikmatli so‘zlar: Amal va natija (Maqol)",
    "Mustaqil shaxs olmoshlari (Dzamir Munfasil)",
-   "Ibora: Yas'ā jahdahu (Moziy va Muzori' fe'llari bilan)"
+   "Ibora: Yas'ā jahdahu (Moziy va Muzori' fe'llari bilan)",
+   "Fe’li muzori’ va Fe’li moziy gap boshida kelishi"
   ],
   "ru": [
    "«В» va «На» predloglari (Предложный падеж)",
@@ -201,7 +201,6 @@
    "kunning_sozi"
   ],
   "ar": [
-   "xatoni_top",
    "ibora",
    "tarjima",
    "kunning_sozi",
@@ -210,7 +209,8 @@
    "lugat",
    "kunning_sozi",
    "test",
-   "ibora"
+   "ibora",
+   "farq"
   ],
   "ru": [
    "kunning_sozi",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "photo",
   "neon",
   "photo",
   "quiz",
@@ -237,7 +236,8 @@
   "photo",
   "photo",
   "glass",
-  "neon"
+  "neon",
+  "waves"
  ],
  "paused": false,
  "done": {
