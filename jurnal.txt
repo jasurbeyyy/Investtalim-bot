@@ -1,33 +1,8 @@
-2026-12-18 02:00:18,884 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-18 02:49:30,134 WARNING AI xato (gemini-3.5-flash): The read operation timed out
-2026-12-18 02:52:00,241 WARNING AI xato (gemini-3.6-flash): The read operation timed out
-2026-12-18 02:52:04,407 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "st
-2026-12-18 02:52:14,186 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "st
-2026-12-18 02:54:52,216 WARNING AI xato (gemini-3.6-flash): The read operation timed out
-2026-12-18 02:55:04,657 INFO Post en/tarjima urinish 1: baho 6, ["Caption uzunligi 684 belgiga yetkazildi (450-720 oralig'ida)", 'O‘zbek tili imlosi va tinish belgilari (o‘, g‘, ’) standartga muvofiq tuzatildi', 'Grammatik tushuntirishlar aniqroq va tushunarliroq qilindi', 'Rasm matnlari belgilangan uzunlik cheklovlariga moslandi', 'format: matn juda uzun']
-2026-12-18 02:55:12,514 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "st
-2026-12-18 02:55:40,389 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "st
-2026-12-18 02:55:48,480 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 429 {
+2026-12-18 03:02:34,704 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-18 03:02:35,354 WARNING Telegram tarmoq xatosi (deleteWebhook): [Errno 104] Connection reset by peer
+2026-12-18 04:48:00,243 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
-2026-12-18 02:58:22,522 WARNING AI xato (gemini-3.6-flash): The read operation timed out
-2026-12-18 02:58:51,751 WARNING AI xato (gemini-3-flash-preview): JSON topilmadi
-2026-12-18 02:59:09,211 INFO Post en/tarjima urinish 2: baho 10, ['Caption uzunligi talab qilingan 450-720 belgi oralig‘iga keltirildi', 'O‘zbek tili imlosi (o‘, g‘, ’) standartlarga muvofiq to‘g‘rilandi', "Rasm matniga 'You' olmoshi qo‘shildi va qoida aniqlashtirildi", 'Grammatik tushuntirish mazmunan boyitildi va gaplar tabiiyligi tekshirildi']
-2026-12-18 03:02:18,957 INFO Kanalga chiqdi: 2026-12-18_0800_en
+2026-12-18 04:48:39,691 INFO Post ar/kunning_sozi urinish 1: baho 10, ["Uzbekcha matndagi imloviy va bosma xatolar tuzatildi ('Ershish' -> 'Erishish', 'Doshosh' va 'Amalgai' so‘zlari to‘g‘rilandi).", "Arabcha ikkinchi misoldagi tautologiya ('تَحْقِيقِ النَّجَاحِ') pishiq va tabiiyroq bo‘lgan 'تَحْقِيقِ حُلْمِنَا' iborasiga almashtirildi.", 'Barcha arabcha so‘zlar va misollarga to‘liq harakatlar (tashkeel) qo‘yildi.', 'Post matni belgilar soni talab qilingan me’yorga (450-720 belgi) keltirildi.']
+2026-12-18 05:00:01,044 INFO Kanalga chiqdi: 2026-12-18_1000_ar
