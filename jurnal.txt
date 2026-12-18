@@ -1,3 +1,4 @@
-2026-12-18 07:00:38,666 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-18 07:47:42,077 INFO Post ar/lugat urinish 1: baho 10, ['«فِي الرَّأْيِي» birikmasidagi grammatik xato «فِي رَأْيِي» shakliga to‘g‘rilandi (egalik qo‘shimchasi bo‘lganda «ال» artikli qo‘yilmaydi).', 'Arabcha so‘zlar va misollarga to‘liq harakatlar (tashkillashtirish) qo‘yildi.', 'Matn hajmi talab qilingan 450-720 belgi oralig‘iga keltirildi.', 'Rasm ichidagi har bir satr uzunligi 34 belgidan oshmaydigan qilib moslashtirildi.']
-2026-12-18 08:00:01,239 INFO Kanalga chiqdi: 2026-12-18_1300_ar
+2026-12-18 08:00:26,178 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-18 09:47:43,739 WARNING AI xato (gemini-3.5-flash): Expecting value: line 4 column 28 (char 744)
+2026-12-18 09:49:23,818 INFO Post ru/kunning_sozi urinish 1: baho 10, ['«samimiy tilar» iborasidagi imlo xatosi «samimiy tilak» deb to‘g‘rilandi.', '«dadingiz?» so‘zida ketgan imlo xatosi «dedingiz?» deb tuzatildi.', 'Grammatika bo‘limiga родительный падеж qo‘llanishi haqida aniqroq tushuntirish kiritildi.']
+2026-12-18 10:00:00,932 INFO Kanalga chiqdi: 2026-12-18_1500_ru
