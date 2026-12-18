@@ -63,7 +63,6 @@
    "Modal fe’llar: Majburiyat uchun 'Have to' ishlatilishi"
   ],
   "ar": [
-   "Vaqtga oid grammatika: Qachon (متى) so‘roq olmoshi",
    "CEFR: Salomatlik va tibbiyot lug‘ati",
    "Harfi jar: An (عَنْ) va Bi (بِـ) qo‘llanishi",
    "Ko‘rsatish olmoshlari: Hazani (هَٰذَانِ) va Hatani (هَاتَانِ)",
@@ -122,7 +121,8 @@
    "Ibora: Yas'ā jahdahu (Moziy va Muzori' fe'llari bilan)",
    "Fe’li muzori’ va Fe’li moziy gap boshida kelishi",
    "So‘zlashuv: Hollarni so‘rash va javob berish",
-   "CEFR: Kunning so‘zi – Tahqiq (تَحْقِيقٌ)"
+   "CEFR: Kunning so‘zi – Tahqiq (تَحْقِيقٌ)",
+   "CEFR imtihonida insho uchun foydali so‘zlar"
   ],
   "ru": [
    "Fe’l ko‘rinishlari: «Решать» va «Решить» farqi",
@@ -201,7 +201,6 @@
    "tarjima"
   ],
   "ar": [
-   "kunning_sozi",
    "dialog",
    "farq",
    "lugat",
@@ -210,7 +209,8 @@
    "ibora",
    "farq",
    "dialog",
-   "kunning_sozi"
+   "kunning_sozi",
+   "lugat"
   ],
   "ru": [
    "grammatika",
@@ -227,7 +227,6 @@
  },
  "templates": [
   "photo",
-  "photo",
   "glass",
   "neon",
   "waves",
@@ -237,7 +236,8 @@
   "photo",
   "glass",
   "notebook",
-  "split"
+  "split",
+  "bigletter"
  ],
  "paused": false,
  "done": {
