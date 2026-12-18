@@ -125,7 +125,6 @@
    "CEFR: Kunning so‘zi – Tahqiq (تَحْقِيقٌ)"
   ],
   "ru": [
-   "Vaqt va sabr haqida ruscha maqollar",
    "Fe’l ko‘rinishlari: «Решать» va «Решить» farqi",
    "Odob so‘zlari: Xushmuomalalik bilan iltimos qilish («Будьте добры»)",
    "Glagoly dvijeniya: «Ехать» va «Ездить»",
@@ -184,7 +183,8 @@
    "Часто путаемые слова: «Всякий» va «Каждый»",
    "Rod: -ь bilan tugaydigan ayol jinsidagi otlar",
    "Kelasi zamon: Uchrashuv va rejalar iboralari",
-   "Fe’l ko‘rinishlari: «Читать» va «Прочитать» farqi"
+   "Fe’l ko‘rinishlari: «Читать» va «Прочитать» farqi",
+   "Ибора: «Бить баклуши» iborasining kelib chiqishi"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "kunning_sozi"
   ],
   "ru": [
-   "fakt",
    "grammatika",
    "farq",
    "lugat",
@@ -222,11 +221,11 @@
    "ibora",
    "kunning_sozi",
    "lugat",
-   "dialog"
+   "dialog",
+   "fakt"
   ]
  },
  "templates": [
-  "bigletter",
   "photo",
   "photo",
   "glass",
@@ -237,7 +236,8 @@
   "photo",
   "photo",
   "glass",
-  "notebook"
+  "notebook",
+  "split"
  ],
  "paused": false,
  "done": {
