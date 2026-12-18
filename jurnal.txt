@@ -1,3 +1,2 @@
-2026-12-18 10:00:26,380 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-18 11:48:34,467 INFO Post en/dialog urinish 1: baho 10, ['Uzbek tilidagi imlo hamda o‘, g‘ va tutuq belgilari standartlashtirildi.', 'Post matni hajmi belgilangan me’yorga (450-720 belgi) moslashtirildi.']
-2026-12-18 12:00:00,977 INFO Kanalga chiqdi: 2026-12-18_1700_en
+2026-12-18 12:00:25,099 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-18 16:00:01,202 INFO Kanalga chiqdi: 2026-12-18_2100_tun
