@@ -1,8 +1,3 @@
-2026-12-18 03:02:34,704 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-18 03:02:35,354 WARNING Telegram tarmoq xatosi (deleteWebhook): [Errno 104] Connection reset by peer
-2026-12-18 04:48:00,243 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
-2026-12-18 04:48:39,691 INFO Post ar/kunning_sozi urinish 1: baho 10, ["Uzbekcha matndagi imloviy va bosma xatolar tuzatildi ('Ershish' -> 'Erishish', 'Doshosh' va 'Amalgai' so‘zlari to‘g‘rilandi).", "Arabcha ikkinchi misoldagi tautologiya ('تَحْقِيقِ النَّجَاحِ') pishiq va tabiiyroq bo‘lgan 'تَحْقِيقِ حُلْمِنَا' iborasiga almashtirildi.", 'Barcha arabcha so‘zlar va misollarga to‘liq harakatlar (tashkeel) qo‘yildi.', 'Post matni belgilar soni talab qilingan me’yorga (450-720 belgi) keltirildi.']
-2026-12-18 05:00:01,044 INFO Kanalga chiqdi: 2026-12-18_1000_ar
+2026-12-18 05:00:26,224 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-18 06:48:20,258 INFO Post ru/fakt urinish 1: baho 9, ['Matndagi «bili baklushi» imlo xatosi «бить баклуши» shakliga tuzatildi.', 'O‘zbekcha tutuq va tutuq simvollari standart harflarga (o‘, g‘, ’) almashtirildi.', 'Matn uzunligi belgilangan me’yorga (450–720 belgi) keltirildi.']
+2026-12-18 07:00:01,299 INFO Kanalga chiqdi: 2026-12-18_1200_ru
