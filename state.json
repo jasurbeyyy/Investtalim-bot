@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "‘Take a chance’ kollokatsiyasi",
    "Harakat predloglari (Prepositions of movement)",
    "Noto‘g‘ri sifatlar (Irregular Comparatives)",
    "Imtihon iboralari: 'In my view' iborasi",
@@ -60,7 +59,8 @@
    "Idiom: 'Piece of cake' (Juda oson)",
    "Sifatlarning qiyosiy darajasi: 'Superior' so‘zi",
    "‘Have to’ modal fe’lining kelib chiqishi",
-   "Modal fe’llar: Majburiyat uchun 'Have to' ishlatilishi"
+   "Modal fe’llar: Majburiyat uchun 'Have to' ishlatilishi",
+   "Borrow va Lend o‘rtasidagi farq"
   ],
   "ar": [
    "CEFR: Salomatlik va tibbiyot lug‘ati",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "lugat",
    "kunning_sozi",
    "farq",
    "tarjima",
@@ -198,7 +197,8 @@
    "dialog",
    "kunning_sozi",
    "fakt",
-   "tarjima"
+   "tarjima",
+   "dialog"
   ],
   "ar": [
    "dialog",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "glass",
   "neon",
   "waves",
   "stripes",
@@ -237,7 +236,8 @@
   "notebook",
   "split",
   "bigletter",
-  "gradient"
+  "gradient",
+  "glass"
  ],
  "paused": false,
  "done": {
