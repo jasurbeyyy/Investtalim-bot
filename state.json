@@ -125,7 +125,6 @@
    "CEFR imtihonida insho uchun foydali so‘zlar"
   ],
   "ru": [
-   "Fe’l ko‘rinishlari: «Решать» va «Решить» farqi",
    "Odob so‘zlari: Xushmuomalalik bilan iltimos qilish («Будьте добры»)",
    "Glagoly dvijeniya: «Ехать» va «Ездить»",
    "O‘rta jins: -мя qo‘shimchasi bilan tugaydigan so‘zlar",
@@ -184,7 +183,8 @@
    "Rod: -ь bilan tugaydigan ayol jinsidagi otlar",
    "Kelasi zamon: Uchrashuv va rejalar iboralari",
    "Fe’l ko‘rinishlari: «Читать» va «Прочитать» farqi",
-   "Ибора: «Бить баклуши» iborasining kelib chiqishi"
+   "Ибора: «Бить баклуши» iborasining kelib chiqishi",
+   "Odob so‘zlari: «Счастли́вого пути́!» iborasi"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "lugat"
   ],
   "ru": [
-   "grammatika",
    "farq",
    "lugat",
    "fakt",
@@ -222,11 +221,11 @@
    "kunning_sozi",
    "lugat",
    "dialog",
-   "fakt"
+   "fakt",
+   "kunning_sozi"
   ]
  },
  "templates": [
-  "photo",
   "glass",
   "neon",
   "waves",
@@ -237,7 +236,8 @@
   "glass",
   "notebook",
   "split",
-  "bigletter"
+  "bigletter",
+  "gradient"
  ],
  "paused": false,
  "done": {
