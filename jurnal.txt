@@ -1,16 +1,16 @@
-2026-12-19 08:00:19,400 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-19 09:50:45,822 INFO Post ru/ibora urinish 1: baho 6, ['«Muqvili» so‘zidagi imloviy xato «muqobili» shaklida tuzatildi.', 'O‘zbekcha matndagi apostrof va o‘, g‘ harflarining yozilishi standartlashtirildi.', 'Post matni belgilar hajmi talabiga (450-720 belgi) moslab optimallashtirildi.', 'format: matn juda uzun']
-2026-12-19 09:53:42,096 WARNING AI xato (gemini-3.5-flash): The read operation timed out
-2026-12-19 09:53:42,348 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
+2026-12-19 10:00:26,278 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-19 11:49:30,844 WARNING AI xato (gemini-3.5-flash): The read operation timed out
+2026-12-19 11:49:31,450 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
     "st
-2026-12-19 09:53:47,680 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
+2026-12-19 11:50:55,156 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
     "st
-2026-12-19 09:54:30,693 WARNING AI xato (gemini-3-flash-preview): JSON topilmadi
-2026-12-19 09:54:48,920 INFO Post ru/ibora urinish 2: baho 10, ['«Muqvili» so‘zi imlo jihatidan to‘g‘ri bo‘lgan «muqobili» so‘ziga almashtirildi.', '«Litseral» so‘zi o‘rniga o‘zbek tilida tabiiyroq chiqqan «To‘g‘ridan-to‘g‘ri» iborasi ishlatildi.', 'Lotin alifbosidagi o‘, g‘ va tutuq belgilari (’) standartga muvofiq tuzatildi.', 'Rus tilidagi qiyin so‘zlarga urg‘u belgilari (acute accent) qo‘yildi.', 'Mavzuni mustahkamlash uchun fe’l ko‘rinishiga oid test qo‘shildi.', 'Caption uzunligi belgilangan me’yorga (450-720 belgi) keltirildi.']
-2026-12-19 10:00:01,164 INFO Kanalga chiqdi: 2026-12-19_1500_ru
+2026-12-19 11:53:29,198 WARNING AI xato (gemini-3.5-flash): The read operation timed out
+2026-12-19 11:55:59,301 WARNING AI xato (gemini-3.6-flash): The read operation timed out
+2026-12-19 11:56:15,804 INFO Post en/lugat urinish 1: baho 10, ['Matn uzunligi talab qilingan 450-720 belgigacha yetkazildi', 'O‘ va G‘ harflari hamda tutuq belgilari imlosi standartga muvofiq to‘g‘rilandi', 'Mavzuni mustahkamlash uchun qo‘shimcha misol va interaktiv savol qo‘shildi', 'Quiz qismi savol va to‘g‘ri javob bilan to‘ldirildi', 'Rasm matnlari belgilangan uzunlik cheklovlariga moslandi']
+2026-12-19 12:00:01,060 INFO Kanalga chiqdi: 2026-12-19_1700_en
