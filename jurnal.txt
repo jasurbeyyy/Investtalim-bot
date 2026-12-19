@@ -1,14 +1,15 @@
-2026-12-19 03:00:23,594 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-19 04:50:08,188 WARNING AI xato (gemini-3.5-flash): The read operation timed out
-2026-12-19 04:50:10,108 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
+2026-12-19 05:00:23,562 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-19 06:47:00,880 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
     "st
-2026-12-19 04:50:49,951 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
+2026-12-19 06:50:15,899 WARNING AI xato (gemini-3.5-flash): The read operation timed out
+2026-12-19 06:52:46,004 WARNING AI xato (gemini-3.6-flash): The read operation timed out
+2026-12-19 06:53:18,236 WARNING AI xato (gemini-3-flash-preview): Gemini gemini-3-flash-preview: 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "st
-2026-12-19 04:51:26,070 INFO Post ar/ibora urinish 1: baho 10, ['Arabcha matnga to‘liq harakatlar (tashkeel) qo‘yildi.', 'Caption uzunligi talab qilingan 450-720 belgi oralig‘iga keltirildi.', 'Hashtaglar caption ichidan olib tashlanib, alohida maydonga o‘tkazildi.', 'O‘zbek tili imlosi (o‘, g‘, ’) va grammatik atamalar (o‘rin zarfi) to‘g‘rilandi.', 'Rasm ichidagi matnlar belgilangan uzunlik me’yorlariga moslandi.', 'Iboraning lug‘aviy ma’nosi uchun spoiler (yashirin matn) qo‘shildi.']
-2026-12-19 05:00:01,261 INFO Kanalga chiqdi: 2026-12-19_1000_ar
+ 
+2026-12-19 06:53:57,347 INFO Post ru/farq urinish 1: baho 10, ['Sarlavha va matndagi o‘zbek tili imlosi (o‘, g‘, ’) to‘g‘irlandi.', '«Oyi» so‘zi standartroq bo‘lgan «Ona» so‘ziga almashtirildi.', '«Kiydirmoq» o‘rniga kiyinish jarayonini ifodalovchi «kiyintirmoq» fe’li ishlatildi.', 'Matn uzunligi talab qilingan 450-720 belgi oralig‘iga keltirildi.', '«Одевают Надежду, надевают одежду» mnemonik qoidasi qo‘shildi.', 'Mavzuni mustahkamlash uchun test (quiz) va spoilerli topshiriq qo‘shildi.']
+2026-12-19 07:00:00,798 INFO Kanalga chiqdi: 2026-12-19_1200_ru
