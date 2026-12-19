@@ -63,7 +63,6 @@
    "Vaqt uchun prepozitsiyalar: In, On, At"
   ],
   "ar": [
-   "CEFR: Salomatlik va tibbiyot lug‘ati",
    "Harfi jar: An (عَنْ) va Bi (بِـ) qo‘llanishi",
    "Ko‘rsatish olmoshlari: Hazani (هَٰذَانِ) va Hatani (هَاتَانِ)",
    "Siniq ko‘plik (Jam’u-t-taksir) – Maktab anjomlari",
@@ -122,7 +121,8 @@
    "Fe’li muzori’ va Fe’li moziy gap boshida kelishi",
    "So‘zlashuv: Hollarni so‘rash va javob berish",
    "CEFR: Kunning so‘zi – Tahqiq (تَحْقِيقٌ)",
-   "CEFR imtihonida insho uchun foydali so‘zlar"
+   "CEFR imtihonida insho uchun foydali so‘zlar",
+   "Ibora: Kosa tagida nimkosa (Vaqt va sirlilik)"
   ],
   "ru": [
    "Odob so‘zlari: Xushmuomalalik bilan iltimos qilish («Будьте добры»)",
@@ -201,7 +201,6 @@
    "grammatika"
   ],
   "ar": [
-   "dialog",
    "farq",
    "lugat",
    "kunning_sozi",
@@ -210,7 +209,8 @@
    "farq",
    "dialog",
    "kunning_sozi",
-   "lugat"
+   "lugat",
+   "ibora"
   ],
   "ru": [
    "farq",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "waves",
   "stripes",
   "bigletter",
   "photo",
@@ -237,7 +236,8 @@
   "bigletter",
   "gradient",
   "glass",
-  "notebook"
+  "notebook",
+  "split"
  ],
  "paused": false,
  "done": {
