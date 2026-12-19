@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Harakat predloglari (Prepositions of movement)",
    "Noto‘g‘ri sifatlar (Irregular Comparatives)",
    "Imtihon iboralari: 'In my view' iborasi",
    "Wish va O‘tgan zamon (Wish + Past Simple)",
@@ -60,7 +59,8 @@
    "Sifatlarning qiyosiy darajasi: 'Superior' so‘zi",
    "‘Have to’ modal fe’lining kelib chiqishi",
    "Modal fe’llar: Majburiyat uchun 'Have to' ishlatilishi",
-   "Borrow va Lend o‘rtasidagi farq"
+   "Borrow va Lend o‘rtasidagi farq",
+   "Vaqt uchun prepozitsiyalar: In, On, At"
   ],
   "ar": [
    "CEFR: Salomatlik va tibbiyot lug‘ati",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "kunning_sozi",
    "farq",
    "tarjima",
    "xatoni_top",
@@ -198,7 +197,8 @@
    "kunning_sozi",
    "fakt",
    "tarjima",
-   "dialog"
+   "dialog",
+   "grammatika"
   ],
   "ar": [
    "dialog",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "neon",
   "waves",
   "stripes",
   "bigletter",
@@ -237,7 +236,8 @@
   "split",
   "bigletter",
   "gradient",
-  "glass"
+  "glass",
+  "notebook"
  ],
  "paused": false,
  "done": {
