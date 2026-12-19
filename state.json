@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Noto‘g‘ri sifatlar (Irregular Comparatives)",
    "Imtihon iboralari: 'In my view' iborasi",
    "Wish va O‘tgan zamon (Wish + Past Simple)",
    "O‘rin-joy predloglari: Inside, Outside, Near",
@@ -60,7 +59,8 @@
    "‘Have to’ modal fe’lining kelib chiqishi",
    "Modal fe’llar: Majburiyat uchun 'Have to' ishlatilishi",
    "Borrow va Lend o‘rtasidagi farq",
-   "Vaqt uchun prepozitsiyalar: In, On, At"
+   "Vaqt uchun prepozitsiyalar: In, On, At",
+   "Uyni yig‘ishtirish uchun iborali fe’llar"
   ],
   "ar": [
    "Ko‘rsatish olmoshlari: Hazani (هَٰذَانِ) va Hatani (هَاتَانِ)",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "farq",
    "tarjima",
    "xatoni_top",
    "ibora",
@@ -198,7 +197,8 @@
    "fakt",
    "tarjima",
    "dialog",
-   "grammatika"
+   "grammatika",
+   "lugat"
   ],
   "ar": [
    "lugat",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "photo",
   "glass",
   "notebook",
   "split",
@@ -237,7 +236,8 @@
   "split",
   "stripes",
   "quiz",
-  "waves"
+  "waves",
+  "gradient"
  ],
  "paused": false,
  "done": {
