@@ -1,4 +1,15 @@
-2026-12-18 21:01:14,636 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-19 01:13:20,609 WARNING Buyruqlarni o'qib bo'lmadi: getUpdates: Bad Gateway
-2026-12-19 01:14:41,404 WARNING Telegram tarmoq xatosi (getUpdates): The read operation timed out
-2026-12-19 02:00:01,789 INFO Kanalga chiqdi: 2026-12-19_0700_tong
+2026-12-19 02:00:22,315 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-19 02:49:30,685 WARNING AI xato (gemini-3.5-flash): The read operation timed out
+2026-12-19 02:53:38,647 WARNING AI xato (gemini-3.5-flash): The read operation timed out
+2026-12-19 02:53:44,749 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-19 02:53:57,963 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-19 02:54:24,696 INFO Post en/grammatika urinish 1: baho 10, ['Caption uzunligi 450-720 belgiga yetkazildi', 'O‘zbek tili imlosi (o‘, g‘, ’) standartga muvofiq to‘g‘rilandi', 'Mavzuga doir test (quiz) qo‘shildi', 'Rasm matnlari qisqartirildi va optimallashtirildi', 'Spoiler orqali kichik mashq qo‘shildi']
+2026-12-19 03:00:00,924 INFO Kanalga chiqdi: 2026-12-19_0800_en
