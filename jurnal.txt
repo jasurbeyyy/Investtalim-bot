@@ -1,17 +1,16 @@
-2026-12-19 07:00:25,990 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-19 07:47:00,663 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+2026-12-19 08:00:19,400 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-19 09:50:45,822 INFO Post ru/ibora urinish 1: baho 6, ['«Muqvili» so‘zidagi imloviy xato «muqobili» shaklida tuzatildi.', 'O‘zbekcha matndagi apostrof va o‘, g‘ harflarining yozilishi standartlashtirildi.', 'Post matni belgilar hajmi talabiga (450-720 belgi) moslab optimallashtirildi.', 'format: matn juda uzun']
+2026-12-19 09:53:42,096 WARNING AI xato (gemini-3.5-flash): The read operation timed out
+2026-12-19 09:53:42,348 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
     "st
-2026-12-19 07:47:05,567 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+2026-12-19 09:53:47,680 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
     "st
-2026-12-19 07:47:13,643 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
-2026-12-19 07:51:08,341 INFO Post ar/test urinish 1: baho 10, ['Rasm sarlavhasidagi inglizcha "am" so‘zi arabcha "أَمِ" shakliga to‘g‘rilandi.', 'Matn (caption) uzunligi 450-720 belgi talabiga moslashtirildi.', 'O‘zbekcha apostrof va tutuq belgilari (o‘, g‘, ’) to‘g‘rilandi.', 'Grammatik izohda arab tili atamalari (mudofun ilayh, majrur) aniq qo‘llanildi.']
-2026-12-19 08:00:00,712 INFO Kanalga chiqdi: 2026-12-19_1300_ar
+2026-12-19 09:54:30,693 WARNING AI xato (gemini-3-flash-preview): JSON topilmadi
+2026-12-19 09:54:48,920 INFO Post ru/ibora urinish 2: baho 10, ['«Muqvili» so‘zi imlo jihatidan to‘g‘ri bo‘lgan «muqobili» so‘ziga almashtirildi.', '«Litseral» so‘zi o‘rniga o‘zbek tilida tabiiyroq chiqqan «To‘g‘ridan-to‘g‘ri» iborasi ishlatildi.', 'Lotin alifbosidagi o‘, g‘ va tutuq belgilari (’) standartga muvofiq tuzatildi.', 'Rus tilidagi qiyin so‘zlarga urg‘u belgilari (acute accent) qo‘yildi.', 'Mavzuni mustahkamlash uchun fe’l ko‘rinishiga oid test qo‘shildi.', 'Caption uzunligi belgilangan me’yorga (450-720 belgi) keltirildi.']
+2026-12-19 10:00:01,164 INFO Kanalga chiqdi: 2026-12-19_1500_ru
