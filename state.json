@@ -125,7 +125,6 @@
    "Idofa va sifat birikmasining farqi"
   ],
   "ru": [
-   "Glagoly dvijeniya: «Ехать» va «Ездить»",
    "O‘rta jins: -мя qo‘shimchasi bilan tugaydigan so‘zlar",
    "Числительные: vaqt va sanada sonlarning kelishigi (Xatoni top)",
    "Rod: Yumshoq belgi (-ь) bilan tugaydigan otlar jinsi",
@@ -184,7 +183,8 @@
    "Fe’l ko‘rinishlari: «Читать» va «Прочитать» farqi",
    "Ибора: «Бить баклуши» iborasining kelib chiqishi",
    "Odob so‘zlari: «Счастли́вого пути́!» iborasi",
-   "Часто путаемые слова: «Одеть» va «Надеть»"
+   "Часто путаемые слова: «Одеть» va «Надеть»",
+   "Ibora: «Свернуть горы» (Fe’l ko‘rinishi: Совершенный вид)"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "test"
   ],
   "ru": [
-   "lugat",
    "fakt",
    "test",
    "ibora",
@@ -222,11 +221,11 @@
    "dialog",
    "fakt",
    "kunning_sozi",
-   "farq"
+   "farq",
+   "ibora"
   ]
  },
  "templates": [
-  "photo",
   "photo",
   "glass",
   "notebook",
@@ -237,7 +236,8 @@
   "notebook",
   "split",
   "stripes",
-  "quiz"
+  "quiz",
+  "waves"
  ],
  "paused": false,
  "done": {
