@@ -1,19 +1,4 @@
-2026-12-20 10:00:56,033 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-20 11:48:48,627 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "st
-2026-12-20 11:49:55,576 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "st
-2026-12-20 11:50:00,068 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "st
-2026-12-20 11:52:38,107 WARNING AI xato (gemini-3.6-flash): The read operation timed out
-2026-12-20 11:52:56,748 INFO Post en/test urinish 1: baho 10, ["Caption uzunligi talab qilingan 450-720 belgi oralig'iga keltirildi", 'O‘zbek tili imlosi (o‘, g‘, ’) va tinish belgilari to‘g‘rilandi', 'Spoiler yordamida yashirin javobli misol qo‘shildi', 'Rasm matnlari uzunligi va mazmuni optimallashtirildi', 'Grammatik tushuntirish aniqroq va sodda tilda yozildi']
-2026-12-20 12:00:01,507 INFO Kanalga chiqdi: 2026-12-20_1700_en
+2026-12-20 12:00:37,299 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-20 15:49:30,432 WARNING AI xato (gemini-3.5-flash): The read operation timed out
+2026-12-20 15:52:00,548 WARNING AI xato (gemini-3.6-flash): The read operation timed out
+2026-12-20 16:00:00,667 INFO Kanalga chiqdi: 2026-12-20_2100_tun
