@@ -1,38 +1,8 @@
-2026-12-20 07:00:50,457 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-20 07:48:12,149 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
-2026-12-20 07:48:16,319 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+2026-12-20 08:00:26,137 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-20 09:47:04,972 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
     "st
-2026-12-20 07:48:24,588 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "st
-2026-12-20 07:48:28,719 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
-2026-12-20 07:48:49,795 INFO Post ar/tarjima urinish 1: baho 6, ['Caption uzunligi 450 belgidan kam edi, qoida tushuntirishi va grammatik atamalar bilan boyitildi.', '"Fe’li gap" atamasi o‘rniga o‘quvchilar uchun tushunarliroq bo‘lgan "Fe’liy gap" (الجُمْلَةُ الْفِعْلِيَّةُ) ishlatildi.', 'Arabcha so‘zlarga va misollarga o‘quvchilar qiynalmasligi uchun to‘liq harakatlar (tashkeel) qo‘yildi.', 'O‘zbek tilidagi imlo xatolari to‘g‘rilandi (o‘, g‘ va tutuq belgisi to‘g‘ri qo‘yildi).', 'Grammatik qoidaga jins (muzakkar/muannas) bo‘yicha moslashish zarurligi haqidagi muhim eslatma qo‘shildi.', 'Rasm matnlari qisqartirildi va harakatlar bilan bezatildi.', 'format: matn juda uzun']
-2026-12-20 07:48:49,887 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
-2026-12-20 07:48:53,966 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
-2026-12-20 07:49:02,039 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
-2026-12-20 07:49:06,121 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
-2026-12-20 07:50:08,672 INFO Post ar/tarjima urinish 2: baho 10, ['Arabcha so‘zlar hamda misollarga to‘liq harakatlar (tashkeel) qo‘yildi.', "O‘zbekcha matndagi belgilash va tutuq belgilari to‘g‘rilandi (o'g'il -> o‘g‘il).", 'Post matni uzunligi 450-720 belgi oralig‘iga keltirildi va gramatika qoidalari aniqlashtirildi.']
-2026-12-20 08:00:00,591 INFO Kanalga chiqdi: 2026-12-20_1300_ar
+2026-12-20 09:47:49,006 INFO Post ru/tarjima urinish 1: baho 10, ["Caption'dagi 'vrémya' va 'plémya' so‘zlari rus alifbosida (вре́мя, пле́мя) to‘g‘rilandi va grammatik izohga aniqlik kiritildi.", 'Caption uzunligi talab etilgan 450–720 belgilar oralig‘iga yetkazildi va tartibga solindi.']
+2026-12-20 10:00:00,812 INFO Kanalga chiqdi: 2026-12-20_1500_ru
