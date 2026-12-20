@@ -1,4 +1,2 @@
-2026-12-20 12:00:37,299 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-20 15:49:30,432 WARNING AI xato (gemini-3.5-flash): The read operation timed out
-2026-12-20 15:52:00,548 WARNING AI xato (gemini-3.6-flash): The read operation timed out
-2026-12-20 16:00:00,667 INFO Kanalga chiqdi: 2026-12-20_2100_tun
+2026-12-20 16:12:32,285 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-20 16:12:32,817 INFO Navbatdagi post: 2026-12-21 07:00:00+05:00. 02:05 gacha kutiladi.
