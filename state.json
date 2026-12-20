@@ -63,7 +63,6 @@
    "Idiom: Under the weather"
   ],
   "ar": [
-   "Ko‘rsatish olmoshlari: Hazani (هَٰذَانِ) va Hatani (هَاتَانِ)",
    "Siniq ko‘plik (Jam’u-t-taksir) – Maktab anjomlari",
    "Kunning so‘zi: Sifat va mavsuf moslashuvi (Jameel)",
    "Ism, fe'l va harfni ajratish bo'yicha tarjima mashqi",
@@ -122,7 +121,8 @@
    "CEFR: Kunning so‘zi – Tahqiq (تَحْقِيقٌ)",
    "CEFR imtihonida insho uchun foydali so‘zlar",
    "Ibora: Kosa tagida nimkosa (Vaqt va sirlilik)",
-   "Idofa va sifat birikmasining farqi"
+   "Idofa va sifat birikmasining farqi",
+   "CEFR: Ziddiyat bog'lovchisi (Raghma / Bi-r-raghmi min)"
   ],
   "ru": [
    "O‘rta jins: -мя qo‘shimchasi bilan tugaydigan so‘zlar",
@@ -201,7 +201,6 @@
    "ibora"
   ],
   "ar": [
-   "lugat",
    "kunning_sozi",
    "test",
    "ibora",
@@ -210,7 +209,8 @@
    "kunning_sozi",
    "lugat",
    "ibora",
-   "test"
+   "test",
+   "xatoni_top"
   ],
   "ru": [
    "fakt",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "notebook",
   "split",
   "bigletter",
   "gradient",
@@ -237,6 +236,7 @@
   "quiz",
   "waves",
   "gradient",
+  "photo",
   "photo"
  ],
  "paused": false,
