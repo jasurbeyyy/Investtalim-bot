@@ -125,7 +125,6 @@
    "Ot gap: Mubtado va xabar moslashuvi (Sonda)"
   ],
   "ru": [
-   "Числительные: vaqt va sanada sonlarning kelishigi (Xatoni top)",
    "Rod: Yumshoq belgi (-ь) bilan tugaydigan otlar jinsi",
    "Rod: Кофе so‘zining jinsi va grammatik me’yori",
    "Часто путаемые слова: «Оплатить» va «Сплотить»",
@@ -184,7 +183,8 @@
    "Odob so‘zlari: «Счастли́вого пути́!» iborasi",
    "Часто путаемые слова: «Одеть» va «Надеть»",
    "Ibora: «Свернуть горы» (Fe’l ko‘rinishi: Совершенный вид)",
-   "O‘zlik olmoshi: «Себя́»"
+   "O‘zlik olmoshi: «Себя́»",
+   "Rod: Neuter gender exceptions (Исключения среднего рода на -мя)"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "tarjima"
   ],
   "ru": [
-   "test",
    "ibora",
    "kunning_sozi",
    "lugat",
@@ -222,11 +221,11 @@
    "kunning_sozi",
    "farq",
    "ibora",
-   "grammatika"
+   "grammatika",
+   "tarjima"
   ]
  },
  "templates": [
-  "gradient",
   "glass",
   "notebook",
   "split",
@@ -237,7 +236,8 @@
   "photo",
   "photo",
   "split",
-  "neon"
+  "neon",
+  "stripes"
  ],
  "paused": false,
  "done": {
