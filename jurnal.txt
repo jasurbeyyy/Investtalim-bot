@@ -1,3 +1,25 @@
-2026-12-19 21:01:49,185 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-20 01:13:03,327 WARNING Buyruqlarni o'qib bo'lmadi: getUpdates: Bad Gateway
-2026-12-20 02:00:01,434 INFO Kanalga chiqdi: 2026-12-20_0700_tong
+2026-12-20 02:00:24,129 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-20 02:49:32,937 WARNING AI xato (gemini-3.5-flash): The read operation timed out
+2026-12-20 02:52:03,046 WARNING AI xato (gemini-3.6-flash): The read operation timed out
+2026-12-20 02:52:07,584 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-20 02:52:12,703 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-20 02:52:43,728 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-20 02:52:47,949 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-20 02:53:14,910 INFO Post en/ibora urinish 1: baho 10, ['O‘ va g‘ harflari uchun to‘g‘ri belgilar ishlatildi (o‘, g‘, ’).', 'Caption uzunligi talab qilingan 450-720 belgi oralig‘iga keltirildi.', 'Hashtaglar caption ichidan olib tashlandi.', 'Rasm ichidagi matnlar qisqartirildi va chegaralarga moslandi.', 'Mavzuni mustahkamlash uchun interaktiv test qo‘shildi.', 'Ingliz va o‘zbek tillaridagi jumlalar tabiiyligi tekshirildi.']
+2026-12-20 03:00:01,427 INFO Kanalga chiqdi: 2026-12-20_0800_en
