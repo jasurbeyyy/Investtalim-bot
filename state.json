@@ -125,7 +125,6 @@
    "CEFR: Ziddiyat bog'lovchisi (Raghma / Bi-r-raghmi min)"
   ],
   "ru": [
-   "O‘rta jins: -мя qo‘shimchasi bilan tugaydigan so‘zlar",
    "Числительные: vaqt va sanada sonlarning kelishigi (Xatoni top)",
    "Rod: Yumshoq belgi (-ь) bilan tugaydigan otlar jinsi",
    "Rod: Кофе so‘zining jinsi va grammatik me’yori",
@@ -184,7 +183,8 @@
    "Ибора: «Бить баклуши» iborasining kelib chiqishi",
    "Odob so‘zlari: «Счастли́вого пути́!» iborasi",
    "Часто путаемые слова: «Одеть» va «Надеть»",
-   "Ibora: «Свернуть горы» (Fe’l ko‘rinishi: Совершенный вид)"
+   "Ibora: «Свернуть горы» (Fe’l ko‘rinishi: Совершенный вид)",
+   "O‘zlik olmoshi: «Себя́»"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "xatoni_top"
   ],
   "ru": [
-   "fakt",
    "test",
    "ibora",
    "kunning_sozi",
@@ -222,11 +221,11 @@
    "fakt",
    "kunning_sozi",
    "farq",
-   "ibora"
+   "ibora",
+   "grammatika"
   ]
  },
  "templates": [
-  "split",
   "bigletter",
   "gradient",
   "glass",
@@ -237,7 +236,8 @@
   "waves",
   "gradient",
   "photo",
-  "photo"
+  "photo",
+  "split"
  ],
  "paused": false,
  "done": {
