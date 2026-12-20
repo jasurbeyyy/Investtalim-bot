@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Wish va O‘tgan zamon (Wish + Past Simple)",
    "O‘rin-joy predloglari: Inside, Outside, Near",
    "Imtihonda tushunmay qolganda so‘rash iboralari",
    "Kelasi zamon: Future Continuous zamoni",
@@ -60,7 +59,8 @@
    "Borrow va Lend o‘rtasidagi farq",
    "Vaqt uchun prepozitsiyalar: In, On, At",
    "Uyni yig‘ishtirish uchun iborali fe’llar",
-   "Idiom: Under the weather"
+   "Idiom: Under the weather",
+   "Double comparatives (The more..., the better)"
   ],
   "ar": [
    "Kunning so‘zi: Sifat va mavsuf moslashuvi (Jameel)",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "xatoni_top",
    "ibora",
    "dialog",
    "kunning_sozi",
@@ -198,7 +197,8 @@
    "dialog",
    "grammatika",
    "lugat",
-   "ibora"
+   "ibora",
+   "test"
   ],
   "ar": [
    "test",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "glass",
   "notebook",
   "split",
   "stripes",
@@ -237,7 +236,8 @@
   "photo",
   "split",
   "neon",
-  "stripes"
+  "stripes",
+  "gradient"
  ],
  "paused": false,
  "done": {
