@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Imtihon iboralari: 'In my view' iborasi",
    "Wish va O‘tgan zamon (Wish + Past Simple)",
    "O‘rin-joy predloglari: Inside, Outside, Near",
    "Imtihonda tushunmay qolganda so‘rash iboralari",
@@ -60,7 +59,8 @@
    "Modal fe’llar: Majburiyat uchun 'Have to' ishlatilishi",
    "Borrow va Lend o‘rtasidagi farq",
    "Vaqt uchun prepozitsiyalar: In, On, At",
-   "Uyni yig‘ishtirish uchun iborali fe’llar"
+   "Uyni yig‘ishtirish uchun iborali fe’llar",
+   "Idiom: Under the weather"
   ],
   "ar": [
    "Ko‘rsatish olmoshlari: Hazani (هَٰذَانِ) va Hatani (هَاتَانِ)",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "tarjima",
    "xatoni_top",
    "ibora",
    "dialog",
@@ -198,7 +197,8 @@
    "tarjima",
    "dialog",
    "grammatika",
-   "lugat"
+   "lugat",
+   "ibora"
   ],
   "ar": [
    "lugat",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "glass",
   "notebook",
   "split",
   "bigletter",
@@ -237,7 +236,8 @@
   "stripes",
   "quiz",
   "waves",
-  "gradient"
+  "gradient",
+  "photo"
  ],
  "paused": false,
  "done": {
