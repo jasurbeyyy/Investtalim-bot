@@ -125,7 +125,6 @@
    "Kunning so‘zi: Qara'a (قَرَأَ) fe’li va uning zamonlari"
   ],
   "ru": [
-   "Rod: Yumshoq belgi (-ь) bilan tugaydigan otlar jinsi",
    "Rod: Кофе so‘zining jinsi va grammatik me’yori",
    "Часто путаемые слова: «Оплатить» va «Сплотить»",
    "Maqollar: «Без труда не вытащишь и рыбку из пруда»",
@@ -184,7 +183,8 @@
    "Часто путаемые слова: «Одеть» va «Надеть»",
    "Ibora: «Свернуть горы» (Fe’l ko‘rinishi: Совершенный вид)",
    "O‘zlik olmoshi: «Себя́»",
-   "Rod: Neuter gender exceptions (Исключения среднего рода на -мя)"
+   "Rod: Neuter gender exceptions (Исключения среднего рода на -мя)",
+   "Vaqt iboralari: «Спустя́» so‘zining qo‘llanishi"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "kunning_sozi"
   ],
   "ru": [
-   "ibora",
    "kunning_sozi",
    "lugat",
    "dialog",
@@ -222,11 +221,11 @@
    "farq",
    "ibora",
    "grammatika",
-   "tarjima"
+   "tarjima",
+   "kunning_sozi"
   ]
  },
  "templates": [
-  "stripes",
   "quiz",
   "waves",
   "gradient",
@@ -236,6 +235,7 @@
   "neon",
   "stripes",
   "gradient",
+  "photo",
   "photo",
   "photo"
  ],
