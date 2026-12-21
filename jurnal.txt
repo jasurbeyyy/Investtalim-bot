@@ -1,4 +1,8 @@
-2026-12-20 21:05:34,072 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-21 01:13:14,666 WARNING Buyruqlarni o'qib bo'lmadi: getUpdates: Bad Gateway
-2026-12-21 01:14:35,001 WARNING Telegram tarmoq xatosi (getUpdates): The read operation timed out
-2026-12-21 02:00:02,888 INFO Kanalga chiqdi: 2026-12-21_0700_tong
+2026-12-21 02:00:25,858 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-21 02:47:01,551 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-21 02:48:29,560 INFO Post en/grammatika urinish 1: baho 10, ['O‘zbekcha matndagi apostrof va o‘/g‘ harflari standart lotin alifbosi shakliga keltirildi.', 'Matn mazmuni va grammatik qoida tushuntirilishi yanada ravon va aniq holatga keltirildi.']
+2026-12-21 03:00:00,966 INFO Kanalga chiqdi: 2026-12-21_0800_en
