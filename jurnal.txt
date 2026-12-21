@@ -1,2 +1,4 @@
-2026-12-20 16:12:32,285 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-20 16:12:32,817 INFO Navbatdagi post: 2026-12-21 07:00:00+05:00. 02:05 gacha kutiladi.
+2026-12-20 21:05:34,072 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-21 01:13:14,666 WARNING Buyruqlarni o'qib bo'lmadi: getUpdates: Bad Gateway
+2026-12-21 01:14:35,001 WARNING Telegram tarmoq xatosi (getUpdates): The read operation timed out
+2026-12-21 02:00:02,888 INFO Kanalga chiqdi: 2026-12-21_0700_tong
