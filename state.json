@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "O‘rin-joy predloglari: Inside, Outside, Near",
    "Imtihonda tushunmay qolganda so‘rash iboralari",
    "Kelasi zamon: Future Continuous zamoni",
    "Collocations: Learn by heart va Keep in mind farqi",
@@ -60,7 +59,8 @@
    "Vaqt uchun prepozitsiyalar: In, On, At",
    "Uyni yig‘ishtirish uchun iborali fe’llar",
    "Idiom: Under the weather",
-   "Double comparatives (The more..., the better)"
+   "Double comparatives (The more..., the better)",
+   "Past Continuous (O‘tgan uzluksiz zamon)"
   ],
   "ar": [
    "Kunning so‘zi: Sifat va mavsuf moslashuvi (Jameel)",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "ibora",
    "dialog",
    "kunning_sozi",
    "fakt",
@@ -198,7 +197,8 @@
    "grammatika",
    "lugat",
    "ibora",
-   "test"
+   "test",
+   "grammatika"
   ],
   "ar": [
    "test",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "notebook",
   "split",
   "stripes",
   "quiz",
@@ -237,7 +236,8 @@
   "split",
   "neon",
   "stripes",
-  "gradient"
+  "gradient",
+  "photo"
  ],
  "paused": false,
  "done": {
