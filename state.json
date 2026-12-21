@@ -125,7 +125,6 @@
    "Harfi jar: Bi (بِ) va uning asosiy ma’nolari"
   ],
   "ru": [
-   "Rod: Кофе so‘zining jinsi va grammatik me’yori",
    "Часто путаемые слова: «Оплатить» va «Сплотить»",
    "Maqollar: «Без труда не вытащишь и рыбку из пруда»",
    "Vaqt intervallarini ifodalovchi so‘zlar",
@@ -184,7 +183,8 @@
    "Ibora: «Свернуть горы» (Fe’l ko‘rinishi: Совершенный вид)",
    "O‘zlik olmoshi: «Себя́»",
    "Rod: Neuter gender exceptions (Исключения среднего рода на -мя)",
-   "Vaqt iboralari: «Спустя́» so‘zining qo‘llanishi"
+   "Vaqt iboralari: «Спустя́» so‘zining qo‘llanishi",
+   "Vinitelniy padej (Tushum kelishigi): Kimni? Nimani?"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "grammatika"
   ],
   "ru": [
-   "kunning_sozi",
    "lugat",
    "dialog",
    "fakt",
@@ -222,11 +221,11 @@
    "ibora",
    "grammatika",
    "tarjima",
-   "kunning_sozi"
+   "kunning_sozi",
+   "dialog"
   ]
  },
  "templates": [
-  "waves",
   "gradient",
   "photo",
   "photo",
@@ -237,7 +236,8 @@
   "photo",
   "photo",
   "photo",
-  "split"
+  "split",
+  "photo"
  ],
  "paused": false,
  "done": {
