@@ -1,3 +1,3 @@
-2026-12-21 05:00:24,493 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-21 06:49:30,449 INFO Post ru/kunning_sozi urinish 1: baho 10, ["«oni vstrе́tilis'» iborasidagi lotincha transkripsiyali xato to‘g‘ri ruscha «они́ встре́тились» matniga o‘zgartirildi.", '«Sinonomlari» so‘zidagi imlo xatosi «Sinonimlari» deb tuzatildi.', 'Kredit va belgilardan foydalanish qoidalariga rioya qilingan holda matn uzunligi 450–720 belgi oralig‘iga yetkazildi.']
-2026-12-21 07:00:00,597 INFO Kanalga chiqdi: 2026-12-21_1200_ru
+2026-12-21 07:00:28,461 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-21 07:48:32,295 INFO Post ar/grammatika urinish 1: baho 10, ["Qavs ichidagi verguldan so‘ng bo‘sh joy (probel) qoldirildi ('orqali,da' -> 'orqali, da').", 'Post matni belgilar soni talabga muvofiq 450–720 belgi oralig‘iga keltirildi.', 'Arabcha misol va so‘zlardagi barcha harakatlar to‘liq va aniq qilib harakatlantirildi.', 'O‘zbekcha lotin yozividagi o‘ va g‘ harflarining tutuq belgilari to‘g‘ri shaklga keltirildi.']
+2026-12-21 08:00:00,782 INFO Kanalga chiqdi: 2026-12-21_1300_ar
