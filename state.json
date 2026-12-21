@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Imtihonda tushunmay qolganda so‘rash iboralari",
    "Kelasi zamon: Future Continuous zamoni",
    "Collocations: Learn by heart va Keep in mind farqi",
    "Raise va Rise fe’llari farqi",
@@ -60,7 +59,8 @@
    "Uyni yig‘ishtirish uchun iborali fe’llar",
    "Idiom: Under the weather",
    "Double comparatives (The more..., the better)",
-   "Past Continuous (O‘tgan uzluksiz zamon)"
+   "Past Continuous (O‘tgan uzluksiz zamon)",
+   "Ikkinchi tur shartli gaplar (Second Conditional)"
   ],
   "ar": [
    "Idofa va Sifat-Mavsuf birikmasi farqi",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "dialog",
    "kunning_sozi",
    "fakt",
    "tarjima",
@@ -198,7 +197,8 @@
    "lugat",
    "ibora",
    "test",
-   "grammatika"
+   "grammatika",
+   "dialog"
   ],
   "ar": [
    "farq",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "gradient",
   "photo",
   "photo",
   "split",
@@ -237,6 +236,7 @@
   "photo",
   "photo",
   "split",
+  "photo",
   "photo"
  ],
  "paused": false,
