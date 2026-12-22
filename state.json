@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Kelasi zamon: Future Continuous zamoni",
    "Collocations: Learn by heart va Keep in mind farqi",
    "Raise va Rise fe’llari farqi",
    "Uchinchi tur shartli gaplar (Third Conditional)",
@@ -60,7 +59,8 @@
    "Idiom: Under the weather",
    "Double comparatives (The more..., the better)",
    "Past Continuous (O‘tgan uzluksiz zamon)",
-   "Ikkinchi tur shartli gaplar (Second Conditional)"
+   "Ikkinchi tur shartli gaplar (Second Conditional)",
+   "Imtihon iboralari: 'As far as I'm concerned'"
   ],
   "ar": [
    "Idofa va Sifat-Mavsuf birikmasi farqi",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "kunning_sozi",
    "fakt",
    "tarjima",
    "dialog",
@@ -198,7 +197,8 @@
    "ibora",
    "test",
    "grammatika",
-   "dialog"
+   "dialog",
+   "tarjima"
   ],
   "ar": [
    "farq",
@@ -227,7 +227,6 @@
  },
  "templates": [
   "photo",
-  "photo",
   "split",
   "neon",
   "stripes",
@@ -236,6 +235,7 @@
   "photo",
   "photo",
   "split",
+  "photo",
   "photo",
   "photo"
  ],
