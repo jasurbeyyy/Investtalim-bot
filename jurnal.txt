@@ -1,35 +1,22 @@
-2026-12-22 02:00:23,974 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-22 02:47:01,016 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 429 {
+2026-12-22 03:00:27,983 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-22 04:47:00,975 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-22 04:47:22,305 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-22 04:47:31,800 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-22 04:47:35,878 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 429 {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
-2026-12-22 02:47:05,134 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
-2026-12-22 02:47:13,284 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
-2026-12-22 02:47:17,396 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
-2026-12-22 02:47:28,554 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
-2026-12-22 02:47:32,682 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
-2026-12-22 02:47:40,793 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
-2026-12-22 02:47:44,897 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
-2026-12-22 02:48:21,943 INFO Post en/tarjima urinish 1: baho 10, ['Lotin yozuvidagi o‘, g‘ va tutuq belgilarini to‘g‘riladim', 'Caption uzunligini 450-720 belgi oralig‘iga mosladim', 'Ingliz tilidagi gaplarni tabiiyroq va sifatliroq (beneficial) qildim', 'Rasm matnlarini belgilangan uzunlikka mosladim']
-2026-12-22 03:00:01,671 INFO Kanalga chiqdi: 2026-12-22_0800_en
+2026-12-22 04:49:09,477 INFO Post ar/farq urinish 1: baho 10, ['Arabcha misollarga to‘liq harakatlar va to‘g‘ri hamza imlosi berildi.', 'Uzbekcha matndagi o‘, g‘ va tutuq belgilari standartga moslashtirildi.', 'Matn hajmi 450-720 belgi talabiga to‘liq moslashtirildi.']
+2026-12-22 05:00:03,262 INFO Kanalga chiqdi: 2026-12-22_1000_ar
