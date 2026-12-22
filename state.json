@@ -125,7 +125,6 @@
    "Vaqt lug‘ati: ‘Sa’ah’ (سَاعَةٌ) va ‘Waqt’ (وَقْتٌ) farqi"
   ],
   "ru": [
-   "Часто путаемые слова: «Оплатить» va «Сплотить»",
    "Maqollar: «Без труда не вытащишь и рыбку из пруда»",
    "Vaqt intervallarini ifodalovchi so‘zlar",
    "Vinitelniy kelishigi (Kogo? Chto?) muloqotda",
@@ -184,7 +183,8 @@
    "O‘zlik olmoshi: «Себя́»",
    "Rod: Neuter gender exceptions (Исключения среднего рода на -мя)",
    "Vaqt iboralari: «Спустя́» so‘zining qo‘llanishi",
-   "Vinitelniy padej (Tushum kelishigi): Kimni? Nimani?"
+   "Vinitelniy padej (Tushum kelishigi): Kimni? Nimani?",
+   "«Вы» olmoshining hurmat ma’nosi kelib chiqishi"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "farq"
   ],
   "ru": [
-   "lugat",
    "dialog",
    "fakt",
    "kunning_sozi",
@@ -222,11 +221,11 @@
    "grammatika",
    "tarjima",
    "kunning_sozi",
-   "dialog"
+   "dialog",
+   "fakt"
   ]
  },
  "templates": [
-  "split",
   "neon",
   "stripes",
   "gradient",
@@ -234,6 +233,7 @@
   "photo",
   "photo",
   "split",
+  "photo",
   "photo",
   "photo",
   "photo",
