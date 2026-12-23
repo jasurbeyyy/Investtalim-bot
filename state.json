@@ -63,7 +63,6 @@
    "Make va Do fe’llari farqi (Xatoni top)"
   ],
   "ar": [
-   "Amr fe’li (Buyruq fe’li) va dialogda qo‘llanishi",
    "Tartib sonlar: Birinchidan beshinchigacha",
    "Harfi jar: Li (لِـ) harfining qo‘llanishi",
    "Harfi jar: Ka (كَـ) - o‘xshatish harfi",
@@ -122,7 +121,8 @@
    "Ot gap: Mubtado va xabar moslashuvi (Sonda)",
    "Kunning so‘zi: Qara'a (قَرَأَ) fe’li va uning zamonlari",
    "Harfi jar: Bi (بِ) va uning asosiy ma’nolari",
-   "Vaqt lug‘ati: ‘Sa’ah’ (سَاعَةٌ) va ‘Waqt’ (وَقْتٌ) farqi"
+   "Vaqt lug‘ati: ‘Sa’ah’ (سَاعَةٌ) va ‘Waqt’ (وَقْتٌ) farqi",
+   "Kundalik lug‘at: Taomlar va ovqatlanish"
   ],
   "ru": [
    "Maqollar: «Без труда не вытащишь и рыбку из пруда»",
@@ -201,7 +201,6 @@
    "xatoni_top"
   ],
   "ar": [
-   "dialog",
    "kunning_sozi",
    "lugat",
    "ibora",
@@ -210,7 +209,8 @@
    "tarjima",
    "kunning_sozi",
    "grammatika",
-   "farq"
+   "farq",
+   "lugat"
   ],
   "ru": [
    "dialog",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "gradient",
   "photo",
   "photo",
   "photo",
@@ -237,6 +236,7 @@
   "photo",
   "photo",
   "quiz",
+  "photo",
   "photo"
  ],
  "paused": false,
