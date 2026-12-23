@@ -125,7 +125,6 @@
    "Kundalik lug‘at: Taomlar va ovqatlanish"
   ],
   "ru": [
-   "Maqollar: «Без труда не вытащишь и рыбку из пруда»",
    "Vaqt intervallarini ifodalovchi so‘zlar",
    "Vinitelniy kelishigi (Kogo? Chto?) muloqotda",
    "Ega va egalik olmoshining moslashuvi (Свой)",
@@ -184,7 +183,8 @@
    "Rod: Neuter gender exceptions (Исключения среднего рода на -мя)",
    "Vaqt iboralari: «Спустя́» so‘zining qo‘llanishi",
    "Vinitelniy padej (Tushum kelishigi): Kimni? Nimani?",
-   "«Вы» olmoshining hurmat ma’nosi kelib chiqishi"
+   "«Вы» olmoshining hurmat ma’nosi kelib chiqishi",
+   "Ibora: «Сде́лать де́ло» (Fe’l ko‘rinishlari)"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "lugat"
   ],
   "ru": [
-   "dialog",
    "fakt",
    "kunning_sozi",
    "farq",
@@ -222,11 +221,11 @@
    "tarjima",
    "kunning_sozi",
    "dialog",
-   "fakt"
+   "fakt",
+   "ibora"
   ]
  },
  "templates": [
-  "photo",
   "photo",
   "photo",
   "split",
@@ -237,7 +236,8 @@
   "photo",
   "quiz",
   "photo",
-  "photo"
+  "photo",
+  "waves"
  ],
  "paused": false,
  "done": {
