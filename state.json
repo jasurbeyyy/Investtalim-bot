@@ -63,7 +63,6 @@
    "Make va Do fe’llari farqi (Xatoni top)"
   ],
   "ar": [
-   "Tartib sonlar: Birinchidan beshinchigacha",
    "Harfi jar: Li (لِـ) harfining qo‘llanishi",
    "Harfi jar: Ka (كَـ) - o‘xshatish harfi",
    "Kunning so‘zi: Kishi olmoshlari (Huwa va Hiya)",
@@ -122,7 +121,8 @@
    "Kunning so‘zi: Qara'a (قَرَأَ) fe’li va uning zamonlari",
    "Harfi jar: Bi (بِ) va uning asosiy ma’nolari",
    "Vaqt lug‘ati: ‘Sa’ah’ (سَاعَةٌ) va ‘Waqt’ (وَقْتٌ) farqi",
-   "Kundalik lug‘at: Taomlar va ovqatlanish"
+   "Kundalik lug‘at: Taomlar va ovqatlanish",
+   "Tanishuv: Ism aytishdagi grammatik xato"
   ],
   "ru": [
    "Vaqt intervallarini ifodalovchi so‘zlar",
@@ -201,7 +201,6 @@
    "xatoni_top"
   ],
   "ar": [
-   "kunning_sozi",
    "lugat",
    "ibora",
    "test",
@@ -210,7 +209,8 @@
    "kunning_sozi",
    "grammatika",
    "farq",
-   "lugat"
+   "lugat",
+   "xatoni_top"
   ],
   "ru": [
    "fakt",
@@ -227,7 +227,6 @@
  },
  "templates": [
   "photo",
-  "photo",
   "split",
   "photo",
   "photo",
@@ -237,7 +236,8 @@
   "quiz",
   "photo",
   "photo",
-  "waves"
+  "waves",
+  "notebook"
  ],
  "paused": false,
  "done": {
