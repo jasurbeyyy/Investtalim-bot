@@ -1,3 +1,3 @@
-2026-12-23 08:00:26,693 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-23 09:49:26,283 INFO Post ru/kunning_sozi urinish 1: baho 10, ['«yurdek» so‘zi to‘g‘ri shakl «yurdik»ga almashtirildi', 'Uzbek tilidagi o‘ va g‘ harflari hamda tutuq belgisi standart shaklga keltirildi', 'Matn uzunligi va grammatik izohlar aniqlashtirilib, 450-720 belgi oralig‘iga moslashtirildi']
-2026-12-23 10:00:00,636 INFO Kanalga chiqdi: 2026-12-23_1500_ru
+2026-12-23 10:00:25,079 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-23 11:47:39,571 INFO Post en/kunning_sozi urinish 1: baho 10, ['Uzbek tilidagi tutuq belgilari va o‘, g‘ harflarining yozilishi standartlashtirildi', '‘Ikkita’ so‘zi o‘rniga adabiy me’yorga mos ‘ikki’ so‘zi qo‘llanildi', 'Matn uslubi va ko‘rinishi ravonroq holatga keltirildi']
+2026-12-23 12:00:00,677 INFO Kanalga chiqdi: 2026-12-23_1700_en
