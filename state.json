@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Raise va Rise fe’llari farqi",
    "Uchinchi tur shartli gaplar (Third Conditional)",
    "Say va Speak fe’llari farqi",
    "Kundalik iborali fe’l: Run out of",
@@ -60,7 +59,8 @@
    "Past Continuous (O‘tgan uzluksiz zamon)",
    "Ikkinchi tur shartli gaplar (Second Conditional)",
    "Imtihon iboralari: 'As far as I'm concerned'",
-   "Prepositions of Place: In, On, At"
+   "Prepositions of Place: In, On, At",
+   "Make va Do fe’llari farqi (Xatoni top)"
   ],
   "ar": [
    "Amr fe’li (Buyruq fe’li) va dialogda qo‘llanishi",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "tarjima",
    "dialog",
    "grammatika",
    "lugat",
@@ -198,7 +197,8 @@
    "grammatika",
    "dialog",
    "tarjima",
-   "test"
+   "test",
+   "xatoni_top"
   ],
   "ar": [
    "dialog",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "stripes",
   "gradient",
   "photo",
   "photo",
@@ -237,7 +236,8 @@
   "photo",
   "photo",
   "photo",
-  "quiz"
+  "quiz",
+  "photo"
  ],
  "paused": false,
  "done": {
