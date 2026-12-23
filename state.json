@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Uchinchi tur shartli gaplar (Third Conditional)",
    "Say va Speak fe’llari farqi",
    "Kundalik iborali fe’l: Run out of",
    "Must va Have to farqi",
@@ -60,7 +59,8 @@
    "Ikkinchi tur shartli gaplar (Second Conditional)",
    "Imtihon iboralari: 'As far as I'm concerned'",
    "Prepositions of Place: In, On, At",
-   "Make va Do fe’llari farqi (Xatoni top)"
+   "Make va Do fe’llari farqi (Xatoni top)",
+   "Raise va Rise fe’llari o‘rtasidagi farq"
   ],
   "ar": [
    "Harfi jar: Li (لِـ) harfining qo‘llanishi",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "dialog",
    "grammatika",
    "lugat",
    "ibora",
@@ -198,7 +197,8 @@
    "dialog",
    "tarjima",
    "test",
-   "xatoni_top"
+   "xatoni_top",
+   "kunning_sozi"
   ],
   "ar": [
    "lugat",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "split",
   "photo",
   "photo",
   "photo",
@@ -237,7 +236,8 @@
   "photo",
   "waves",
   "notebook",
-  "neon"
+  "neon",
+  "split"
  ],
  "paused": false,
  "done": {
