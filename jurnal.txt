@@ -1,3 +1,3 @@
-2026-12-24 07:00:26,625 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-24 07:47:46,131 INFO Post ar/test urinish 1: baho 10, ['Matn uzunligi talab qilingan 450-720 belgidan kamligi sababli grammatik terminlar va aniqlashtirishlar bilan boyitildi.', 'Caption dagi transliteratsiya to‘liq harakatli arab yozuvi bilan almashtirildi.']
-2026-12-24 08:00:01,474 INFO Kanalga chiqdi: 2026-12-24_1300_ar
+2026-12-24 08:00:24,550 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-24 09:48:09,939 INFO Post ru/xatoni_top urinish 1: baho 9, ['Noto‘g‘ri ruscha ibora aniq grammatik xatoga ega bo‘lgan variantga almashtirildi («У меня нет сдачу!» -> «У меня нет сдачи!»).', 'SPOILER ichidagi grammatik tushuntirish aniq va qisqa qilib qayta yozildi (Родительный падеж qoidasi).', 'Rasm sarlavhasi (title) kirill alifbosidan to‘g‘ri lotin alifbosiga o‘tkazildi.', 'Post matni uzunligi belgilangan 450-720 belgi talabiga moslashtirildi.']
+2026-12-24 10:00:01,166 INFO Kanalga chiqdi: 2026-12-24_1500_ru
