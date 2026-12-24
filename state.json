@@ -125,7 +125,6 @@
    "Sifat va mavsuf: Jins va sonda moslashuv xatosi"
   ],
   "ru": [
-   "Ega va egalik olmoshining moslashuvi (Свой)",
    "Qiziqarli fakt: Rus tilida kelasi zamon hosil bo‘lishi",
    "Fe’l ko‘rinishlari: «Прочитать» va «Читать» farqi",
    "Maqoldagi xato: Семь раз отмерь, один раз отрежь",
@@ -184,7 +183,8 @@
    "«Вы» olmoshining hurmat ma’nosi kelib chiqishi",
    "Ibora: «Сде́лать де́ло» (Fe’l ko‘rinishlari)",
    "Kun so‘zi: Су́тки",
-   "«Также» va «Так же» farqi"
+   "«Также» va «Так же» farqi",
+   "Xatoni top: Do‘konda «сда́ча» va «сда́чи» qo‘llanishi"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "test"
   ],
   "ru": [
-   "farq",
    "ibora",
    "grammatika",
    "tarjima",
@@ -222,11 +221,11 @@
    "fakt",
    "ibora",
    "kunning_sozi",
-   "farq"
+   "farq",
+   "xatoni_top"
   ]
  },
  "templates": [
-  "photo",
   "quiz",
   "photo",
   "photo",
@@ -237,7 +236,8 @@
   "glass",
   "bigletter",
   "notebook",
-  "quiz"
+  "quiz",
+  "split"
  ],
  "paused": false,
  "done": {
