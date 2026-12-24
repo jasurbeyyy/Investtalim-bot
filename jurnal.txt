@@ -1,13 +1,13 @@
-2026-12-24 02:00:26,108 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-24 02:47:00,991 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+2026-12-24 03:00:57,579 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-24 04:47:01,483 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
     "st
-2026-12-24 02:47:06,422 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+2026-12-24 04:47:05,740 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
     "st
-2026-12-24 02:48:18,363 INFO Post en/grammatika urinish 1: baho 10, ["Rasm subtitlidagi apostrof belgisi standart tutuq belgisiga almashtirildi (fe'llari -> fe’llari).", 'Kaption hajmi belgilangan talabga (450-720 belgi) moslab aniqlashtirildi va o‘zi, g‘, ’ belgilari to‘g‘rilandi.']
-2026-12-24 03:00:01,520 INFO Kanalga chiqdi: 2026-12-24_0800_en
+2026-12-24 04:48:12,943 INFO Post ar/kunning_sozi urinish 1: baho 9, ['Rasm matnidagi birinchi qator (39 belgi) 34 belgilik cheklovdan oshib ketgani uchun qisqartirildi.', 'Grammatik izohda arab tili atamalari (V bob, mutakallim ko‘plik) bilan aniqlik kiritildi.', 'Post matni uzunligi talab qilingan 450-720 belgi oralig‘iga moslashtirildi.']
+2026-12-24 05:00:04,955 INFO Kanalga chiqdi: 2026-12-24_1000_ar
