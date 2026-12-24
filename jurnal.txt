@@ -1,13 +1,4 @@
-2026-12-24 03:00:57,579 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-24 04:47:01,483 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "st
-2026-12-24 04:47:05,740 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "st
-2026-12-24 04:48:12,943 INFO Post ar/kunning_sozi urinish 1: baho 9, ['Rasm matnidagi birinchi qator (39 belgi) 34 belgilik cheklovdan oshib ketgani uchun qisqartirildi.', 'Grammatik izohda arab tili atamalari (V bob, mutakallim ko‘plik) bilan aniqlik kiritildi.', 'Post matni uzunligi talab qilingan 450-720 belgi oralig‘iga moslashtirildi.']
-2026-12-24 05:00:04,955 INFO Kanalga chiqdi: 2026-12-24_1000_ar
+2026-12-24 05:00:29,093 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-24 06:50:09,827 WARNING AI xato (gemini-3.5-flash): The read operation timed out
+2026-12-24 06:50:37,613 INFO Post ru/farq urinish 1: baho 10, ['Rus tili misollaridagi lotin transkripsiyasi standart kirill alifbosiga o‘tkazildi va «rushíl» imlo xatosi tuzatildi.', '«Так же» birikmasining grammatik izohi to‘liq va aniqroq berildi, ajratib yozishni tekshirish qoidasi qo‘shildi.', 'Rasm matnidagi qatorlar uzunligi 34 belgidan oshmaydigan qilib qisqartirildi.']
+2026-12-24 07:00:01,358 INFO Kanalga chiqdi: 2026-12-24_1200_ru
