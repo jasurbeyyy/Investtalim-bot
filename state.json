@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Say va Speak fe’llari farqi",
    "Kundalik iborali fe’l: Run out of",
    "Must va Have to farqi",
    "Xarid qilishda 'how much' va 'how many' farqi",
@@ -60,7 +59,8 @@
    "Imtihon iboralari: 'As far as I'm concerned'",
    "Prepositions of Place: In, On, At",
    "Make va Do fe’llari farqi (Xatoni top)",
-   "Raise va Rise fe’llari o‘rtasidagi farq"
+   "Raise va Rise fe’llari o‘rtasidagi farq",
+   "Remember va Remind fe’llari farqi"
   ],
   "ar": [
    "Harfi jar: Li (لِـ) harfining qo‘llanishi",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "grammatika",
    "lugat",
    "ibora",
    "test",
@@ -198,7 +197,8 @@
    "tarjima",
    "test",
    "xatoni_top",
-   "kunning_sozi"
+   "kunning_sozi",
+   "grammatika"
   ],
   "ar": [
    "lugat",
@@ -230,14 +230,14 @@
   "photo",
   "photo",
   "photo",
-  "photo",
   "quiz",
   "photo",
   "photo",
   "waves",
   "notebook",
   "neon",
-  "split"
+  "split",
+  "glass"
  ],
  "paused": false,
  "done": {
