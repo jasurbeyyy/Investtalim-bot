@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Kundalik iborali fe’l: Run out of",
    "Must va Have to farqi",
    "Xarid qilishda 'how much' va 'how many' farqi",
    "Sanoqsiz otlar: oshxona va taomlar lug‘ati",
@@ -60,7 +59,8 @@
    "Prepositions of Place: In, On, At",
    "Make va Do fe’llari farqi (Xatoni top)",
    "Raise va Rise fe’llari o‘rtasidagi farq",
-   "Remember va Remind fe’llari farqi"
+   "Remember va Remind fe’llari farqi",
+   "Talaffuzda Silent B harfi qoidasi"
   ],
   "ar": [
    "Kunning so‘zi: Kishi olmoshlari (Huwa va Hiya)",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "lugat",
    "ibora",
    "test",
    "grammatika",
@@ -198,7 +197,8 @@
    "test",
    "xatoni_top",
    "kunning_sozi",
-   "grammatika"
+   "grammatika",
+   "lugat"
   ],
   "ar": [
    "test",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "quiz",
   "photo",
   "photo",
   "waves",
@@ -237,7 +236,8 @@
   "bigletter",
   "notebook",
   "quiz",
-  "split"
+  "split",
+  "neon"
  ],
  "paused": false,
  "done": {
