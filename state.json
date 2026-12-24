@@ -63,7 +63,6 @@
    "Remember va Remind fe’llari farqi"
   ],
   "ar": [
-   "Harfi jar: Ka (كَـ) - o‘xshatish harfi",
    "Kunning so‘zi: Kishi olmoshlari (Huwa va Hiya)",
    "Harfu shart va Harfu nasb: In (إِنْ) va An (أَنْ) farqi",
    "Fe’li muzori’da ega va fe’l moslashuvi (Fe’l gap)",
@@ -122,7 +121,8 @@
    "Vaqt lug‘ati: ‘Sa’ah’ (سَاعَةٌ) va ‘Waqt’ (وَقْتٌ) farqi",
    "Kundalik lug‘at: Taomlar va ovqatlanish",
    "Tanishuv: Ism aytishdagi grammatik xato",
-   "Kunning so‘zi: Tanishuv iborasi – Sharofatlandirdingiz"
+   "Kunning so‘zi: Tanishuv iborasi – Sharofatlandirdingiz",
+   "Sifat va mavsuf: Jins va sonda moslashuv xatosi"
   ],
   "ru": [
    "Ega va egalik olmoshining moslashuvi (Свой)",
@@ -201,7 +201,6 @@
    "grammatika"
   ],
   "ar": [
-   "ibora",
    "test",
    "xatoni_top",
    "tarjima",
@@ -210,7 +209,8 @@
    "farq",
    "lugat",
    "xatoni_top",
-   "kunning_sozi"
+   "kunning_sozi",
+   "test"
   ],
   "ru": [
    "farq",
@@ -227,7 +227,6 @@
  },
  "templates": [
   "photo",
-  "photo",
   "quiz",
   "photo",
   "photo",
@@ -237,7 +236,8 @@
   "split",
   "glass",
   "bigletter",
-  "notebook"
+  "notebook",
+  "quiz"
  ],
  "paused": false,
  "done": {
