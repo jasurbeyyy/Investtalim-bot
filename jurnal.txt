@@ -1,3 +1,2 @@
-2026-12-24 10:00:23,310 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-24 11:48:05,261 INFO Post en/lugat urinish 1: baho 10, ['"Comb" so‘zining tarjimasidagi imlo xatosi ("taraq" -> "taroq") tuzatildi.', 'Post matni talab qilingan 450-720 belgilar oralig‘iga va standart Uzbek Latin imlosiga (o‘, g‘, ’) moslashtirildi.']
-2026-12-24 12:00:01,497 INFO Kanalga chiqdi: 2026-12-24_1700_en
+2026-12-24 12:00:25,827 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-24 16:00:03,124 INFO Kanalga chiqdi: 2026-12-24_2100_tun
