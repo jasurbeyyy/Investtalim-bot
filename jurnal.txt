@@ -1,4 +1,3 @@
-2026-12-24 05:00:29,093 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-24 06:50:09,827 WARNING AI xato (gemini-3.5-flash): The read operation timed out
-2026-12-24 06:50:37,613 INFO Post ru/farq urinish 1: baho 10, ['Rus tili misollaridagi lotin transkripsiyasi standart kirill alifbosiga o‘tkazildi va «rushíl» imlo xatosi tuzatildi.', '«Так же» birikmasining grammatik izohi to‘liq va aniqroq berildi, ajratib yozishni tekshirish qoidasi qo‘shildi.', 'Rasm matnidagi qatorlar uzunligi 34 belgidan oshmaydigan qilib qisqartirildi.']
-2026-12-24 07:00:01,358 INFO Kanalga chiqdi: 2026-12-24_1200_ru
+2026-12-24 07:00:26,625 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-24 07:47:46,131 INFO Post ar/test urinish 1: baho 10, ['Matn uzunligi talab qilingan 450-720 belgidan kamligi sababli grammatik terminlar va aniqlashtirishlar bilan boyitildi.', 'Caption dagi transliteratsiya to‘liq harakatli arab yozuvi bilan almashtirildi.']
+2026-12-24 08:00:01,474 INFO Kanalga chiqdi: 2026-12-24_1300_ar
