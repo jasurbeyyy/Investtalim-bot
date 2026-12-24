@@ -1,2 +1,2 @@
-2026-12-24 12:00:25,827 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-24 16:00:03,124 INFO Kanalga chiqdi: 2026-12-24_2100_tun
+2026-12-24 16:00:27,300 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-24 16:00:27,830 INFO Navbatdagi post: 2026-12-25 07:00:00+05:00. 02:00 gacha kutiladi.
