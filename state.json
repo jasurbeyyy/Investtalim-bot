@@ -125,7 +125,6 @@
    "Kunning so‘zi: Tanishuv iborasi – Sharofatlandirdingiz"
   ],
   "ru": [
-   "Vinitelniy kelishigi (Kogo? Chto?) muloqotda",
    "Ega va egalik olmoshining moslashuvi (Свой)",
    "Qiziqarli fakt: Rus tilida kelasi zamon hosil bo‘lishi",
    "Fe’l ko‘rinishlari: «Прочитать» va «Читать» farqi",
@@ -184,7 +183,8 @@
    "Vinitelniy padej (Tushum kelishigi): Kimni? Nimani?",
    "«Вы» olmoshining hurmat ma’nosi kelib chiqishi",
    "Ibora: «Сде́лать де́ло» (Fe’l ko‘rinishlari)",
-   "Kun so‘zi: Су́тки"
+   "Kun so‘zi: Су́тки",
+   "«Также» va «Так же» farqi"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "kunning_sozi"
   ],
   "ru": [
-   "kunning_sozi",
    "farq",
    "ibora",
    "grammatika",
@@ -222,11 +221,11 @@
    "dialog",
    "fakt",
    "ibora",
-   "kunning_sozi"
+   "kunning_sozi",
+   "farq"
   ]
  },
  "templates": [
-  "photo",
   "photo",
   "photo",
   "quiz",
@@ -237,7 +236,8 @@
   "neon",
   "split",
   "glass",
-  "bigletter"
+  "bigletter",
+  "notebook"
  ],
  "paused": false,
  "done": {
