@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Must va Have to farqi",
    "Xarid qilishda 'how much' va 'how many' farqi",
    "Sanoqsiz otlar: oshxona va taomlar lug‘ati",
    "Remember va Remind fe’llari farqi",
@@ -60,7 +59,8 @@
    "Make va Do fe’llari farqi (Xatoni top)",
    "Raise va Rise fe’llari o‘rtasidagi farq",
    "Remember va Remind fe’llari farqi",
-   "Talaffuzda Silent B harfi qoidasi"
+   "Talaffuzda Silent B harfi qoidasi",
+   "Sifatlarning ortiqcha qiyoslanishi: Farther va Further farqi"
   ],
   "ar": [
    "Kunning so‘zi: Kishi olmoshlari (Huwa va Hiya)",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "ibora",
    "test",
    "grammatika",
    "dialog",
@@ -198,7 +197,8 @@
    "xatoni_top",
    "kunning_sozi",
    "grammatika",
-   "lugat"
+   "lugat",
+   "test"
   ],
   "ar": [
    "test",
@@ -227,7 +227,6 @@
  },
  "templates": [
   "photo",
-  "photo",
   "waves",
   "notebook",
   "neon",
@@ -237,7 +236,8 @@
   "notebook",
   "quiz",
   "split",
-  "neon"
+  "neon",
+  "quiz"
  ],
  "paused": false,
  "done": {
