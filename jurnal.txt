@@ -1,3 +1,33 @@
-2026-12-25 02:00:28,795 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-25 02:48:03,371 INFO Post en/test urinish 1: baho 10, ["Mavzu sarlavhasidagi 'qiyoslanshi' so‘zi 'qiyoslanishi' deb tuzatildi.", 'Rasm matnidagi to‘g‘ri shakldagi tutuq va o‘/g‘ belgilari (o‘, g‘, ’) standartlashtirildi.']
-2026-12-25 03:00:00,622 INFO Kanalga chiqdi: 2026-12-25_0800_en
+2026-12-25 03:00:28,188 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-25 04:47:01,237 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-25 04:47:05,755 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-25 04:47:14,403 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-25 04:48:17,527 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-25 04:48:24,564 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-25 04:48:52,729 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-25 04:50:32,110 INFO Post ar/farq urinish 1: baho 10, ['Mavzuga mos holda 12 soni haqidagi qoida va misollar captionga hamda rasmga qo‘shildi.', '"Ersiz jinsi" shaklidagi xato tushuncha "erkak jinsi"ga to‘g‘rilandi.', '"Tashdidli fatha" atamasi noto‘g‘ri bo‘lgani uchun "tanvin fatha (mansub)" deb almashtirildi.', 'Arabcha barcha misollar va kalit so‘zlarga to‘liq harakatlar qo‘yildi.', 'Matn hajmi belgilangan 450-720 belgi oralig‘iga keltirildi (679 belgi).']
+2026-12-25 05:00:00,929 INFO Kanalga chiqdi: 2026-12-25_1000_ar
