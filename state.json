@@ -125,7 +125,6 @@
    "Fe’l gapda fā’il va fe’lning jinsda moslashuvi"
   ],
   "ru": [
-   "Fe’l ko‘rinishlari: «Прочитать» va «Читать» farqi",
    "Maqoldagi xato: Семь раз отмерь, один раз отрежь",
    "Tvoritelniy kelishigi (Кем? Чем?) — Kim bilan? Nima bilan?",
    "Глаголы движения: «Идти́» va «Ходи́ть» farqi",
@@ -184,7 +183,8 @@
    "Kun so‘zi: Су́тки",
    "«Также» va «Так же» farqi",
    "Xatoni top: Do‘konda «сда́ча» va «сда́чи» qo‘llanishi",
-   "Odob so‘zi: «Пожа́луйста» kelib chiqishi va ishlatilishi"
+   "Odob so‘zi: «Пожа́луйста» kelib chiqishi va ishlatilishi",
+   "Maqoldagi grammatika: «Бережёного Бог бережёт»"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "grammatika"
   ],
   "ru": [
-   "grammatika",
    "tarjima",
    "kunning_sozi",
    "dialog",
@@ -222,11 +221,11 @@
    "kunning_sozi",
    "farq",
    "xatoni_top",
-   "fakt"
+   "fakt",
+   "kunning_sozi"
   ]
  },
  "templates": [
-  "neon",
   "split",
   "glass",
   "bigletter",
@@ -237,7 +236,8 @@
   "quiz",
   "bigletter",
   "photo",
-  "photo"
+  "photo",
+  "classic"
  ],
  "paused": false,
  "done": {
