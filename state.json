@@ -63,7 +63,6 @@
    "Sifatlarning ortiqcha qiyoslanishi: Farther va Further farqi"
   ],
   "ar": [
-   "Kunning so‘zi: Kishi olmoshlari (Huwa va Hiya)",
    "Harfu shart va Harfu nasb: In (إِنْ) va An (أَنْ) farqi",
    "Fe’li muzori’da ega va fe’l moslashuvi (Fe’l gap)",
    "Sifat va mavsufning 4 ta jihatdan moslashuvi",
@@ -122,7 +121,8 @@
    "Kundalik lug‘at: Taomlar va ovqatlanish",
    "Tanishuv: Ism aytishdagi grammatik xato",
    "Kunning so‘zi: Tanishuv iborasi – Sharofatlandirdingiz",
-   "Sifat va mavsuf: Jins va sonda moslashuv xatosi"
+   "Sifat va mavsuf: Jins va sonda moslashuv xatosi",
+   "11 va 12 sonlarida ma’dud moslashuvi"
   ],
   "ru": [
    "Qiziqarli fakt: Rus tilida kelasi zamon hosil bo‘lishi",
@@ -201,7 +201,6 @@
    "test"
   ],
   "ar": [
-   "test",
    "xatoni_top",
    "tarjima",
    "kunning_sozi",
@@ -210,7 +209,8 @@
    "lugat",
    "xatoni_top",
    "kunning_sozi",
-   "test"
+   "test",
+   "farq"
   ],
   "ru": [
    "ibora",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "photo",
   "waves",
   "notebook",
   "neon",
@@ -237,7 +236,8 @@
   "quiz",
   "split",
   "neon",
-  "quiz"
+  "quiz",
+  "bigletter"
  ],
  "paused": false,
  "done": {
