@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Xarid qilishda 'how much' va 'how many' farqi",
    "Sanoqsiz otlar: oshxona va taomlar lug‘ati",
    "Remember va Remind fe’llari farqi",
    "Sanoqli va sanoqsiz otlar: 'Advice' so‘zi",
@@ -60,7 +59,8 @@
    "Raise va Rise fe’llari o‘rtasidagi farq",
    "Remember va Remind fe’llari farqi",
    "Talaffuzda Silent B harfi qoidasi",
-   "Sifatlarning ortiqcha qiyoslanishi: Farther va Further farqi"
+   "Sifatlarning ortiqcha qiyoslanishi: Farther va Further farqi",
+   "Accept va Except so‘zlari farqi"
   ],
   "ar": [
    "Fe’li muzori’da ega va fe’l moslashuvi (Fe’l gap)",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "test",
    "grammatika",
    "dialog",
    "tarjima",
@@ -198,7 +197,8 @@
    "kunning_sozi",
    "grammatika",
    "lugat",
-   "test"
+   "test",
+   "kunning_sozi"
   ],
   "ar": [
    "tarjima",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "split",
   "glass",
   "bigletter",
   "notebook",
@@ -237,7 +236,8 @@
   "bigletter",
   "photo",
   "photo",
-  "classic"
+  "classic",
+  "waves"
  ],
  "paused": false,
  "done": {
