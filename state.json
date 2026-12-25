@@ -125,7 +125,6 @@
    "11 va 12 sonlarida ma’dud moslashuvi"
   ],
   "ru": [
-   "Qiziqarli fakt: Rus tilida kelasi zamon hosil bo‘lishi",
    "Fe’l ko‘rinishlari: «Прочитать» va «Читать» farqi",
    "Maqoldagi xato: Семь раз отмерь, один раз отрежь",
    "Tvoritelniy kelishigi (Кем? Чем?) — Kim bilan? Nima bilan?",
@@ -184,7 +183,8 @@
    "Ibora: «Сде́лать де́ло» (Fe’l ko‘rinishlari)",
    "Kun so‘zi: Су́тки",
    "«Также» va «Так же» farqi",
-   "Xatoni top: Do‘konda «сда́ча» va «сда́чи» qo‘llanishi"
+   "Xatoni top: Do‘konda «сда́ча» va «сда́чи» qo‘llanishi",
+   "Odob so‘zi: «Пожа́луйста» kelib chiqishi va ishlatilishi"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "farq"
   ],
   "ru": [
-   "ibora",
    "grammatika",
    "tarjima",
    "kunning_sozi",
@@ -222,11 +221,11 @@
    "ibora",
    "kunning_sozi",
    "farq",
-   "xatoni_top"
+   "xatoni_top",
+   "fakt"
   ]
  },
  "templates": [
-  "waves",
   "notebook",
   "neon",
   "split",
@@ -237,7 +236,8 @@
   "split",
   "neon",
   "quiz",
-  "bigletter"
+  "bigletter",
+  "photo"
  ],
  "paused": false,
  "done": {
