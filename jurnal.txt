@@ -1,3 +1,3 @@
-2026-12-25 07:00:28,371 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-25 07:47:46,379 INFO Post ar/grammatika urinish 1: baho 10, ['Grammatik atamalar (الْجُمْلَةُ الْفِعْلِيَّةُ, تَاءُ التَّأْنِيثِ) aniqlashtirildi va mukammallashtirildi', 'Arabcha misollardagi harakatlar to‘liq va to‘g‘ri qo‘yildi', 'Post matni hajmi belgilangan 450-720 belgi oralig‘iga keltirildi']
-2026-12-25 08:00:01,196 INFO Kanalga chiqdi: 2026-12-25_1300_ar
+2026-12-25 08:00:30,707 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-25 09:48:44,676 INFO Post ru/kunning_sozi urinish 1: baho 10, ['«Бережённый» so‘zidagi imlo xatosi tuzatildi: sifatdosh/sifat birgina «н» bilan yoziladi («бережёный»).', 'Grammatik tushuntirishga kelishik (родительный падеж) va jins (мужской род) qo‘shildi.', 'G‘aliz va sun’iy tuzilgan misol («luqmangni ehtiyot bo‘lib yegin») tabiiy ruscha gap bilan almashtirildi.', 'O‘zbekcha matndagi tutuq belgisi hamda o‘ va g‘ harflari standartlashtirildi.']
+2026-12-25 10:00:01,686 INFO Kanalga chiqdi: 2026-12-25_1500_ru
