@@ -1,3 +1,3 @@
-2026-12-25 05:00:22,540 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-25 06:47:47,537 INFO Post ru/fakt urinish 1: baho 9, ['O‘zbekcha matnda va rasmda uchragan «Arzımaydi» imloviy xatosi «Arzimaydi» shakliga tuzatildi.', 'Matn mazmuni boyitilib, belgilangan belgilar soni talabiga (450–720 belgi) moslashtirildi.']
-2026-12-25 07:00:03,335 INFO Kanalga chiqdi: 2026-12-25_1200_ru
+2026-12-25 07:00:28,371 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-25 07:47:46,379 INFO Post ar/grammatika urinish 1: baho 10, ['Grammatik atamalar (الْجُمْلَةُ الْفِعْلِيَّةُ, تَاءُ التَّأْنِيثِ) aniqlashtirildi va mukammallashtirildi', 'Arabcha misollardagi harakatlar to‘liq va to‘g‘ri qo‘yildi', 'Post matni hajmi belgilangan 450-720 belgi oralig‘iga keltirildi']
+2026-12-25 08:00:01,196 INFO Kanalga chiqdi: 2026-12-25_1300_ar
