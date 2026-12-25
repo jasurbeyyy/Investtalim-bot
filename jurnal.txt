@@ -1,8 +1,2 @@
-2026-12-25 10:00:30,511 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-25 11:47:05,137 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "st
-2026-12-25 11:49:45,826 INFO Post en/kunning_sozi urinish 1: baho 10, ['«Predlog» o‘rniga o‘zbek tilidagi to‘g‘ri grammatik atama («ko‘makchi») qo‘llanildi.', 'Post matni uzunligi talab qilingan 450–720 belgi oralig‘iga yetkazildi va usluban boyitildi.', 'Sinonimlar ro‘yxati aniqroq va grammatik jihatdan mos so‘zlar bilan to‘ldirildi.', 'Rasm matnlari va belgilar soni talablarga mosligi qayta tekshirildi.']
-2026-12-25 12:00:01,381 INFO Kanalga chiqdi: 2026-12-25_1700_en
+2026-12-25 12:00:26,696 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-25 16:00:01,036 INFO Kanalga chiqdi: 2026-12-25_2100_tun
