@@ -63,7 +63,6 @@
    "Sifatlarning ortiqcha qiyoslanishi: Farther va Further farqi"
   ],
   "ar": [
-   "Harfu shart va Harfu nasb: In (إِنْ) va An (أَنْ) farqi",
    "Fe’li muzori’da ega va fe’l moslashuvi (Fe’l gap)",
    "Sifat va mavsufning 4 ta jihatdan moslashuvi",
    "Ikkilik son (Musanno) hosil qilish qoidasi",
@@ -122,7 +121,8 @@
    "Tanishuv: Ism aytishdagi grammatik xato",
    "Kunning so‘zi: Tanishuv iborasi – Sharofatlandirdingiz",
    "Sifat va mavsuf: Jins va sonda moslashuv xatosi",
-   "11 va 12 sonlarida ma’dud moslashuvi"
+   "11 va 12 sonlarida ma’dud moslashuvi",
+   "Fe’l gapda fā’il va fe’lning jinsda moslashuvi"
   ],
   "ru": [
    "Fe’l ko‘rinishlari: «Прочитать» va «Читать» farqi",
@@ -201,7 +201,6 @@
    "test"
   ],
   "ar": [
-   "xatoni_top",
    "tarjima",
    "kunning_sozi",
    "grammatika",
@@ -210,7 +209,8 @@
    "xatoni_top",
    "kunning_sozi",
    "test",
-   "farq"
+   "farq",
+   "grammatika"
   ],
   "ru": [
    "grammatika",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "notebook",
   "neon",
   "split",
   "glass",
@@ -237,6 +236,7 @@
   "neon",
   "quiz",
   "bigletter",
+  "photo",
   "photo"
  ],
  "paused": false,
