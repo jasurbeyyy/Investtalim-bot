@@ -125,7 +125,6 @@
    "Kunning so‘zi: Tanishuv – Ismi (اِسْمِي)"
   ],
   "ru": [
-   "Maqoldagi xato: Семь раз отмерь, один раз отрежь",
    "Tvoritelniy kelishigi (Кем? Чем?) — Kim bilan? Nima bilan?",
    "Глаголы движения: «Идти́» va «Ходи́ть» farqi",
    "Roditelniy kelishigida «Ko‘p» (Много) so‘zidan keyin otlar",
@@ -184,7 +183,8 @@
    "«Также» va «Так же» farqi",
    "Xatoni top: Do‘konda «сда́ча» va «сда́чи» qo‘llanishi",
    "Odob so‘zi: «Пожа́луйста» kelib chiqishi va ishlatilishi",
-   "Maqoldagi grammatika: «Бережёного Бог бережёт»"
+   "Maqoldagi grammatika: «Бережёного Бог бережёт»",
+   "Odob so‘zlari: Xayrlashish iboralari (До свидания)"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "kunning_sozi"
   ],
   "ru": [
-   "tarjima",
    "kunning_sozi",
    "dialog",
    "fakt",
@@ -222,11 +221,11 @@
    "farq",
    "xatoni_top",
    "fakt",
-   "kunning_sozi"
+   "kunning_sozi",
+   "dialog"
   ]
  },
  "templates": [
-  "notebook",
   "quiz",
   "split",
   "neon",
@@ -237,7 +236,8 @@
   "classic",
   "waves",
   "photo",
-  "photo"
+  "photo",
+  "split"
  ],
  "paused": false,
  "done": {
