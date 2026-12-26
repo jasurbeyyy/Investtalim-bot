@@ -1,7 +1,3 @@
-2026-12-26 05:00:50,665 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-26 05:04:13,077 WARNING Telegram tarmoq xatosi (getUpdates): Server disconnected without sending a response.
-2026-12-26 05:14:25,664 WARNING Telegram tarmoq xatosi (getUpdates): Server disconnected without sending a response.
-2026-12-26 05:52:24,134 WARNING Telegram tarmoq xatosi (getUpdates): Server disconnected without sending a response.
-2026-12-26 06:48:20,398 INFO Post ru/dialog urinish 1: baho 10, ["Lotin alifbosida yozilib ketgan 'Spasíbo!' so‘zi ruscha 'Спасибо!'ga tuzatildi", 'Post matni uzunligi talab qilingan standartga (450-720 belgi) moslashtirildi', 'O‘zbekcha tarjimalar va o‘-g‘ harflarining yozilishi aniqlashtirildi']
-2026-12-26 06:57:04,984 WARNING Telegram tarmoq xatosi (getUpdates): Server disconnected without sending a response.
-2026-12-26 07:00:04,067 INFO Kanalga chiqdi: 2026-12-26_1200_ru
+2026-12-26 07:00:59,786 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-26 07:47:43,696 INFO Post ar/test urinish 1: baho 10, ['Maqol mantiqan va faktik jihatdan xato edi: «الوقت كَالذَّهَبِ» (Vaqt oltindir) iborasi «إن لم تقطعه قطعك» (kesmasang kesadi) bilan ishlatilmaydi, chunki oltin kesilmaydi. Asl mashhur arab maqoli «الوقتُ كَالسَّيْفِ» (Vaqt qilich kabidir) shaklida bo‘ladi. Arabcha matn va o‘zbekcha tarjimalar tuzatildi.', 'Arabcha matn va misollarga to‘liq harakatlar (tashkeel) qo‘yildi.', 'Post matni (caption) uzunligi talab qilingan 450-720 belgilar oralig‘iga yetkazildi.', 'O‘zbekcha matndagi tutuq belgilari va o‘, g‘ harflari imlosi standartlashtirildi.']
+2026-12-26 08:00:00,777 INFO Kanalga chiqdi: 2026-12-26_1300_ar
