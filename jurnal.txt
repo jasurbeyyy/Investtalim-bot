@@ -1,8 +1,7 @@
-2026-12-26 03:00:31,899 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-26 04:47:26,850 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "st
-2026-12-26 04:48:32,310 INFO Post ar/kunning_sozi urinish 1: baho 9, ['"Doshosh" so‘zidagi imloviy xato "Aloqador iboralar" so‘ziga tuzatildi.', 'Arab tilidagi hamza qat’ (إ) xatosi hamzat al-wasl (ا) bilan almashtirildi (اِسْمِي, مَا اسْمُكَ؟).', 'Grammatik tushunchalar arab tili grammatikasiga mos ravishda aniqroq izohlandi.', 'Matn uzunligi belgilangan me’yorga (450-720 belgi) keltirildi.']
-2026-12-26 05:00:01,490 INFO Kanalga chiqdi: 2026-12-26_1000_ar
+2026-12-26 05:00:50,665 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-26 05:04:13,077 WARNING Telegram tarmoq xatosi (getUpdates): Server disconnected without sending a response.
+2026-12-26 05:14:25,664 WARNING Telegram tarmoq xatosi (getUpdates): Server disconnected without sending a response.
+2026-12-26 05:52:24,134 WARNING Telegram tarmoq xatosi (getUpdates): Server disconnected without sending a response.
+2026-12-26 06:48:20,398 INFO Post ru/dialog urinish 1: baho 10, ["Lotin alifbosida yozilib ketgan 'Spasíbo!' so‘zi ruscha 'Спасибо!'ga tuzatildi", 'Post matni uzunligi talab qilingan standartga (450-720 belgi) moslashtirildi', 'O‘zbekcha tarjimalar va o‘-g‘ harflarining yozilishi aniqlashtirildi']
+2026-12-26 06:57:04,984 WARNING Telegram tarmoq xatosi (getUpdates): Server disconnected without sending a response.
+2026-12-26 07:00:04,067 INFO Kanalga chiqdi: 2026-12-26_1200_ru
