@@ -1,2 +1,8 @@
-2026-12-25 16:00:22,673 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-25 16:00:23,355 INFO Navbatdagi post: 2026-12-26 07:00:00+05:00. 02:00 gacha kutiladi.
+2026-12-25 21:01:10,088 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-26 01:13:21,705 WARNING Buyruqlarni o'qib bo'lmadi: getUpdates: Bad Gateway
+2026-12-26 01:47:01,343 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-26 02:00:00,944 INFO Kanalga chiqdi: 2026-12-26_0700_tong
