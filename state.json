@@ -63,7 +63,6 @@
    "Prepositions: 'At the end' vs 'In the end' iboralari"
   ],
   "ar": [
-   "Sifat va mavsufning 4 ta jihatdan moslashuvi",
    "Ikkilik son (Musanno) hosil qilish qoidasi",
    "Fe'l gapda fe'l va jins moslashuvi",
    "Ko‘rsatish olmoshlari dialogda (Hādhā va Hādhihi)",
@@ -122,7 +121,8 @@
    "Sifat va mavsuf: Jins va sonda moslashuv xatosi",
    "11 va 12 sonlarida ma’dud moslashuvi",
    "Fe’l gapda fā’il va fe’lning jinsda moslashuvi",
-   "Kunning so‘zi: Tanishuv – Ismi (اِسْمِي)"
+   "Kunning so‘zi: Tanishuv – Ismi (اِسْمِي)",
+   "Hikmatli so‘zlar: Vaqt haqida maqol"
   ],
   "ru": [
    "Tvoritelniy kelishigi (Кем? Чем?) — Kim bilan? Nima bilan?",
@@ -201,7 +201,6 @@
    "ibora"
   ],
   "ar": [
-   "kunning_sozi",
    "grammatika",
    "farq",
    "lugat",
@@ -210,7 +209,8 @@
    "test",
    "farq",
    "grammatika",
-   "kunning_sozi"
+   "kunning_sozi",
+   "test"
   ],
   "ru": [
    "kunning_sozi",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "quiz",
   "split",
   "neon",
   "quiz",
@@ -237,7 +236,8 @@
   "waves",
   "photo",
   "photo",
-  "split"
+  "split",
+  "stripes"
  ],
  "paused": false,
  "done": {
