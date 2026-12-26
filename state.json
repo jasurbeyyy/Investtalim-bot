@@ -125,7 +125,6 @@
    "Hikmatli so‘zlar: Vaqt haqida maqol"
   ],
   "ru": [
-   "Tvoritelniy kelishigi (Кем? Чем?) — Kim bilan? Nima bilan?",
    "Глаголы движения: «Идти́» va «Ходи́ть» farqi",
    "Roditelniy kelishigida «Ko‘p» (Много) so‘zidan keyin otlar",
    "Vinitelniy kelishigi (Kogo? Chto?) iborasi",
@@ -184,7 +183,8 @@
    "Xatoni top: Do‘konda «сда́ча» va «сда́чи» qo‘llanishi",
    "Odob so‘zi: «Пожа́луйста» kelib chiqishi va ishlatilishi",
    "Maqoldagi grammatika: «Бережёного Бог бережёт»",
-   "Odob so‘zlari: Xayrlashish iboralari (До свидания)"
+   "Odob so‘zlari: Xayrlashish iboralari (До свидания)",
+   "Xatoni top: O‘zlashma otlarning jinsi (Кофе, Колье)"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "test"
   ],
   "ru": [
-   "kunning_sozi",
    "dialog",
    "fakt",
    "ibora",
@@ -222,11 +221,11 @@
    "xatoni_top",
    "fakt",
    "kunning_sozi",
-   "dialog"
+   "dialog",
+   "xatoni_top"
   ]
  },
  "templates": [
-  "split",
   "neon",
   "quiz",
   "bigletter",
@@ -237,7 +236,8 @@
   "photo",
   "photo",
   "split",
-  "stripes"
+  "stripes",
+  "notebook"
  ],
  "paused": false,
  "done": {
