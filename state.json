@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Sanoqsiz otlar: oshxona va taomlar lug‘ati",
    "Remember va Remind fe’llari farqi",
    "Sanoqli va sanoqsiz otlar: 'Advice' so‘zi",
    "'Older' va 'Elder' sifatlarining farqi",
@@ -60,7 +59,8 @@
    "Remember va Remind fe’llari farqi",
    "Talaffuzda Silent B harfi qoidasi",
    "Sifatlarning ortiqcha qiyoslanishi: Farther va Further farqi",
-   "Accept va Except so‘zlari farqi"
+   "Accept va Except so‘zlari farqi",
+   "Prepositions: 'At the end' vs 'In the end' iboralari"
   ],
   "ar": [
    "Fe’li muzori’da ega va fe’l moslashuvi (Fe’l gap)",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "grammatika",
    "dialog",
    "tarjima",
    "test",
@@ -198,7 +197,8 @@
    "grammatika",
    "lugat",
    "test",
-   "kunning_sozi"
+   "kunning_sozi",
+   "ibora"
   ],
   "ar": [
    "tarjima",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "glass",
   "bigletter",
   "notebook",
   "quiz",
@@ -237,7 +236,8 @@
   "photo",
   "photo",
   "classic",
-  "waves"
+  "waves",
+  "photo"
  ],
  "paused": false,
  "done": {
