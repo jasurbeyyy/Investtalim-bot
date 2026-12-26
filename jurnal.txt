@@ -1,3 +1,13 @@
-2026-12-26 08:00:26,248 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-26 09:47:43,443 INFO Post ru/xatoni_top urinish 1: baho 10, ['«gramatik» imlo xatosi «grammatik» shakliga tuzatildi', '«колье» so‘zining o‘zbekcha tarjimasi «alqalar» emas, «marjon» deb to‘g‘rilandi', 'Mavzuda «кофе» fransuzcha so‘z deb noto‘g‘ri ko‘rsatilgani sababli, ibora «O‘zlashma otlarning jinsi»ga almashtirildi', 'Matn simvollari soni talab qilingan 450-720 oralig‘iga va o‘/g‘ harflari standarti bo‘yicha tekshirildi']
-2026-12-26 10:00:01,595 INFO Kanalga chiqdi: 2026-12-26_1500_ru
+2026-12-26 10:00:25,521 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-26 11:47:03,065 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-26 11:47:29,401 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-26 11:48:28,088 INFO Post en/lugat urinish 1: baho 10, ['Matn uzunligi belgilangan talabga (450-720 belgi) moslashtirildi.', '‘Cut off’ fe’lining tarjimasi grammatik jihatdan moslashtirildi (‘aloqani uzib qo‘ymoq’).', 'Rasm matnidagi uchinchi qator belgilangan uzunlik chekloviga (<=34 belgi) moslab qisqartirildi.', 'Tutuq belgilari va o‘, g‘ harflari imlosi to‘g‘rilandi.']
+2026-12-26 12:00:03,769 INFO Kanalga chiqdi: 2026-12-26_1700_en
