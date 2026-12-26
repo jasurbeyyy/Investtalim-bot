@@ -63,7 +63,6 @@
    "Prepositions: 'At the end' vs 'In the end' iboralari"
   ],
   "ar": [
-   "Fe’li muzori’da ega va fe’l moslashuvi (Fe’l gap)",
    "Sifat va mavsufning 4 ta jihatdan moslashuvi",
    "Ikkilik son (Musanno) hosil qilish qoidasi",
    "Fe'l gapda fe'l va jins moslashuvi",
@@ -122,7 +121,8 @@
    "Kunning so‘zi: Tanishuv iborasi – Sharofatlandirdingiz",
    "Sifat va mavsuf: Jins va sonda moslashuv xatosi",
    "11 va 12 sonlarida ma’dud moslashuvi",
-   "Fe’l gapda fā’il va fe’lning jinsda moslashuvi"
+   "Fe’l gapda fā’il va fe’lning jinsda moslashuvi",
+   "Kunning so‘zi: Tanishuv – Ismi (اِسْمِي)"
   ],
   "ru": [
    "Maqoldagi xato: Семь раз отмерь, один раз отрежь",
@@ -201,7 +201,6 @@
    "ibora"
   ],
   "ar": [
-   "tarjima",
    "kunning_sozi",
    "grammatika",
    "farq",
@@ -210,7 +209,8 @@
    "kunning_sozi",
    "test",
    "farq",
-   "grammatika"
+   "grammatika",
+   "kunning_sozi"
   ],
   "ru": [
    "tarjima",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "bigletter",
   "notebook",
   "quiz",
   "split",
@@ -237,6 +236,7 @@
   "photo",
   "classic",
   "waves",
+  "photo",
   "photo"
  ],
  "paused": false,
