@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Remember va Remind fe’llari farqi",
    "Sanoqli va sanoqsiz otlar: 'Advice' so‘zi",
    "'Older' va 'Elder' sifatlarining farqi",
    "Borrow va Lend fe’llari o‘rtasidagi farq",
@@ -60,7 +59,8 @@
    "Talaffuzda Silent B harfi qoidasi",
    "Sifatlarning ortiqcha qiyoslanishi: Farther va Further farqi",
    "Accept va Except so‘zlari farqi",
-   "Prepositions: 'At the end' vs 'In the end' iboralari"
+   "Prepositions: 'At the end' vs 'In the end' iboralari",
+   "Telefon orqali muloqot uchun iborali fe’llar"
   ],
   "ar": [
    "Ikkilik son (Musanno) hosil qilish qoidasi",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "dialog",
    "tarjima",
    "test",
    "xatoni_top",
@@ -198,7 +197,8 @@
    "lugat",
    "test",
    "kunning_sozi",
-   "ibora"
+   "ibora",
+   "lugat"
   ],
   "ar": [
    "grammatika",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "neon",
   "quiz",
   "bigletter",
   "photo",
@@ -237,7 +236,8 @@
   "photo",
   "split",
   "stripes",
-  "notebook"
+  "notebook",
+  "classic"
  ],
  "paused": false,
  "done": {
