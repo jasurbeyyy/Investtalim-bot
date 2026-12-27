@@ -125,7 +125,6 @@
    "Sifat va mavsuf: Ranglar va shakllar"
   ],
   "ru": [
-   "Глаголы движения: «Идти́» va «Ходи́ть» farqi",
    "Roditelniy kelishigida «Ko‘p» (Много) so‘zidan keyin otlar",
    "Vinitelniy kelishigi (Kogo? Chto?) iborasi",
    "Часто путаемые слова: «Одеть» va «Надеть»",
@@ -184,7 +183,8 @@
    "Odob so‘zi: «Пожа́луйста» kelib chiqishi va ishlatilishi",
    "Maqoldagi grammatika: «Бережёного Бог бережёт»",
    "Odob so‘zlari: Xayrlashish iboralari (До свидания)",
-   "Xatoni top: O‘zlashma otlarning jinsi (Кофе, Колье)"
+   "Xatoni top: O‘zlashma otlarning jinsi (Кофе, Колье)",
+   "Roditelnii padej (Qaratqich kelishigi): Kimning? Nimaning?"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "lugat"
   ],
   "ru": [
-   "dialog",
    "fakt",
    "ibora",
    "kunning_sozi",
@@ -222,11 +221,11 @@
    "fakt",
    "kunning_sozi",
    "dialog",
-   "xatoni_top"
+   "xatoni_top",
+   "grammatika"
   ]
  },
  "templates": [
-  "photo",
   "photo",
   "classic",
   "waves",
@@ -237,7 +236,8 @@
   "notebook",
   "classic",
   "bigletter",
-  "waves"
+  "waves",
+  "glass"
  ],
  "paused": false,
  "done": {
