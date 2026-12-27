@@ -125,7 +125,6 @@
    "Vaqt lug‘ati: ‘Amsi’ va ‘Gadan’ so‘zlarining ishlatilishi"
   ],
   "ru": [
-   "Roditelniy kelishigida «Ko‘p» (Много) so‘zidan keyin otlar",
    "Vinitelniy kelishigi (Kogo? Chto?) iborasi",
    "Часто путаемые слова: «Одеть» va «Надеть»",
    "Fe’l ko‘rinishlari: «Готовить» va «Приготовить» farqi",
@@ -184,7 +183,8 @@
    "Maqoldagi grammatika: «Бережёного Бог бережёт»",
    "Odob so‘zlari: Xayrlashish iboralari (До свидания)",
    "Xatoni top: O‘zlashma otlarning jinsi (Кофе, Колье)",
-   "Roditelnii padej (Qaratqich kelishigi): Kimning? Nimaning?"
+   "Roditelnii padej (Qaratqich kelishigi): Kimning? Nimaning?",
+   "Fe’l ko‘rinishlari: «Идти» va «Ходить» farqi"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "grammatika"
   ],
   "ru": [
-   "fakt",
    "ibora",
    "kunning_sozi",
    "farq",
@@ -222,11 +221,11 @@
    "kunning_sozi",
    "dialog",
    "xatoni_top",
-   "grammatika"
+   "grammatika",
+   "kunning_sozi"
   ]
  },
  "templates": [
-  "classic",
   "waves",
   "photo",
   "photo",
@@ -237,7 +236,8 @@
   "bigletter",
   "waves",
   "glass",
-  "neon"
+  "neon",
+  "photo"
  ],
  "paused": false,
  "done": {
