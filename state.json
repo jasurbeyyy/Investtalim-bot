@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Sanoqli va sanoqsiz otlar: 'Advice' so‘zi",
    "'Older' va 'Elder' sifatlarining farqi",
    "Borrow va Lend fe’llari o‘rtasidagi farq",
    "Modal fe’l: Should (maslahat berish)",
@@ -60,7 +59,8 @@
    "Sifatlarning ortiqcha qiyoslanishi: Farther va Further farqi",
    "Accept va Except so‘zlari farqi",
    "Prepositions: 'At the end' vs 'In the end' iboralari",
-   "Telefon orqali muloqot uchun iborali fe’llar"
+   "Telefon orqali muloqot uchun iborali fe’llar",
+   "A Few va Few o‘rtasidagi farq"
   ],
   "ar": [
    "Ikkilik son (Musanno) hosil qilish qoidasi",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "tarjima",
    "test",
    "xatoni_top",
    "kunning_sozi",
@@ -198,7 +197,8 @@
    "test",
    "kunning_sozi",
    "ibora",
-   "lugat"
+   "lugat",
+   "farq"
   ],
   "ar": [
    "grammatika",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "quiz",
   "bigletter",
   "photo",
   "photo",
@@ -237,7 +236,8 @@
   "split",
   "stripes",
   "notebook",
-  "classic"
+  "classic",
+  "bigletter"
  ],
  "paused": false,
  "done": {
