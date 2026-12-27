@@ -1,3 +1,3 @@
-2026-12-27 08:00:28,969 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-27 09:49:52,753 INFO Post ru/kunning_sozi urinish 1: baho 9, ["Misollardagi ruscha so‘zlar transkripsiyada («szkólu», «káždyj den'») xato yozilgan edi, standart kirill alifbosida to‘g‘rilandi («в шко́лу», «ка́ждый день»).", 'O‘zbekcha tushuntirishdagi «HUKUMAT» mantiqsiz so‘zi «bir yo‘nalishda» birikmasiga almashtirildi.', 'Caption simvollar soni talab qilingan 450-720 oralig‘iga moslashtirildi.', 'Rasm ichidagi matnlar belgilangan belgi cheklovlariga va standart O‘zbek alifbosiga (o‘, g‘) moslab to‘g‘rilandi.']
-2026-12-27 10:00:01,461 INFO Kanalga chiqdi: 2026-12-27_1500_ru
+2026-12-27 10:00:47,282 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-27 11:47:41,338 INFO Post en/grammatika urinish 1: baho 10, ["O‘zbekcha matndagi apostroflar (ma’noda) hamda 'bo‘lsa-da' so‘zidagi defis imlosi to‘g‘rilandi.", 'Post matni belgilar soni talabiga (450-720 belgi) moslab ixchamlashtirildi.']
+2026-12-27 12:00:08,148 INFO Kanalga chiqdi: 2026-12-27_1700_en
