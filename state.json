@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "'Older' va 'Elder' sifatlarining farqi",
    "Borrow va Lend fe’llari o‘rtasidagi farq",
    "Modal fe’l: Should (maslahat berish)",
    "Eng uzun va eng qisqa qiyosiy sifatlar",
@@ -60,7 +59,8 @@
    "Accept va Except so‘zlari farqi",
    "Prepositions: 'At the end' vs 'In the end' iboralari",
    "Telefon orqali muloqot uchun iborali fe’llar",
-   "A Few va Few o‘rtasidagi farq"
+   "A Few va Few o‘rtasidagi farq",
+   "Idiom: Break a leg (Omad tilash)"
   ],
   "ar": [
    "Ko‘rsatish olmoshlari dialogda (Hādhā va Hādhihi)",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "test",
    "xatoni_top",
    "kunning_sozi",
    "grammatika",
@@ -198,7 +197,8 @@
    "kunning_sozi",
    "ibora",
    "lugat",
-   "farq"
+   "farq",
+   "grammatika"
   ],
   "ar": [
    "lugat",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "waves",
   "photo",
   "photo",
   "split",
@@ -237,7 +236,8 @@
   "waves",
   "glass",
   "neon",
-  "photo"
+  "photo",
+  "notebook"
  ],
  "paused": false,
  "done": {
