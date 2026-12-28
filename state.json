@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Modal fe’l: Should (maslahat berish)",
    "Eng uzun va eng qisqa qiyosiy sifatlar",
    "Imtihon iboralari: Fikrga qo‘shilish ('I completely agree')",
    "Kelasi zamon: 'Will' va 'Going to' farqi",
@@ -60,7 +59,8 @@
    "Telefon orqali muloqot uchun iborali fe’llar",
    "A Few va Few o‘rtasidagi farq",
    "Idiom: Break a leg (Omad tilash)",
-   "Modal fe’llar: 'Mustn't' va 'Don't have to' farqi"
+   "Modal fe’llar: 'Mustn't' va 'Don't have to' farqi",
+   "Wish grammatik strukturasi (Past Simple bilan)"
   ],
   "ar": [
    "Hikmatli so‘zlar: Ilm va odob haqida maqollar",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "kunning_sozi",
    "grammatika",
    "lugat",
    "test",
@@ -198,7 +197,8 @@
    "lugat",
    "farq",
    "grammatika",
-   "test"
+   "test",
+   "xatoni_top"
   ],
   "ar": [
    "kunning_sozi",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "classic",
   "bigletter",
   "waves",
   "glass",
@@ -237,7 +236,8 @@
   "waves",
   "bigletter",
   "stripes",
-  "gradient"
+  "gradient",
+  "photo"
  ],
  "paused": false,
  "done": {
