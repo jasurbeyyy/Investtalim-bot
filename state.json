@@ -125,7 +125,6 @@
    "CEFR: Ibora - Play a role (La'iba dawran)"
   ],
   "ru": [
-   "Vinitelniy kelishigi (Kogo? Chto?) iborasi",
    "Часто путаемые слова: «Одеть» va «Надеть»",
    "Fe’l ko‘rinishlari: «Готовить» va «Приготовить» farqi",
    "Do‘konda: «Набрать» va «Взять» fe’llari farqi",
@@ -184,7 +183,8 @@
    "Odob so‘zlari: Xayrlashish iboralari (До свидания)",
    "Xatoni top: O‘zlashma otlarning jinsi (Кофе, Колье)",
    "Roditelnii padej (Qaratqich kelishigi): Kimning? Nimaning?",
-   "Fe’l ko‘rinishlari: «Идти» va «Ходить» farqi"
+   "Fe’l ko‘rinishlari: «Идти» va «Ходить» farqi",
+   "Предлоги с предложным падежом (О / Об)"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "ibora"
   ],
   "ru": [
-   "ibora",
    "kunning_sozi",
    "farq",
    "xatoni_top",
@@ -222,11 +221,11 @@
    "dialog",
    "xatoni_top",
    "grammatika",
-   "kunning_sozi"
+   "kunning_sozi",
+   "fakt"
   ]
  },
  "templates": [
-  "split",
   "stripes",
   "notebook",
   "classic",
@@ -237,7 +236,8 @@
   "photo",
   "notebook",
   "quiz",
-  "waves"
+  "waves",
+  "bigletter"
  ],
  "paused": false,
  "done": {
