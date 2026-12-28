@@ -1,3 +1,7 @@
-2026-12-28 10:00:28,701 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-28 11:48:38,319 INFO Post en/xatoni_top urinish 1: baho 10, ['Post matni uzunligi talab qilingan 450–720 belgi oralig‘iga keltirildi va tushuntirish aniqlashtirildi.', 'Uzbek tilidagi imlo va tinish belgilari to‘g‘rilandi (o‘, g‘ harflari to‘g‘ri belgi bilan almashtirildi).']
-2026-12-28 12:00:01,145 INFO Kanalga chiqdi: 2026-12-28_1700_en
+2026-12-28 12:00:28,456 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-28 15:47:01,533 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-28 16:00:01,737 INFO Kanalga chiqdi: 2026-12-28_2100_tun
