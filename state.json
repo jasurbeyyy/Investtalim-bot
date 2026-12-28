@@ -63,7 +63,6 @@
    "Modal fe’llar: 'Mustn't' va 'Don't have to' farqi"
   ],
   "ar": [
-   "Ko‘rsatish olmoshlari dialogda (Hādhā va Hādhihi)",
    "Sifat va Idofa: Al- takrorlanishi farqi",
    "Hikmatli so‘zlar: Ilm va odob haqida maqollar",
    "Idofada sifatning kelish qoidasi",
@@ -122,7 +121,8 @@
    "Kunning so‘zi: Tanishuv – Ismi (اِسْمِي)",
    "Hikmatli so‘zlar: Vaqt haqida maqol",
    "Sifat va mavsuf: Ranglar va shakllar",
-   "Vaqt lug‘ati: ‘Amsi’ va ‘Gadan’ so‘zlarining ishlatilishi"
+   "Vaqt lug‘ati: ‘Amsi’ va ‘Gadan’ so‘zlarining ishlatilishi",
+   "CEFR: Ibora - Play a role (La'iba dawran)"
   ],
   "ru": [
    "Vinitelniy kelishigi (Kogo? Chto?) iborasi",
@@ -201,7 +201,6 @@
    "test"
   ],
   "ar": [
-   "lugat",
    "xatoni_top",
    "kunning_sozi",
    "test",
@@ -210,7 +209,8 @@
    "kunning_sozi",
    "test",
    "lugat",
-   "grammatika"
+   "grammatika",
+   "ibora"
   ],
   "ru": [
    "ibora",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "photo",
   "split",
   "stripes",
   "notebook",
@@ -237,7 +236,8 @@
   "neon",
   "photo",
   "notebook",
-  "quiz"
+  "quiz",
+  "waves"
  ],
  "paused": false,
  "done": {
