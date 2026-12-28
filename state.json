@@ -125,7 +125,6 @@
    "Ikkilik (musanna) va muannas jins moslashuvi xatosi"
   ],
   "ru": [
-   "Часто путаемые слова: «Одеть» va «Надеть»",
    "Fe’l ko‘rinishlari: «Готовить» va «Приготовить» farqi",
    "Do‘konda: «Набрать» va «Взять» fe’llari farqi",
    "Qiziqarli fakt: Rus tilida fe’lning o‘tgan zamoni kelib chiqishi",
@@ -184,7 +183,8 @@
    "Xatoni top: O‘zlashma otlarning jinsi (Кофе, Колье)",
    "Roditelnii padej (Qaratqich kelishigi): Kimning? Nimaning?",
    "Fe’l ko‘rinishlari: «Идти» va «Ходить» farqi",
-   "Предлоги с предложным падежом (О / Об)"
+   "Предлоги с предложным падежом (О / Об)",
+   "TARJIMA MASHQI: Mehnat haqida maqollar"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "xatoni_top"
   ],
   "ru": [
-   "kunning_sozi",
    "farq",
    "xatoni_top",
    "fakt",
@@ -222,11 +221,11 @@
    "xatoni_top",
    "grammatika",
    "kunning_sozi",
-   "fakt"
+   "fakt",
+   "tarjima"
   ]
  },
  "templates": [
-  "notebook",
   "classic",
   "bigletter",
   "waves",
@@ -237,7 +236,8 @@
   "quiz",
   "waves",
   "bigletter",
-  "stripes"
+  "stripes",
+  "gradient"
  ],
  "paused": false,
  "done": {
