@@ -1,8 +1,5 @@
-2026-12-28 05:00:26,520 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-28 06:48:37,401 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "st
-2026-12-28 06:50:21,371 INFO Post ru/fakt urinish 1: baho 10, ["Matn uzunligi 450-720 belgi oralig'iga keltirildi", "O'zbekcha imloda to'g mezonlar bo'yicha tutuq belgisi va o' harflari to'g'rilandi", "Grammatik misollarga rod va padej ko'rsatkichlari qo'shildi", "Hashtaglar aniq va alohida so'zlarga bo'lindi"]
-2026-12-28 07:00:00,500 INFO Kanalga chiqdi: 2026-12-28_1200_ru
+2026-12-28 07:00:49,405 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-28 07:00:50,293 WARNING Telegram tarmoq xatosi (deleteWebhook): [Errno 104] Connection reset by peer
+2026-12-28 07:49:45,017 WARNING AI xato (gemini-3.5-flash): The read operation timed out
+2026-12-28 07:50:06,497 INFO Post ar/xatoni_top urinish 1: baho 10, ['Post matni uzunligi talab qilingan diapozonga (450-720 belgi) yetkazildi va boyitildi.', 'Uzbekcha izohda mos grammatik atamalar (mubtado, xabar, musanna, muannas) aniq qo‘llanildi.', 'Rasm matnidagi satrlar belgilangan belgi cheklovlariga (<= 34 belgi) moslab tartibga solindi.']
+2026-12-28 08:00:00,802 INFO Kanalga chiqdi: 2026-12-28_1300_ar
