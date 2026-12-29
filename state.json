@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Eng uzun va eng qisqa qiyosiy sifatlar",
    "Imtihon iboralari: Fikrga qo‘shilish ('I completely agree')",
    "Kelasi zamon: 'Will' va 'Going to' farqi",
    "As... as iborasi yordamida qiyoslash",
@@ -60,7 +59,8 @@
    "A Few va Few o‘rtasidagi farq",
    "Idiom: Break a leg (Omad tilash)",
    "Modal fe’llar: 'Mustn't' va 'Don't have to' farqi",
-   "Wish grammatik strukturasi (Past Simple bilan)"
+   "Wish grammatik strukturasi (Past Simple bilan)",
+   "Sifatlarning qiyosiy darajasi (Irregular Comparatives)"
   ],
   "ar": [
    "Hikmatli so‘zlar: Ilm va odob haqida maqollar",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "grammatika",
    "lugat",
    "test",
    "kunning_sozi",
@@ -198,7 +197,8 @@
    "farq",
    "grammatika",
    "test",
-   "xatoni_top"
+   "xatoni_top",
+   "dialog"
   ],
   "ar": [
    "kunning_sozi",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "bigletter",
   "waves",
   "glass",
   "neon",
@@ -237,7 +236,8 @@
   "bigletter",
   "stripes",
   "gradient",
-  "photo"
+  "photo",
+  "waves"
  ],
  "paused": false,
  "done": {
