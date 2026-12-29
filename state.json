@@ -63,7 +63,6 @@
    "Sifatlarning qiyosiy darajasi (Irregular Comparatives)"
   ],
   "ar": [
-   "Idofada sifatning kelish qoidasi",
    "Harfi jar: Hatta (حَتَّى) qo‘llanishi",
    "Aqlsiz narsalar ko‘pligining sifat bilan moslashuvi",
    "Birlik va ikkilik dialogda (Musanno)",
@@ -122,7 +121,8 @@
    "Vaqt lug‘ati: ‘Amsi’ va ‘Gadan’ so‘zlarining ishlatilishi",
    "CEFR: Ibora - Play a role (La'iba dawran)",
    "Ikkilik (musanna) va muannas jins moslashuvi xatosi",
-   "Kunning so‘zi: Kataba (كَتَبَ) fe’li"
+   "Kunning so‘zi: Kataba (كَتَبَ) fe’li",
+   "Oila a’zolari: Umm (Ona) so‘zining ishlatilishi"
   ],
   "ru": [
    "Do‘konda: «Набрать» va «Взять» fe’llari farqi",
@@ -201,7 +201,6 @@
    "dialog"
   ],
   "ar": [
-   "test",
    "farq",
    "grammatika",
    "kunning_sozi",
@@ -210,7 +209,8 @@
    "grammatika",
    "ibora",
    "xatoni_top",
-   "kunning_sozi"
+   "kunning_sozi",
+   "fakt"
   ],
   "ru": [
    "xatoni_top",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "neon",
   "photo",
   "notebook",
   "quiz",
@@ -237,7 +236,8 @@
   "photo",
   "waves",
   "glass",
-  "classic"
+  "classic",
+  "split"
  ],
  "paused": false,
  "done": {
