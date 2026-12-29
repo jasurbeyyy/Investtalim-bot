@@ -125,7 +125,6 @@
    "Kunning so‘zi: Kataba (كَتَبَ) fe’li"
   ],
   "ru": [
-   "Fe’l ko‘rinishlari: «Готовить» va «Приготовить» farqi",
    "Do‘konda: «Набрать» va «Взять» fe’llari farqi",
    "Qiziqarli fakt: Rus tilida fe’lning o‘tgan zamoni kelib chiqishi",
    "Часто путаемые слова: «Повесить» va «Повешать»",
@@ -184,7 +183,8 @@
    "Roditelnii padej (Qaratqich kelishigi): Kimning? Nimaning?",
    "Fe’l ko‘rinishlari: «Идти» va «Ходить» farqi",
    "Предлоги с предложным падежом (О / Об)",
-   "TARJIMA MASHQI: Mehnat haqida maqollar"
+   "TARJIMA MASHQI: Mehnat haqida maqollar",
+   "Kelasi zamon: Kelajakda nima bo‘lishi (Будущее время)"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "kunning_sozi"
   ],
   "ru": [
-   "farq",
    "xatoni_top",
    "fakt",
    "kunning_sozi",
@@ -222,11 +221,11 @@
    "grammatika",
    "kunning_sozi",
    "fakt",
-   "tarjima"
+   "tarjima",
+   "xatoni_top"
   ]
  },
  "templates": [
-  "glass",
   "neon",
   "photo",
   "notebook",
@@ -237,7 +236,8 @@
   "gradient",
   "photo",
   "waves",
-  "glass"
+  "glass",
+  "classic"
  ],
  "paused": false,
  "done": {
