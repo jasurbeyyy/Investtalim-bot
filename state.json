@@ -63,7 +63,6 @@
    "Sifatlarning qiyosiy darajasi (Irregular Comparatives)"
   ],
   "ar": [
-   "Hikmatli so‘zlar: Ilm va odob haqida maqollar",
    "Idofada sifatning kelish qoidasi",
    "Harfi jar: Hatta (حَتَّى) qo‘llanishi",
    "Aqlsiz narsalar ko‘pligining sifat bilan moslashuvi",
@@ -122,7 +121,8 @@
    "Sifat va mavsuf: Ranglar va shakllar",
    "Vaqt lug‘ati: ‘Amsi’ va ‘Gadan’ so‘zlarining ishlatilishi",
    "CEFR: Ibora - Play a role (La'iba dawran)",
-   "Ikkilik (musanna) va muannas jins moslashuvi xatosi"
+   "Ikkilik (musanna) va muannas jins moslashuvi xatosi",
+   "Kunning so‘zi: Kataba (كَتَبَ) fe’li"
   ],
   "ru": [
    "Fe’l ko‘rinishlari: «Готовить» va «Приготовить» farqi",
@@ -201,7 +201,6 @@
    "dialog"
   ],
   "ar": [
-   "kunning_sozi",
    "test",
    "farq",
    "grammatika",
@@ -210,7 +209,8 @@
    "lugat",
    "grammatika",
    "ibora",
-   "xatoni_top"
+   "xatoni_top",
+   "kunning_sozi"
   ],
   "ru": [
    "farq",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "waves",
   "glass",
   "neon",
   "photo",
@@ -237,7 +236,8 @@
   "stripes",
   "gradient",
   "photo",
-  "waves"
+  "waves",
+  "glass"
  ],
  "paused": false,
  "done": {
