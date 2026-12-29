@@ -1,3 +1,43 @@
-2026-12-29 03:00:28,985 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-29 04:47:39,990 INFO Post ar/kunning_sozi urinish 1: baho 10, ['Uzbek tilidagi «yoziuv» imlo xatosi «yozuv» deb tuzatildi.', 'Arabcha misol va so‘zlardagi harakatlar (tashkil) to‘liq va aniq holatga keltirildi («الْآنَ»).', 'Uzbek gramatika terminlari (fe’li moziy, fe’li muzori’, masdar) arab tili qoidalariga moslashtirildi va kapsion hajmi 450-720 belgi oralig‘iga keltirildi.']
-2026-12-29 05:00:01,080 INFO Kanalga chiqdi: 2026-12-29_1000_ar
+2026-12-29 05:40:24,631 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-29 06:47:03,405 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-29 06:47:07,852 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-29 06:47:16,302 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-29 06:47:20,581 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-29 06:47:32,004 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-29 06:47:36,585 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-29 06:47:44,993 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-29 06:47:49,295 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-29 06:48:09,176 INFO Post ru/xatoni_top urinish 1: baho 10, ['«Напесать» so‘zidagi imlo xatosi «написать» shakliga tuzatildi.', '«Буду» yordamchi fe’li bilan tugallangan ko‘rinishdagi (СВ) fe’lni ishlatish xatosi tushuntirildi.', 'Matn uzunligi belgilangan me’yorga (450-720 belgi) keltirildi.', 'Qiyin so‘zlarga urg‘u belgilari (´) qo‘shildi.', 'O‘zbek tilidagi lotin yozuvi qoidalari (o‘, g‘, ’) to‘liq tekshirildi.', 'Mavzuga doir interaktiv test (quiz) qo‘shildi.']
+2026-12-29 07:00:03,229 INFO Kanalga chiqdi: 2026-12-29_1200_ru
