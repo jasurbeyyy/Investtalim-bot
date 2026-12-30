@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Kelasi zamon: 'Will' va 'Going to' farqi",
    "As... as iborasi yordamida qiyoslash",
    "Sanoqsiz otlar: 'Information' so‘zi xatosi",
    "Silent L harfi talaffuzi",
@@ -60,7 +59,8 @@
    "Modal fe’llar: 'Mustn't' va 'Don't have to' farqi",
    "Wish grammatik strukturasi (Past Simple bilan)",
    "Sifatlarning qiyosiy darajasi (Irregular Comparatives)",
-   "Older va Elder farqi"
+   "Older va Elder farqi",
+   "Hissiyotlar bilan bog‘liq idiomalar"
   ],
   "ar": [
    "Harfi jar: Hatta (حَتَّى) qo‘llanishi",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "test",
    "kunning_sozi",
    "ibora",
    "lugat",
@@ -198,7 +197,8 @@
    "test",
    "xatoni_top",
    "dialog",
-   "farq"
+   "farq",
+   "lugat"
   ],
   "ar": [
    "farq",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "quiz",
   "waves",
   "bigletter",
   "stripes",
@@ -237,7 +236,8 @@
   "classic",
   "split",
   "notebook",
-  "stripes"
+  "stripes",
+  "photo"
  ],
  "paused": false,
  "done": {
