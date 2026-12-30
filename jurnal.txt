@@ -1,3 +1,8 @@
-2026-12-30 08:00:29,481 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-30 09:47:45,763 INFO Post ru/grammatika urinish 1: baho 10, ['O‘zbek tilidagi tutuq belgisi va o‘, g‘ harflari to‘g‘ri belgilarga (o‘, g‘, ’) o‘zgartirildi.', 'Grammatik tushunchalarga fe’l ko‘rinishi (совершенный вид) haqida aniqlik kiritildi.']
-2026-12-30 10:00:01,325 INFO Kanalga chiqdi: 2026-12-30_1500_ru
+2026-12-30 10:00:27,351 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-30 11:47:01,008 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2026-12-30 11:47:37,028 INFO Post en/ibora urinish 1: baho 10, ['"Beans" so‘zi sanoqsiz (uncountable) deyilgan noto‘g‘ri ma\'lumot olib tashlandi.', 'Imloviy xatolar tuzatildi ("lovaliyalar" -> "loviyalar", "Lovani" -> "Loviyalarni").', '"To‘g‘ri ma’nosi" birikmasi aniqroq bo‘lgan "So‘zma-so‘z ma’nosi" iborasiga almashtirildi.', 'Matn va rasm ichidagi tutuq belgilari to‘g‘ri o‘zbek lotin grafikasiga (o‘, g‘, ’) moslashtirildi.']
+2026-12-30 12:00:01,113 INFO Kanalga chiqdi: 2026-12-30_1700_en
