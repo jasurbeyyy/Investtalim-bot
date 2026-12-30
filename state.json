@@ -125,7 +125,6 @@
    "Ibora: Kayfa al-hāl? (Hollashish)"
   ],
   "ru": [
-   "Часто путаемые слова: «Повесить» va «Повешать»",
    "Odob so‘zlari: «Прости» va «Извини» farqi",
    "Часто путаемые слова: «Уплатить» va «Оплатить»",
    "Vaqt iboralari: O‘tgan va kelasi zamon iboralari",
@@ -184,7 +183,8 @@
    "TARJIMA MASHQI: Mehnat haqida maqollar",
    "Kelasi zamon: Kelajakda nima bo‘lishi (Будущее время)",
    "Harakat fe’llari: «Прийти» va «Приходить»",
-   "Rod: O‘rtacha jins (Средний род -о, -е, -ё)"
+   "Rod: O‘rtacha jins (Средний род -о, -е, -ё)",
+   "Maqoldagi grammatika: «Семь раз отмерь, один раз отрежь»"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "ibora"
   ],
   "ru": [
-   "kunning_sozi",
    "dialog",
    "xatoni_top",
    "grammatika",
@@ -222,11 +221,11 @@
    "tarjima",
    "xatoni_top",
    "kunning_sozi",
-   "dialog"
+   "dialog",
+   "grammatika"
   ]
  },
  "templates": [
-  "gradient",
   "photo",
   "waves",
   "glass",
@@ -237,7 +236,8 @@
   "photo",
   "gradient",
   "neon",
-  "photo"
+  "photo",
+  "glass"
  ],
  "paused": false,
  "done": {
