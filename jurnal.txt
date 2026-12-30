@@ -1,43 +1,4 @@
-2026-12-30 02:00:28,366 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-30 02:47:06,816 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "st
-2026-12-30 02:47:11,486 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "st
-2026-12-30 02:47:19,614 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
-2026-12-30 02:48:26,828 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "st
-2026-12-30 02:48:41,116 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "st
-2026-12-30 02:49:05,908 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "st
-2026-12-30 02:49:18,449 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "st
-2026-12-30 02:49:22,585 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
-2026-12-30 02:50:03,424 WARNING AI xato (gemini-3-flash-preview): JSON topilmadi
-2026-12-30 02:50:34,908 WARNING AI xato (gemini-3-flash-preview): JSON topilmadi
-2026-12-30 02:50:38,592 INFO Post en/lugat urinish 1: baho 10, ['Caption uzunligi talabga moslashtirildi', 'Hashtaglar captiondan olib tashlandi', 'O‘zbek tili imlosi (o‘, g‘) tekshirildi', 'Interaktivlik uchun test qo‘shildi']
-2026-12-30 03:00:01,069 INFO Kanalga chiqdi: 2026-12-30_0800_en
+2026-12-30 03:00:46,547 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-30 04:02:42,430 WARNING Telegram tarmoq xatosi (getUpdates): [Errno 101] Network is unreachable
+2026-12-30 04:48:04,303 INFO Post ar/grammatika urinish 1: baho 10, ['Arabcha iboralar va misollarga to‘liq harakatlar (tashkeel) qo‘yildi.', 'Matn uzunligi belgilangan me’yorga (450-720 belgi) keltirildi.', 'Rasm ichidagi matnlar uzunligi chegaralarga moslashtirildi.']
+2026-12-30 05:00:01,703 INFO Kanalga chiqdi: 2026-12-30_1000_ar
