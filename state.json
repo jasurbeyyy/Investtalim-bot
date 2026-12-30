@@ -63,7 +63,6 @@
    "Hissiyotlar bilan bog‘liq idiomalar"
   ],
   "ar": [
-   "Harfi jar: Hatta (حَتَّى) qo‘llanishi",
    "Aqlsiz narsalar ko‘pligining sifat bilan moslashuvi",
    "Birlik va ikkilik dialogda (Musanno)",
    "Birikuvchi olmoshlar: Mutassil olmoshlar (Bajaruvchi olmoshlar)",
@@ -122,7 +121,8 @@
    "CEFR: Ibora - Play a role (La'iba dawran)",
    "Ikkilik (musanna) va muannas jins moslashuvi xatosi",
    "Kunning so‘zi: Kataba (كَتَبَ) fe’li",
-   "Oila a’zolari: Umm (Ona) so‘zining ishlatilishi"
+   "Oila a’zolari: Umm (Ona) so‘zining ishlatilishi",
+   "Yaqin va uzoq ko‘rsatish olmoshlari (Hāḏihī va Tilka)"
   ],
   "ru": [
    "Qiziqarli fakt: Rus tilida fe’lning o‘tgan zamoni kelib chiqishi",
@@ -201,7 +201,6 @@
    "lugat"
   ],
   "ar": [
-   "farq",
    "grammatika",
    "kunning_sozi",
    "test",
@@ -210,7 +209,8 @@
    "ibora",
    "xatoni_top",
    "kunning_sozi",
-   "fakt"
+   "fakt",
+   "grammatika"
   ],
   "ru": [
    "fakt",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "waves",
   "bigletter",
   "stripes",
   "gradient",
@@ -237,7 +236,8 @@
   "split",
   "notebook",
   "stripes",
-  "photo"
+  "photo",
+  "gradient"
  ],
  "paused": false,
  "done": {
