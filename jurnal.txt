@@ -1,4 +1,23 @@
-2026-12-30 03:00:46,547 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-30 04:02:42,430 WARNING Telegram tarmoq xatosi (getUpdates): [Errno 101] Network is unreachable
-2026-12-30 04:48:04,303 INFO Post ar/grammatika urinish 1: baho 10, ['Arabcha iboralar va misollarga to‘liq harakatlar (tashkeel) qo‘yildi.', 'Matn uzunligi belgilangan me’yorga (450-720 belgi) keltirildi.', 'Rasm ichidagi matnlar uzunligi chegaralarga moslashtirildi.']
-2026-12-30 05:00:01,703 INFO Kanalga chiqdi: 2026-12-30_1000_ar
+2026-12-30 05:00:30,205 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-30 06:47:00,667 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
+2026-12-30 06:47:12,296 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
+2026-12-30 06:47:16,431 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
+2026-12-30 06:47:24,531 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
+2026-12-30 06:47:28,628 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
+2026-12-30 06:47:54,787 INFO Post ru/dialog urinish 1: baho 10, ['«Пожалуйста» so‘zidagi imlo xatosi tuzatildi.', '«Большие» (ko‘plik) shakli «большое» (o‘rtacha jins, birlik) shakliga almashtirildi.', 'O‘zbekcha matndagi tushunarsiz «daho» so‘zi «bitta» so‘ziga almashtirildi.', 'O‘zbek tili imlosi (o‘, g‘ belgilari) standartga keltirildi.', 'Ruscha so‘zlarga urg‘u (acute accent) belgilari qo‘shildi.', 'Caption uzunligi talab qilingan 450-720 belgi oralig‘iga keltirildi.']
+2026-12-30 07:00:01,412 INFO Kanalga chiqdi: 2026-12-30_1200_ru
