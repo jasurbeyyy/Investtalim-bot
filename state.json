@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Sanoqsiz otlar: 'Information' so‘zi xatosi",
    "Silent L harfi talaffuzi",
    "Make va Do fe’llarining farqi",
    "Farthest va Furthest o‘rtasidagi farq",
@@ -60,7 +59,8 @@
    "Sifatlarning qiyosiy darajasi (Irregular Comparatives)",
    "Older va Elder farqi",
    "Hissiyotlar bilan bog‘liq idiomalar",
-   "Idiom: Spill the beans"
+   "Idiom: Spill the beans",
+   "Maslahat berish uchun 'Should' modal fe’li"
   ],
   "ar": [
    "Birlik va ikkilik dialogda (Musanno)",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "ibora",
    "lugat",
    "farq",
    "grammatika",
@@ -198,7 +197,8 @@
    "dialog",
    "farq",
    "lugat",
-   "ibora"
+   "ibora",
+   "grammatika"
   ],
   "ar": [
    "kunning_sozi",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "waves",
   "glass",
   "classic",
   "split",
@@ -237,7 +236,8 @@
   "neon",
   "photo",
   "glass",
-  "bigletter"
+  "bigletter",
+  "classic"
  ],
  "paused": false,
  "done": {
