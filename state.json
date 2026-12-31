@@ -63,7 +63,6 @@
    "Maslahat berish uchun 'Should' modal fe’li"
   ],
   "ar": [
-   "Birikuvchi olmoshlar: Mutassil olmoshlar (Bajaruvchi olmoshlar)",
    "CEFR: Ya'ni (أَيْ) va Li'anna (لِأَنَّ) farqi",
    "Ovqatlanishda 'Fi' (فِي) harfi jari qo'llanishi",
    "So‘zlashuv iboralari: Ahlan wa sahlan",
@@ -122,7 +121,8 @@
    "Oila a’zolari: Umm (Ona) so‘zining ishlatilishi",
    "Yaqin va uzoq ko‘rsatish olmoshlari (Hāḏihī va Tilka)",
    "Ibora: Kayfa al-hāl? (Hollashish)",
-   "CEFR: Kunning so‘zi – Mutammayyiz (مُتَمَيِّزٌ)"
+   "CEFR: Kunning so‘zi – Mutammayyiz (مُتَمَيِّزٌ)",
+   "3 dan 10 gacha bo‘lgan sonlar va ma’dud moslashuvi"
   ],
   "ru": [
    "Часто путаемые слова: «Уплатить» va «Оплатить»",
@@ -201,7 +201,6 @@
    "grammatika"
   ],
   "ar": [
-   "test",
    "lugat",
    "grammatika",
    "ibora",
@@ -210,7 +209,8 @@
    "fakt",
    "grammatika",
    "ibora",
-   "kunning_sozi"
+   "kunning_sozi",
+   "test"
   ],
   "ru": [
    "xatoni_top",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "split",
   "notebook",
   "stripes",
   "photo",
@@ -237,7 +236,8 @@
   "bigletter",
   "classic",
   "neon",
-  "gradient"
+  "gradient",
+  "photo"
  ],
  "paused": false,
  "done": {
