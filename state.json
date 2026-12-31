@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Silent L harfi talaffuzi",
    "Make va Do fe’llarining farqi",
    "Farthest va Furthest o‘rtasidagi farq",
    "Can modal fe’li va asosiy fe’l xatosi",
@@ -60,7 +59,8 @@
    "Older va Elder farqi",
    "Hissiyotlar bilan bog‘liq idiomalar",
    "Idiom: Spill the beans",
-   "Maslahat berish uchun 'Should' modal fe’li"
+   "Maslahat berish uchun 'Should' modal fe’li",
+   "Sifatlarning qiyoslanishida 'as ... as' iborasi"
   ],
   "ar": [
    "CEFR: Ya'ni (أَيْ) va Li'anna (لِأَنَّ) farqi",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "lugat",
    "farq",
    "grammatika",
    "test",
@@ -198,7 +197,8 @@
    "farq",
    "lugat",
    "ibora",
-   "grammatika"
+   "grammatika",
+   "test"
   ],
   "ar": [
    "lugat",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "stripes",
   "photo",
   "gradient",
   "neon",
@@ -237,7 +236,8 @@
   "neon",
   "gradient",
   "photo",
-  "split"
+  "split",
+  "waves"
  ],
  "paused": false,
  "done": {
