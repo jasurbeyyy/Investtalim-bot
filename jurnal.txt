@@ -1,8 +1,3 @@
-2026-12-31 05:00:22,373 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-31 06:47:29,383 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "st
-2026-12-31 06:48:02,871 INFO Post ru/lugat urinish 1: baho 10, ['O‘tgan zamonda fe’llar shaxs bo‘yicha emas, jins va son bo‘yicha o‘zgarishi haqidagi qoida grammatik jihatdan aniqlashtirildi.', 'Ruscha so‘zlarga urg‘u belgilari kiritildi.', 'O‘zbekcha matn va apostrof belgilari (o‘, g‘, ’) to‘g‘ri standartga keltirildi.', 'Post matni uzunligi talab qilingan me’yorga (450-720 belgi) keltirildi.']
-2026-12-31 07:00:01,848 INFO Kanalga chiqdi: 2026-12-31_1200_ru
+2026-12-31 07:00:27,079 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-31 07:47:50,072 INFO Post ar/test urinish 1: baho 10, ['Post matni uzunligi talab qilingan 450-720 belgilar oralig‘iga yetkazildi va idofa qoidasi hamda qo‘shimcha misol bilan to‘ldirildi.', 'O‘zbek tilidagi tutuq belgilari va o‘, g‘ harflari imlosi standartlashtirildi.', 'Arabcha iboralar va ko‘rsatmalarga to‘liq harakatlar (tashkeel) berildi.']
+2026-12-31 08:00:01,053 INFO Kanalga chiqdi: 2026-12-31_1300_ar
