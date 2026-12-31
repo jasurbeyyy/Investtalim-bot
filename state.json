@@ -125,7 +125,6 @@
    "CEFR: Kunning so‘zi – Mutammayyiz (مُتَمَيِّزٌ)"
   ],
   "ru": [
-   "Odob so‘zlari: «Прости» va «Извини» farqi",
    "Часто путаемые слова: «Уплатить» va «Оплатить»",
    "Vaqt iboralari: O‘tgan va kelasi zamon iboralari",
    "Roditelniy padejda inkor: «Net»",
@@ -184,7 +183,8 @@
    "Kelasi zamon: Kelajakda nima bo‘lishi (Будущее время)",
    "Harakat fe’llari: «Прийти» va «Приходить»",
    "Rod: O‘rtacha jins (Средний род -о, -е, -ё)",
-   "Maqoldagi grammatika: «Семь раз отмерь, один раз отрежь»"
+   "Maqoldagi grammatika: «Семь раз отмерь, один раз отрежь»",
+   "O‘tgan zamonda fe’llarning jins bo‘yicha o‘zgarishi"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "kunning_sozi"
   ],
   "ru": [
-   "dialog",
    "xatoni_top",
    "grammatika",
    "kunning_sozi",
@@ -222,11 +221,11 @@
    "xatoni_top",
    "kunning_sozi",
    "dialog",
-   "grammatika"
+   "grammatika",
+   "lugat"
   ]
  },
  "templates": [
-  "classic",
   "split",
   "notebook",
   "stripes",
@@ -237,7 +236,8 @@
   "glass",
   "bigletter",
   "classic",
-  "neon"
+  "neon",
+  "gradient"
  ],
  "paused": false,
  "done": {
