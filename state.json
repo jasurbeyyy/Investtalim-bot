@@ -125,7 +125,6 @@
    "3 dan 10 gacha bo‘lgan sonlar va ma’dud moslashuvi"
   ],
   "ru": [
-   "Часто путаемые слова: «Уплатить» va «Оплатить»",
    "Vaqt iboralari: O‘tgan va kelasi zamon iboralari",
    "Roditelniy padejda inkor: «Net»",
    "Ибора: «Шило в мешке не утаишь»",
@@ -184,7 +183,8 @@
    "Harakat fe’llari: «Прийти» va «Приходить»",
    "Rod: O‘rtacha jins (Средний род -о, -е, -ё)",
    "Maqoldagi grammatika: «Семь раз отмерь, один раз отрежь»",
-   "O‘tgan zamonda fe’llarning jins bo‘yicha o‘zgarishi"
+   "O‘tgan zamonda fe’llarning jins bo‘yicha o‘zgarishi",
+   "Xatoni top: Transport (Avtobusda)"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "test"
   ],
   "ru": [
-   "xatoni_top",
    "grammatika",
    "kunning_sozi",
    "fakt",
@@ -222,11 +221,11 @@
    "kunning_sozi",
    "dialog",
    "grammatika",
-   "lugat"
+   "lugat",
+   "xatoni_top"
   ]
  },
  "templates": [
-  "notebook",
   "stripes",
   "photo",
   "gradient",
@@ -237,7 +236,8 @@
   "classic",
   "neon",
   "gradient",
-  "photo"
+  "photo",
+  "split"
  ],
  "paused": false,
  "done": {
