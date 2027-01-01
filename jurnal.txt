@@ -1,3 +1,23 @@
-2027-01-01 05:00:19,232 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2027-01-01 06:47:37,579 INFO Post ru/dialog urinish 1: baho 10, ['Post matni (caption) uzunligi talab qilingan 450–720 belgilar oralig‘iga moslashtirildi.', 'Rasm matnidagi 2-qator belgilari soni (34 ta belgidan oshganligi sababli) qisqartirildi.']
-2027-01-01 07:00:01,541 INFO Kanalga chiqdi: 2027-01-01_1200_ru
+2027-01-01 07:00:21,703 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2027-01-01 07:47:00,867 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
+2027-01-01 07:47:05,009 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
+2027-01-01 07:47:13,090 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
+2027-01-01 07:47:17,167 WARNING AI xato (gemini-3.6-flash): Gemini gemini-3.6-flash: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
+2027-01-01 07:47:28,097 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
+2027-01-01 07:48:45,961 INFO Post ar/grammatika urinish 1: baho 10, ["Grammatik atama 'Jam’i muzakkar salim' shakliga va apostroflar to‘g‘ri shaklga keltirildi", 'Arabcha misollar va qo‘shimchalarga to‘liq harakatlar (tashkeel) qo‘yildi', 'Rasm ichidagi matnlar va chiziqlar o‘lcham talablariga moslashtirildi', "Matn uzunligi belgilangan 450-720 belgilik me'yorga keltirildi"]
+2027-01-01 08:00:00,788 INFO Kanalga chiqdi: 2027-01-01_1300_ar
