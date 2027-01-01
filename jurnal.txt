@@ -1,3 +1,4 @@
-2027-01-01 08:00:45,263 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2027-01-01 09:49:27,037 INFO Post ru/farq urinish 1: baho 10, ['Apostroflar to‘g‘ri shaklga (o‘, g‘, ’) o‘tkazildi', 'Grammatik ma’lumotlarga jins (m.r.) va faqat ko‘plikda qo‘llanishi (pluralia tantum) haqida aniqlik kiritildi', 'Tarjimalar va matn uslubi yaxshilandi, belgilar soni talab darajasiga yetkazildi']
-2027-01-01 10:00:01,856 INFO Kanalga chiqdi: 2027-01-01_1500_ru
+2027-01-01 10:00:19,032 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2027-01-01 11:49:30,847 WARNING AI xato (gemini-3.5-flash): The read operation timed out
+2027-01-01 11:50:25,867 INFO Post en/xatoni_top urinish 1: baho 10, ['Post matni hajm talabiga javob bermagani (450 belgidan kamligi) sababli kengaytirilib, 450-720 belgi oralig‘iga yetkazildi.', "Spoyler ichidagi 'Tog‘ri' so‘zidagi imloviy xato 'To‘g‘ri' shakliga tuzatildi.", 'O‘zbekcha matndagi o‘ va g‘ harflari hamda tutroq belgilari imlo qoidalariga muvofiqlashtirildi.']
+2027-01-01 12:00:01,389 INFO Kanalga chiqdi: 2027-01-01_1700_en
