@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Farthest va Furthest o‘rtasidagi farq",
    "Can modal fe’li va asosiy fe’l xatosi",
    "May va Might modal fe’llarining tarixiy farqi",
    "Ob-havo lug‘ati: Tarjima mashqi",
@@ -60,7 +59,8 @@
    "Idiom: Spill the beans",
    "Maslahat berish uchun 'Should' modal fe’li",
    "Sifatlarning qiyoslanishida 'as ... as' iborasi",
-   "Affect va Effect so‘zlari farqi"
+   "Affect va Effect so‘zlari farqi",
+   "Sifatlarning qiyoslanishida 'than' o‘rniga 'that' ishlatish xatosi"
   ],
   "ar": [
    "So‘zlashuv iboralari: Ahlan wa sahlan",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "grammatika",
    "test",
    "xatoni_top",
    "dialog",
@@ -198,7 +197,8 @@
    "ibora",
    "grammatika",
    "test",
-   "fakt"
+   "fakt",
+   "xatoni_top"
   ],
   "ar": [
    "ibora",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "bigletter",
   "classic",
   "neon",
   "gradient",
@@ -237,7 +236,8 @@
   "gradient",
   "stripes",
   "bigletter",
-  "notebook"
+  "notebook",
+  "classic"
  ],
  "paused": false,
  "done": {
