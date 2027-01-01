@@ -1,2 +1,6 @@
-2026-12-31 16:00:27,891 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-31 16:00:28,803 INFO Navbatdagi post: 2027-01-01 07:00:00+05:00. 02:00 gacha kutiladi.
+2026-12-31 21:00:54,435 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2026-12-31 23:02:15,708 WARNING Telegram tarmoq xatosi (getUpdates): [Errno 104] Connection reset by peer
+2027-01-01 00:04:03,959 WARNING Telegram tarmoq xatosi (getUpdates): [Errno 104] Connection reset by peer
+2027-01-01 01:04:46,945 WARNING Telegram tarmoq xatosi (getUpdates): [Errno 104] Connection reset by peer
+2027-01-01 01:13:20,996 WARNING Telegram tarmoq xatosi (getUpdates): [Errno 104] Connection reset by peer
+2027-01-01 02:00:01,530 INFO Kanalga chiqdi: 2027-01-01_0700_tong
