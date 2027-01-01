@@ -125,7 +125,6 @@
    "Jam’i muzakkar salim (To‘g‘ri ko‘plik)"
   ],
   "ru": [
-   "Roditelniy padejda inkor: «Net»",
    "Ибора: «Шило в мешке не утаишь»",
    "Egalik so‘roq olmoshlari: Чей? Чья? Чьё? Чьи?",
    "Maqollar: Do‘stlik haqidagi maqol",
@@ -184,7 +183,8 @@
    "Maqoldagi grammatika: «Семь раз отмерь, один раз отрежь»",
    "O‘tgan zamonda fe’llarning jins bo‘yicha o‘zgarishi",
    "Xatoni top: Transport (Avtobusda)",
-   "Kundalik lug‘at: Ovqat (Restoranda taom buyurtma qilish)"
+   "Kundalik lug‘at: Ovqat (Restoranda taom buyurtma qilish)",
+   "«Час» va «Часы́» so‘zlarining farqi"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "grammatika"
   ],
   "ru": [
-   "kunning_sozi",
    "fakt",
    "tarjima",
    "xatoni_top",
@@ -222,11 +221,11 @@
    "grammatika",
    "lugat",
    "xatoni_top",
-   "dialog"
+   "dialog",
+   "farq"
   ]
  },
  "templates": [
-  "glass",
   "bigletter",
   "classic",
   "neon",
@@ -237,7 +236,8 @@
   "photo",
   "gradient",
   "stripes",
-  "bigletter"
+  "bigletter",
+  "notebook"
  ],
  "paused": false,
  "done": {
