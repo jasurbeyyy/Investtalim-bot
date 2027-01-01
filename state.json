@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "Make va Do fe’llarining farqi",
    "Farthest va Furthest o‘rtasidagi farq",
    "Can modal fe’li va asosiy fe’l xatosi",
    "May va Might modal fe’llarining tarixiy farqi",
@@ -60,7 +59,8 @@
    "Hissiyotlar bilan bog‘liq idiomalar",
    "Idiom: Spill the beans",
    "Maslahat berish uchun 'Should' modal fe’li",
-   "Sifatlarning qiyoslanishida 'as ... as' iborasi"
+   "Sifatlarning qiyoslanishida 'as ... as' iborasi",
+   "Affect va Effect so‘zlari farqi"
   ],
   "ar": [
    "CEFR: Ya'ni (أَيْ) va Li'anna (لِأَنَّ) farqi",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "farq",
    "grammatika",
    "test",
    "xatoni_top",
@@ -198,7 +197,8 @@
    "lugat",
    "ibora",
    "grammatika",
-   "test"
+   "test",
+   "fakt"
   ],
   "ar": [
    "lugat",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "photo",
   "gradient",
   "neon",
   "photo",
@@ -237,7 +236,8 @@
   "gradient",
   "photo",
   "split",
-  "waves"
+  "waves",
+  "photo"
  ],
  "paused": false,
  "done": {
