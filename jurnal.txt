@@ -1,6 +1,8 @@
-2026-12-31 21:00:54,435 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2026-12-31 23:02:15,708 WARNING Telegram tarmoq xatosi (getUpdates): [Errno 104] Connection reset by peer
-2027-01-01 00:04:03,959 WARNING Telegram tarmoq xatosi (getUpdates): [Errno 104] Connection reset by peer
-2027-01-01 01:04:46,945 WARNING Telegram tarmoq xatosi (getUpdates): [Errno 104] Connection reset by peer
-2027-01-01 01:13:20,996 WARNING Telegram tarmoq xatosi (getUpdates): [Errno 104] Connection reset by peer
-2027-01-01 02:00:01,530 INFO Kanalga chiqdi: 2027-01-01_0700_tong
+2027-01-01 02:00:26,790 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2027-01-01 02:11:36,986 WARNING Buyruqlarni o'qib bo'lmadi: getUpdates: Bad Gateway
+2027-01-01 02:47:32,992 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
+2027-01-01 02:48:07,905 INFO Post en/fakt urinish 1: baho 10, ["Ingliz tilidagi misol tabiiylashtirildi ('This decision has a good effect' o‘rniga 'The new law had a positive effect' ishlatildi)", 'O‘zbekcha matndagi apostrof va tutuq belgilari standartlashtirildi (o‘, g‘, ’)', "Hashtaglar ro‘yxatidan mavzuga aloqador bo‘lmagan '#lutfiyat' olib tashlandi"]
+2027-01-01 03:00:01,199 INFO Kanalga chiqdi: 2027-01-01_0800_en
