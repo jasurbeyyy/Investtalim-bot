@@ -125,7 +125,6 @@
    "Uy jihozlari lug‘ati (Bozor/Uy)"
   ],
   "ru": [
-   "Vaqt iboralari: O‘tgan va kelasi zamon iboralari",
    "Roditelniy padejda inkor: «Net»",
    "Ибора: «Шило в мешке не утаишь»",
    "Egalik so‘roq olmoshlari: Чей? Чья? Чьё? Чьи?",
@@ -184,7 +183,8 @@
    "Rod: O‘rtacha jins (Средний род -о, -е, -ё)",
    "Maqoldagi grammatika: «Семь раз отмерь, один раз отрежь»",
    "O‘tgan zamonda fe’llarning jins bo‘yicha o‘zgarishi",
-   "Xatoni top: Transport (Avtobusda)"
+   "Xatoni top: Transport (Avtobusda)",
+   "Kundalik lug‘at: Ovqat (Restoranda taom buyurtma qilish)"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "lugat"
   ],
   "ru": [
-   "grammatika",
    "kunning_sozi",
    "fakt",
    "tarjima",
@@ -222,11 +221,11 @@
    "dialog",
    "grammatika",
    "lugat",
-   "xatoni_top"
+   "xatoni_top",
+   "dialog"
   ]
  },
  "templates": [
-  "neon",
   "photo",
   "glass",
   "bigletter",
@@ -237,7 +236,8 @@
   "split",
   "waves",
   "photo",
-  "gradient"
+  "gradient",
+  "stripes"
  ],
  "paused": false,
  "done": {
