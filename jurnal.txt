@@ -1,8 +1,8 @@
-2027-01-01 02:00:26,790 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2027-01-01 02:11:36,986 WARNING Buyruqlarni o'qib bo'lmadi: getUpdates: Bad Gateway
-2027-01-01 02:47:32,992 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 429 {
+2027-01-01 03:00:21,540 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2027-01-01 04:47:42,660 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: h
-2027-01-01 02:48:07,905 INFO Post en/fakt urinish 1: baho 10, ["Ingliz tilidagi misol tabiiylashtirildi ('This decision has a good effect' o‘rniga 'The new law had a positive effect' ishlatildi)", 'O‘zbekcha matndagi apostrof va tutuq belgilari standartlashtirildi (o‘, g‘, ’)', "Hashtaglar ro‘yxatidan mavzuga aloqador bo‘lmagan '#lutfiyat' olib tashlandi"]
-2027-01-01 03:00:01,199 INFO Kanalga chiqdi: 2027-01-01_0800_en
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "st
+2027-01-01 04:48:16,312 INFO Post ar/lugat urinish 1: baho 10, ["Sarlavhadagi 'المَنـْزِلِيُّ' so‘zidan ortiqcha tatweel (ـ) belgisi olib tashlandi.", 'Kaption matni belgilangan talabga (450-720 belgi) mos ravishda uzaytirildi va formatlandi.']
+2027-01-01 05:00:01,599 INFO Kanalga chiqdi: 2027-01-01_1000_ar
