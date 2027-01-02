@@ -1,7 +1,6 @@
 {
  "history": {
   "en": [
-   "May va Might modal fe’llarining tarixiy farqi",
    "Ob-havo lug‘ati: Tarjima mashqi",
    "Talaffuzda 'Silent W' harfi qoidasi",
    "Present Perfect bilan 'since' va 'for' ishlatilishi",
@@ -60,7 +59,8 @@
    "Sifatlarning qiyoslanishida 'as ... as' iborasi",
    "Affect va Effect so‘zlari farqi",
    "Sifatlarning qiyoslanishida 'than' o‘rniga 'that' ishlatish xatosi",
-   "Xarid qilish uchun iborali fe’llar: Try on va Pay for"
+   "Xarid qilish uchun iborali fe’llar: Try on va Pay for",
+   "Talaffuz: Lose va Loose so‘zlari farqi"
   ],
   "ar": [
    "Ot gap: Mubtado va xabar moslashuvi (Jinsda)",
@@ -189,7 +189,6 @@
  },
  "types": {
   "en": [
-   "xatoni_top",
    "dialog",
    "farq",
    "lugat",
@@ -198,7 +197,8 @@
    "test",
    "fakt",
    "xatoni_top",
-   "grammatika"
+   "grammatika",
+   "farq"
   ],
   "ar": [
    "kunning_sozi",
@@ -226,7 +226,6 @@
   ]
  },
  "templates": [
-  "waves",
   "photo",
   "gradient",
   "stripes",
@@ -237,7 +236,8 @@
   "split",
   "waves",
   "neon",
-  "stripes"
+  "stripes",
+  "gradient"
  ],
  "paused": false,
  "done": {
