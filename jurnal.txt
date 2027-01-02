@@ -1,8 +1,3 @@
-2027-01-02 02:00:19,811 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2027-01-02 02:47:01,829 WARNING AI xato (gemini-3.5-flash): Gemini gemini-3.5-flash: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "st
-2027-01-02 02:47:59,826 INFO Post en/grammatika urinish 1: baho 10, ['Uzbek tilidagi tutuq belgisi va o‘, g‘ harflari standartga moslashtirildi (do‘konda, bo‘ladimi, fe’li).', "Tarjimadagi ortiqcha mantiqiy xato ('Olingan poyabzalni...') tuzatildi.", 'Kaption uzunligi talab etilgan 450–720 belgilar oralig‘iga keltirildi.']
-2027-01-02 03:00:01,144 INFO Kanalga chiqdi: 2027-01-02_0800_en
+2027-01-02 03:00:20,173 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2027-01-02 04:47:27,204 INFO Post ar/tarjima urinish 1: baho 10, ['Arab tili matnlarida to‘liq harakatlar va imlo xatosi (ظَلاَمٌ -> ظَلَامٌ) tuzatildi', 'Matn uzunligi belgilangan 450-720 belgi talabiga moslashtirildi']
+2027-01-02 05:00:01,656 INFO Kanalga chiqdi: 2027-01-02_1000_ar
