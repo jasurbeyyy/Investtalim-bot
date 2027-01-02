@@ -1,3 +1,3 @@
-2027-01-02 07:00:25,344 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2027-01-02 07:48:27,374 INFO Post ar/fakt urinish 1: baho 9, ['Caption ichidagi imloviy xatolar tuzatildi («Unining» -> «Uning», «Kelingsiz bilan» -> «Keling, siz bilan»).', "Rasm osti matnidagi (subtitle) ' o‘rniga to‘g‘ri o‘zbekcha «o‘» belgisi qo‘yildi (qo'llanishi -> qo‘llanishi).", 'Hashtaglar biriktirilgan holdan alohida tushunarli teglarga ajratildi.', 'Post matni belgilar soni talab qilingan me’yorga (450–720 belgi) keltirildi.']
-2027-01-02 08:00:01,549 INFO Kanalga chiqdi: 2027-01-02_1300_ar
+2027-01-02 08:00:24,623 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2027-01-02 09:48:33,718 INFO Post ru/xatoni_top urinish 1: baho 10, ['Gapdagi lotin va kirill harflari aralashuvi tuzatildi («иdú в drúgu» o‘rniga «иду́ в дру́гу»).', 'Kapshon simvollar soni talab qilingan 450–720 oralig‘iga yetkazildi.', 'Grammatik tushuntirish aniqlashtirildi va o‘zbek tilidagi imlo (o‘, g‘) to‘g‘rilandi.']
+2027-01-02 10:00:02,029 INFO Kanalga chiqdi: 2027-01-02_1500_ru
