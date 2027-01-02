@@ -125,7 +125,6 @@
    "Harfi jar 'Alā (عَلَى) va uning o‘ziga xosligi"
   ],
   "ru": [
-   "Egalik so‘roq olmoshlari: Чей? Чья? Чьё? Чьи?",
    "Maqollar: Do‘stlik haqidagi maqol",
    "Xatoni top: Tushlik vaqtidagi odob so‘zlari",
    "Rod: Neuter gender words ending in -о and -е",
@@ -184,7 +183,8 @@
    "Xatoni top: Transport (Avtobusda)",
    "Kundalik lug‘at: Ovqat (Restoranda taom buyurtma qilish)",
    "«Час» va «Часы́» so‘zlarining farqi",
-   "Притяжательные местоимение: Свой qo‘llanishi"
+   "Притяжательные местоимение: Свой qo‘llanishi",
+   "Xatoni top: Dative case (Дательный падеж) предлог «к»"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "fakt"
   ],
   "ru": [
-   "tarjima",
    "xatoni_top",
    "kunning_sozi",
    "dialog",
@@ -222,11 +221,11 @@
    "xatoni_top",
    "dialog",
    "farq",
-   "test"
+   "test",
+   "xatoni_top"
   ]
  },
  "templates": [
-  "split",
   "waves",
   "photo",
   "gradient",
@@ -237,7 +236,8 @@
   "gradient",
   "split",
   "waves",
-  "neon"
+  "neon",
+  "stripes"
  ],
  "paused": false,
  "done": {
