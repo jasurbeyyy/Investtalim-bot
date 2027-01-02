@@ -1,2 +1,3 @@
-2027-01-01 16:00:26,882 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
-2027-01-01 16:00:27,431 INFO Navbatdagi post: 2027-01-02 07:00:00+05:00. 02:00 gacha kutiladi.
+2027-01-01 21:01:03,131 INFO Ishga tushdi: tur= test=False hozir=False zanjir=True | token=bor gemini=bor admin=6118336151 kanal=@investtalim2
+2027-01-02 01:11:51,028 WARNING Buyruqlarni o'qib bo'lmadi: getUpdates: Bad Gateway
+2027-01-02 02:00:01,293 INFO Kanalga chiqdi: 2027-01-02_0700_tong
