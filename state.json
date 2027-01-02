@@ -125,7 +125,6 @@
    "Hikmatli so‘zlar: Ilm va odob haqida maqollar"
   ],
   "ru": [
-   "Ибора: «Шило в мешке не утаишь»",
    "Egalik so‘roq olmoshlari: Чей? Чья? Чьё? Чьи?",
    "Maqollar: Do‘stlik haqidagi maqol",
    "Xatoni top: Tushlik vaqtidagi odob so‘zlari",
@@ -184,7 +183,8 @@
    "O‘tgan zamonda fe’llarning jins bo‘yicha o‘zgarishi",
    "Xatoni top: Transport (Avtobusda)",
    "Kundalik lug‘at: Ovqat (Restoranda taom buyurtma qilish)",
-   "«Час» va «Часы́» so‘zlarining farqi"
+   "«Час» va «Часы́» so‘zlarining farqi",
+   "Притяжательные местоимение: Свой qo‘llanishi"
   ]
  },
  "types": {
@@ -213,7 +213,6 @@
    "tarjima"
   ],
   "ru": [
-   "fakt",
    "tarjima",
    "xatoni_top",
    "kunning_sozi",
@@ -222,11 +221,11 @@
    "lugat",
    "xatoni_top",
    "dialog",
-   "farq"
+   "farq",
+   "test"
   ]
  },
  "templates": [
-  "gradient",
   "photo",
   "split",
   "waves",
@@ -237,7 +236,8 @@
   "notebook",
   "classic",
   "gradient",
-  "split"
+  "split",
+  "waves"
  ],
  "paused": false,
  "done": {
